@@ -21,13 +21,15 @@ Design:
 
 Rules for the test:
 - An example photo never comes from a test car.
-- The friend judges the photos of our cars first, without the answers: 17 cars, 3 yes (car_202, 214, 274), 14 no (car_253 unknown). If he cannot see it, Gemini will not either.
+- The friend judges the photos of our cars first, without the answers: 17 cars. **For "is the body bent" 6 are yes, not 3:** car_202, 214, 274 (pulled on the machine), 188 (inner metal crumpled, cut out and welded), 197 (rail end, small), 083 (sill and both rear sides destroyed, rails straight). 11 are no, car_253 is unknown. The 3 are only the ones that needed the machine. If he cannot see it, Gemini will not either.
 - Then Gemini on the same 17: found, missed, false alarms, against `body_metal.py` (same question without signs: missed the Forester). Estimate $1.50, at most $3. Ask first.
 - **Do not push Gemini to find something.** It would call every wreck bent.
 - **Photo size may matter here:** in a 640 x 480 photo of a whole car a door gap is thinner than one pixel. Most of ours are 640 x 480, the Jeep is 1280 x 960. Larger photos did not help for the parts list; for gaps this is not tested.
 - **Jev is an option after all (corrected 2026-12-23, read in docs.typesafe.ai: images, models).** It cannot be trained, but example pictures can go into every question (`criteria`, for yes and for no), so the sign book fits: one yes/no question per sign. It gives no reason, only a number and, since 1.14, a box in the picture. The maker says that images are not ready for production; a special header switches them on. PNG or JPEG, 280 to 1568 pixels a side, 64k tokens a request. $0.042 per 1M input tokens: a few cents for all 17 cars. Needs an account and a key, which the owner makes. No accuracy on photos is published, and nobody compared it with Gemini on cars.
 - **So keep the checker exchangeable:** same sign book, same rules in code, Gemini or Jev in the middle. Test both on the same 17 cars. Claude's guess: Gemini sees more, because the signs need a comparison across several photos. Not measured. The number from Jev is used only for a fixed cut-off and never shown (the owner wants no AI percentages).
 - `visual-jev` (Anderson, on Qwen3-VL) is another project, not from Jev's maker: 3 stars, work of two days in September 2026, no results given. Leave it.
+
+**How many bent cars we have (2026-12-23, word search in the reports, locked cars as totals only):** 19 of 56 learning cars and 16 of 55 locked cars have bent skeleton metal, 35 of 111. By kind: 15 pickups, 7 sports cars, 7 SUVs or vans, 6 sedans. Another 8 and 10 have only a damaged outer welded panel or sill. Of the 19 learning cars 6 have photos on this Mac. The next ones worth saving: car_105 Civic Type R, car_120 Civic Sport (rollover), car_205 Model Y.
 
 ## The goal in one sentence
 
