@@ -1,0 +1,343 @@
+{
+ "car_id": "car_284",
+ "set": "training",
+ "car_type": "pickup",
+ "severity": "heavy",
+ "severity_basis": "15 parts replaced, structural, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2019 Ram 1500 Laramie",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "1C6RREJT7KN522883",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "26657539",
+  "sale_date": null,
+  "location": null,
+  "title_type": null,
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1C6RREJT7KN522883",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/1-26657539/2019-RAM-1500-1C6RREJT7KN522883?archived=true. The lookup site has no record of this lot, so the date, yard and title are not filled in.",
+  "other_listings": "Copart lot 48354869, 2019-09-27",
+  "copart_lot_url": "https://www.copart.com/lot/26657539",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "auction (house not named in the passages)",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front left corner",
+  "left side"
+ ],
+ "airbags": "curtain and seat airbags deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "3,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Hit on the left front corner and down the side. The headlight looked whole but its housing was destroyed; behind the bumper the frame end had buckled. The door, pillar, cab corner and bed side were damaged. The auction yard broke a rear shock and the parking brake motor.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper",
+   "position": "front left",
+   "damage": "crushed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "15:20",
+   "evidence_url": "https://www.youtube.com/watch?v=iNUiiImeFZo&t=917s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlight",
+   "position": "front left",
+   "damage": "housing broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "3:24",
+   "evidence_url": "https://www.youtube.com/watch?v=2QmsQ6xp7k8&t=201s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front left",
+   "damage": "scratched",
+   "action": "repaint",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "15:28",
+   "evidence_url": "https://www.youtube.com/watch?v=iNUiiImeFZo&t=925s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tire",
+   "position": "front left",
+   "damage": "punctured by the bumper",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:55",
+   "evidence_url": "https://www.youtube.com/watch?v=mnVlDttQW0o&t=52s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front door",
+   "position": "left",
+   "damage": "crushed, glass broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:07",
+   "evidence_url": "https://www.youtube.com/watch?v=mnVlDttQW0o&t=124s"
+  },
+  {
+   "where": "external_visible",
+   "part": "mirror",
+   "position": "left",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:12",
+   "evidence_url": "https://www.youtube.com/watch?v=mnVlDttQW0o&t=129s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front pillar",
+   "position": "left",
+   "damage": "damaged",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "0:47",
+   "evidence_url": "https://www.youtube.com/watch?v=iNUiiImeFZo&t=44s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear cab corner",
+   "position": "left",
+   "damage": "damaged",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:30",
+   "evidence_url": "https://www.youtube.com/watch?v=mnVlDttQW0o&t=147s"
+  },
+  {
+   "where": "external_visible",
+   "part": "bed side skin",
+   "position": "left",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:31",
+   "evidence_url": "https://www.youtube.com/watch?v=mnVlDttQW0o&t=268s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "curtain airbags",
+   "position": "both",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 6,
+   "timestamp": "1:05",
+   "evidence_url": "https://www.youtube.com/watch?v=1fPbGlqyQeQ&t=62s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat side airbags",
+   "position": "front",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:32",
+   "evidence_url": "https://www.youtube.com/watch?v=mnVlDttQW0o&t=449s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "front",
+   "damage": "fired",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:32",
+   "evidence_url": "https://www.youtube.com/watch?v=mnVlDttQW0o&t=449s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "interior trim",
+   "position": "pillar",
+   "damage": "broken by the airbag",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:37",
+   "evidence_url": "https://www.youtube.com/watch?v=mnVlDttQW0o&t=454s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "bumper reinforcement",
+   "position": "front left",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "3:54",
+   "evidence_url": "https://www.youtube.com/watch?v=2QmsQ6xp7k8&t=231s"
+  },
+  {
+   "where": "hidden",
+   "part": "frame end",
+   "position": "front left",
+   "damage": "buckled, twisted",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "4:00",
+   "evidence_url": "https://www.youtube.com/watch?v=2QmsQ6xp7k8&t=237s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator support",
+   "position": "front",
+   "damage": "cracked, tabs broken",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "3:42",
+   "evidence_url": "https://www.youtube.com/watch?v=2QmsQ6xp7k8&t=219s"
+  },
+  {
+   "where": "hidden",
+   "part": "fender bracket",
+   "position": "front left",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "3:30",
+   "evidence_url": "https://www.youtube.com/watch?v=2QmsQ6xp7k8&t=207s"
+  },
+  {
+   "where": "hidden",
+   "part": "active grille shutter",
+   "position": "front",
+   "damage": "frame broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "7:12",
+   "evidence_url": "https://www.youtube.com/watch?v=_NMPosUXOrc&t=429s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear shock",
+   "position": "rear",
+   "damage": "broken by the yard",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "23:52",
+   "evidence_url": "https://www.youtube.com/watch?v=mnVlDttQW0o&t=1429s"
+  },
+  {
+   "where": "hidden",
+   "part": "parking brake actuator",
+   "position": "rear",
+   "damage": "broken by the yard",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "18:13",
+   "evidence_url": "https://www.youtube.com/watch?v=mnVlDttQW0o&t=1090s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Hood",
+  "grille",
+  "suspension",
+  "headliner",
+  "other side"
+ ],
+ "costs": {
+  "winning_bid": 12200.0,
+  "purchase_with_fees": 13000.0
+ },
+ "costs_currency": "USD",
+ "notes": "The headlight looked intact from outside, and the frame damage was only visible after taking the chrome bumper off.",
+ "channel": "Rush-in Garage",
+ "videos": [
+  {
+   "part": 1,
+   "title": "We Bought The Cheapest 2019 New RAM! Can We Rebuild it? (Part 1)",
+   "url": "https://www.youtube.com/watch?v=mnVlDttQW0o",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Rebuilding 2019 NEW RAM! More Damage than was Expected! (Part 2)",
+   "url": "https://www.youtube.com/watch?v=2QmsQ6xp7k8",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "Rebuilding Wrecked 2019 RAM 1500 Truck! (Part 3)",
+   "url": "https://www.youtube.com/watch?v=_NMPosUXOrc",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "Pulling Frame on a New 2019 RAM Truck! (Part 4)",
+   "url": "https://www.youtube.com/watch?v=iNUiiImeFZo",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "Rebuilding Wrecked 2019 RAM! Painting! (Part 5)",
+   "url": "https://www.youtube.com/watch?v=uex0WFx5Fzo",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "Rebuilding The CHEAPEST Wrecked 2019 RAM 1500! First Test Drive!",
+   "url": "https://www.youtube.com/watch?v=1fPbGlqyQeQ",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "Rebuilding Wrecked 2019 NEW RAM Complete! Price Reveal!",
+   "url": "https://www.youtube.com/watch?v=aVJxp6439gs",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

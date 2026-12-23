@@ -1,0 +1,144 @@
+{
+ "car_id": "car_268",
+ "set": "training",
+ "car_type": "sedan/hatch",
+ "severity": "light",
+ "severity_basis": "2 parts replaced",
+ "loss_group": "theft",
+ "vehicle": "2024 BMW i4 M50 Gran Coupe",
+ "model_year": 2024,
+ "market": "US",
+ "vin": "WBY33AW07RFR61186",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "44102179",
+  "sale_date": "2026-03-26",
+  "location": "Electric Vehicle Auctions",
+  "title_type": "Non-Repairable",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=WBY33AW07RFR61186",
+  "why": "white M50, 30,088 mi (video 30,000), IAAI, photo matches. Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI (North Hollywood, California)",
+ "listed_damage": "recovered theft",
+ "loss_type": "theft",
+ "impact_zones": [
+  "front",
+  "driver side corner (paint only)"
+ ],
+ "airbags": "unknown",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "30,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Recovered theft. The overhead console had been cut out and its wiring harness cut, which left warning lights on the cluster. A used console from eBay restored the sunroof and SOS system after a sunroof initialization. The front bumper's driver-side corner needed paint and a piece of the rear shelf was replaced.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper",
+   "position": "front, driver side corner",
+   "damage": "paint damage",
+   "action": "repaint",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:23",
+   "evidence_url": "https://www.youtube.com/watch?v=rgYLYTD2vQc&t=80s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tires",
+   "position": "all four",
+   "damage": "low pressure",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:00",
+   "evidence_url": "https://www.youtube.com/watch?v=rgYLYTD2vQc&t=357s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "overhead console",
+   "position": "roof",
+   "damage": "cut out and missing",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:12",
+   "evidence_url": "https://www.youtube.com/watch?v=rgYLYTD2vQc&t=9s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "rear shelf piece",
+   "position": "rear",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:23",
+   "evidence_url": "https://www.youtube.com/watch?v=rgYLYTD2vQc&t=680s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "overhead console wiring harness",
+   "position": "roof",
+   "damage": "cut",
+   "action": "repair",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:49",
+   "evidence_url": "https://www.youtube.com/watch?v=rgYLYTD2vQc&t=46s"
+  },
+  {
+   "where": "hidden",
+   "part": "sunroof",
+   "position": "roof",
+   "damage": "needed initialization after console replacement",
+   "action": "repair",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:39",
+   "evidence_url": "https://www.youtube.com/watch?v=rgYLYTD2vQc&t=216s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Front bumper (not torn off)",
+  "alignment",
+  "brakes",
+  "windows and no rattles on the test drive"
+ ],
+ "costs": {
+  "purchase": 23891.0,
+  "transport": 1250.0,
+  "overhead_console": 100.0,
+  "labor": 200.0,
+  "bumper_paint": 250.0,
+  "rear_shelf_piece": 40.0,
+  "detail": 250.0,
+  "total": 25981.0
+ },
+ "costs_currency": "USD",
+ "notes": null,
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2024 BMW I4 M50 From IAAI For Just $23,000!",
+   "url": "https://www.youtube.com/watch?v=rgYLYTD2vQc",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

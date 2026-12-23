@@ -1,0 +1,129 @@
+{
+ "car_id": "car_056",
+ "set": "training",
+ "car_type": "sedan/hatch",
+ "severity": "moderate",
+ "severity_basis": "3 parts replaced, structural",
+ "loss_group": "hail",
+ "vehicle": "2022 Honda Civic Sport sedan (red, black wheels)",
+ "model_year": 2022,
+ "market": "US",
+ "vin": "2HGFE2F55NH568551",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "48724893",
+  "sale_date": "2024-03-12",
+  "location": "OK - OKLAHOMA CITY",
+  "title_type": "UT SC",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=2HGFE2F55NH568551",
+  "why": "red 2022 Civic Sport, 19,711 mi exact (video: \"19 711 miles\"), at Copart Oklahoma City as filmed in both videos (2023-09 walkaround and the 2024-03 revisit after a year, now merged as one car), hail car with a clean-looking body as in the photo. Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/48724893",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart (Oklahoma City)",
+ "listed_damage": "hail",
+ "loss_type": "hail",
+ "impact_zones": [
+  "top surfaces"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes, after a jump in the second visit",
+ "mileage": "19,711",
+ "coverage": "first_look",
+ "read": "damage passages",
+ "summary": "Hail car filmed on two Copart Oklahoma City walkarounds six months apart while it sat unsold. It runs and drives fine with no warning lights. The hood, roof and trunk lid are covered in hail dents. He would replace the hood and trunk and get the roof fixed with PDR. On the second visit the battery was dead and the radio asked for its code. Copart valued it at about $9,900 to $10,850 on a salvage title; he bid $7,000.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "top",
+   "damage": "hail dents",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "18:41",
+   "evidence_url": "https://www.youtube.com/watch?v=N9n8Gz5Tkiw&t=1118s"
+  },
+  {
+   "where": "external_visible",
+   "part": "roof",
+   "position": "top",
+   "damage": "hail dents",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "18:44",
+   "evidence_url": "https://www.youtube.com/watch?v=N9n8Gz5Tkiw&t=1121s"
+  },
+  {
+   "where": "external_visible",
+   "part": "trunk lid",
+   "position": "top, rear",
+   "damage": "hail dents",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "18:45",
+   "evidence_url": "https://www.youtube.com/watch?v=N9n8Gz5Tkiw&t=1122s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "radio",
+   "position": "interior",
+   "damage": "locked, asks for code",
+   "action": "reset",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "5:12",
+   "evidence_url": "https://www.youtube.com/watch?v=8dCHmvclJ24&t=309s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "battery",
+   "position": "engine",
+   "damage": "dead after sitting",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "2:44",
+   "evidence_url": "https://www.youtube.com/watch?v=8dCHmvclJ24&t=161s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Engine",
+  "transmission",
+  "interior",
+  "sides",
+  "wheels and tires"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": null,
+ "channel": "Auto Auction Rebuilds",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Found a PERFECT 2022 Honda Civic at Copart! Why is it there?",
+   "url": "https://www.youtube.com/watch?v=N9n8Gz5Tkiw",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "This 2022 Honda Civic was Forgotten at Copart for 1 Year Now I'm Winning it for $7000",
+   "url": "https://www.youtube.com/watch?v=8dCHmvclJ24",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

@@ -1,0 +1,143 @@
+{
+ "car_id": "car_062",
+ "set": "test",
+ "car_type": "pickup",
+ "severity": "moderate",
+ "severity_basis": "4 parts replaced, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2022 Ford Maverick XL Hybrid (white)",
+ "model_year": 2022,
+ "market": "US",
+ "vin": "3FTTW8E35NRA39168",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "56793453",
+  "sale_date": "2023-08-31",
+  "location": null,
+  "title_type": "CA SC",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=3FTTW8E35NRA39168",
+  "why": "white 2022 Maverick XL hybrid (VIN engine code 3 = hybrid, as said), 26,683 mi exact (video: \"26 683 miles on the odometer\"), steel wheels and front corner damage match the photo; Copart walkaround 3 weeks before the sale. Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/56793453",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart (walkaround before the sale)",
+ "listed_damage": "front end",
+ "loss_type": "collision",
+ "impact_zones": [
+  "front corner"
+ ],
+ "airbags": "knee airbag deployed",
+ "runs_and_drives_on_arrival": "unknown, battery dead",
+ "mileage": "26,683",
+ "coverage": "first_look",
+ "read": "damage passages",
+ "summary": "A light front-corner hit seen on a Copart walkaround. The fender is pushed out with a big gap and now overlaps the door, and the headlight needs replacing. He wonders whether there is frame damage behind it and looks at the fender apron. The knee airbag deployed but the steering wheel airbag did not. The battery was dead. A small dent in the dog leg on the other side looks older and unrelated. He thinks the truck was totaled over parts availability, not structural damage.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front fender",
+   "position": "front, side",
+   "damage": "pushed out, overlapping the door",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:09",
+   "evidence_url": "https://www.youtube.com/watch?v=ByH8GdgBXvs&t=66s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlight",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:52",
+   "evidence_url": "https://www.youtube.com/watch?v=ByH8GdgBXvs&t=409s"
+  },
+  {
+   "where": "external_visible",
+   "part": "dog leg",
+   "position": "rear, other side",
+   "damage": "minor older damage",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:42",
+   "evidence_url": "https://www.youtube.com/watch?v=ByH8GdgBXvs&t=99s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "knee airbag",
+   "position": "interior",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:29",
+   "evidence_url": "https://www.youtube.com/watch?v=ByH8GdgBXvs&t=206s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "frame",
+   "position": "front",
+   "damage": "possible damage behind the fender",
+   "action": "unknown",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "1:36",
+   "evidence_url": "https://www.youtube.com/watch?v=ByH8GdgBXvs&t=93s"
+  },
+  {
+   "where": "hidden",
+   "part": "fender apron",
+   "position": "front",
+   "damage": "checked for damage",
+   "action": "unknown",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "3:16",
+   "evidence_url": "https://www.youtube.com/watch?v=ByH8GdgBXvs&t=193s"
+  },
+  {
+   "where": "hidden",
+   "part": "battery",
+   "position": "engine",
+   "damage": "dead",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:06",
+   "evidence_url": "https://www.youtube.com/watch?v=ByH8GdgBXvs&t=183s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Steering wheel airbag",
+  "most of the body"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": null,
+ "channel": "Auto Auction Rebuilds",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Found this 2022 Ford Maverick at Copart for CHEAP and it's a Hybrid!",
+   "url": "https://www.youtube.com/watch?v=ByH8GdgBXvs",
+   "captions": true
+  }
+ ]
+}

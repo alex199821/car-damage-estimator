@@ -1,0 +1,249 @@
+{
+ "car_id": "car_090",
+ "set": "test",
+ "car_type": "pickup",
+ "severity": "moderate",
+ "severity_basis": "10 parts replaced, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2019 Ford F-250 6.7 Power Stroke",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "1FT7W2BT9KEG67767",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "46372050",
+  "sale_date": "2020-09-17",
+  "location": null,
+  "title_type": "Illinois salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1FT7W2BT9KEG67767",
+  "why": "Same dark truck with a bed topper as in the thumbnail; Illinois plates in the video; mileage range fits.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/46372050",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": "insurer marked many parts with an X for replacement",
+ "loss_type": "collision, sideswipe",
+ "impact_zones": [
+  "front corner",
+  "whole side"
+ ],
+ "airbags": "both curtain and both front seat airbags deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "7,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Scraped along one side: door, fender, bed side and camper shell, with light front bumper damage. Curtain and seat airbags deployed. The insurer had marked parts such as the hood, grille and radiator for replacement that were still usable.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper",
+   "position": "front, one side",
+   "damage": "main impact",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:41",
+   "evidence_url": "https://www.youtube.com/watch?v=nchQ7x8vxLs&t=638s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front, one side",
+   "damage": "small dents",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:11",
+   "evidence_url": "https://www.youtube.com/watch?v=nchQ7x8vxLs&t=248s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front door",
+   "position": "one side",
+   "damage": "hit hard, crack in the aluminum",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:12",
+   "evidence_url": "https://www.youtube.com/watch?v=nchQ7x8vxLs&t=249s"
+  },
+  {
+   "where": "external_visible",
+   "part": "door handle",
+   "position": "front, one side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "16:43",
+   "evidence_url": "https://www.youtube.com/watch?v=nchQ7x8vxLs&t=1000s"
+  },
+  {
+   "where": "external_visible",
+   "part": "door window",
+   "position": "front, one side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "19:49",
+   "evidence_url": "https://www.youtube.com/watch?v=nchQ7x8vxLs&t=1186s"
+  },
+  {
+   "where": "external_visible",
+   "part": "mirror",
+   "position": "one side",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "12:47",
+   "evidence_url": "https://www.youtube.com/watch?v=dAQJrHAZ6l8&t=764s"
+  },
+  {
+   "where": "external_visible",
+   "part": "bed side",
+   "position": "one side",
+   "damage": "scrapes and shallow dents",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:52",
+   "evidence_url": "https://www.youtube.com/watch?v=nchQ7x8vxLs&t=349s"
+  },
+  {
+   "where": "external_visible",
+   "part": "camper shell",
+   "position": "rear, one side",
+   "damage": "hit",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:55",
+   "evidence_url": "https://www.youtube.com/watch?v=nchQ7x8vxLs&t=352s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tail light",
+   "position": "rear, one side",
+   "damage": "cracked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:19",
+   "evidence_url": "https://www.youtube.com/watch?v=nchQ7x8vxLs&t=376s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlight",
+   "position": "front, one side",
+   "damage": "one tab broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:30",
+   "evidence_url": "https://www.youtube.com/watch?v=nchQ7x8vxLs&t=687s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "curtain airbags",
+   "position": "both sides",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:51",
+   "evidence_url": "https://www.youtube.com/watch?v=nchQ7x8vxLs&t=828s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat side airbags",
+   "position": "front, both sides",
+   "damage": "deployed, covers torn",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:49",
+   "evidence_url": "https://www.youtube.com/watch?v=nchQ7x8vxLs&t=826s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "front",
+   "damage": "fired",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "5:45",
+   "evidence_url": "https://www.youtube.com/watch?v=jj-NUmEADBs&t=342s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "dashboard end trim",
+   "position": "one side",
+   "damage": "pushed in by the door",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:21",
+   "evidence_url": "https://www.youtube.com/watch?v=nchQ7x8vxLs&t=798s"
+  }
+ ],
+ "hidden_damage": [],
+ "confirmed_undamaged": [
+  "Radiator (scraped, no leak)",
+  "grille",
+  "hood",
+  "windshield",
+  "door pillar",
+  "engine"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The builder accidentally broke nothing major; many insurer X marks were not needed.",
+ "channel": "CA Buildz",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a WRECKED 2019 Ford F-250 from Copart SIGHT UNSEEN and I will rebuild it!",
+   "url": "https://www.youtube.com/watch?v=nchQ7x8vxLs",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Rebuilding a WRECKED 2019 Ford F-250 from Copart Part 2 ( Bought SIGHT UNSEEN )",
+   "url": "https://www.youtube.com/watch?v=jj-NUmEADBs",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "I Bought a WRECKED 2019 Ford F250 and I am Rebuilding it! Truck STRIPPED! Part 3",
+   "url": "https://www.youtube.com/watch?v=OWJ3r-FgaOA",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "I Bought a WRECKED Ford F250 from COPART and Completely rebuilt it! Part 4 - ALL DONE",
+   "url": "https://www.youtube.com/watch?v=dAQJrHAZ6l8",
+   "captions": true
+  }
+ ]
+}

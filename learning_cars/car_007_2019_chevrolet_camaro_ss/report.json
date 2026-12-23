@@ -1,0 +1,223 @@
+{
+ "car_id": "car_007",
+ "set": "test",
+ "car_type": "sports/performance",
+ "severity": "moderate",
+ "severity_basis": "9 parts replaced, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2019 Chevrolet Camaro SS",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "1G1FH1R73K0123151",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "66034556",
+  "sale_date": "2026-09-22",
+  "location": "Wholesale Auction",
+  "title_type": "GA CT",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1G1FH1R73K0123151",
+  "why": "blue Camaro SS with the front stripped, as in the thumbnail; 118,223 miles (video: 118,000); clean Georgia title, which the video stresses; sold 4 weeks before the first video, which fits shipping to Mexico",
+  "other_listings": "Copart lot 66034556 listed 2026-09-17 and 2026-09-22",
+  "copart_lot_url": "https://www.copart.com/lot/66034556",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": "transmission does not work; all four rims damaged; clean title",
+ "loss_type": "front collision, sold stripped",
+ "impact_zones": [
+  "front",
+  "left front suspension"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "starts; drove once the cooling system was rebuilt",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Sold without its front end: bumper, headlights, fan, radiator and condenser were off, some of them in the car. The listing blamed the transmission, but the car drove once coolant lines and radiator were in. Hidden damage was a broken suspension arm and left axle shaft.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper, headlights and front trim",
+   "position": "front",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:36",
+   "evidence_url": "https://www.youtube.com/watch?v=u252WdQF57A&t=93s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front, one side",
+   "damage": "small damage",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:41",
+   "evidence_url": "https://www.youtube.com/watch?v=u252WdQF57A&t=578s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheels",
+   "position": "all four",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:06",
+   "evidence_url": "https://www.youtube.com/watch?v=u252WdQF57A&t=3s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tire",
+   "position": "one",
+   "damage": "flat",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:27",
+   "evidence_url": "https://www.youtube.com/watch?v=u252WdQF57A&t=24s"
+  },
+  {
+   "where": "external_visible",
+   "part": "mirror",
+   "position": "one side",
+   "damage": "missing, cable crushed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:24",
+   "evidence_url": "https://www.youtube.com/watch?v=u252WdQF57A&t=561s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "radiator, fan and condenser",
+   "position": "front",
+   "damage": "off the car",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:39",
+   "evidence_url": "https://www.youtube.com/watch?v=u252WdQF57A&t=96s"
+  },
+  {
+   "where": "hidden",
+   "part": "extra radiator",
+   "position": "front",
+   "damage": "bent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:37",
+   "evidence_url": "https://www.youtube.com/watch?v=u252WdQF57A&t=634s"
+  },
+  {
+   "where": "hidden",
+   "part": "condenser",
+   "position": "front",
+   "damage": "hit, arrived damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "21:16",
+   "evidence_url": "https://www.youtube.com/watch?v=u252WdQF57A&t=1273s"
+  },
+  {
+   "where": "hidden",
+   "part": "coolant hose",
+   "position": "front",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "10:37",
+   "evidence_url": "https://www.youtube.com/watch?v=BJn5NzT_tpM&t=634s"
+  },
+  {
+   "where": "hidden",
+   "part": "suspension arm",
+   "position": "front, one side",
+   "damage": "broken, piece found separately",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:18",
+   "evidence_url": "https://www.youtube.com/watch?v=u252WdQF57A&t=795s"
+  },
+  {
+   "where": "hidden",
+   "part": "axle shaft",
+   "position": "left",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "1:43",
+   "evidence_url": "https://www.youtube.com/watch?v=9sVCRwG1_mA&t=100s"
+  },
+  {
+   "where": "hidden",
+   "part": "engine oil",
+   "position": "engine",
+   "damage": "empty",
+   "action": "refit",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:32",
+   "evidence_url": "https://www.youtube.com/watch?v=u252WdQF57A&t=29s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Engine",
+  "airbags",
+  "shock absorber",
+  "glass"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The transmission fault in the listing was not confirmed. The seller was a private seller.",
+ "channel": "Alan Arratia",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I bought a 2019 CAMARO SS on COPART… and it arrived WORSE than I expected! 😳",
+   "url": "https://www.youtube.com/watch?v=u252WdQF57A",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Intenté mover mi CAMARO SS 2019 de SUBASTA… y la TRANSMISIÓN NO SIRVE 😳",
+   "url": "https://www.youtube.com/watch?v=BJn5NzT_tpM",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "¿COMPRÉ UN CAMARO SS 2019 con la TRANSMISIÓN DAÑADA? 😱 | Parte 3",
+   "url": "https://www.youtube.com/watch?v=9sVCRwG1_mA",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "Compré un CAMARO SS 2019 en SUBASTA que NO CAMINABA… ¿Valió la pena? 😳",
+   "url": "https://www.youtube.com/watch?v=wtaDKSVItjw",
+   "captions": true
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "cars_used": [
+  "car_080",
+  "car_083",
+  "car_085",
+  "car_087",
+  "car_090",
+  "car_105",
+  "car_118",
+  "car_120",
+  "car_121",
+  "car_122",
+  "car_126",
+  "car_175",
+  "car_188",
+  "car_197",
+  "car_202",
+  "car_205",
+  "car_206",
+  "car_207",
+  "car_214",
+  "car_235",
+  "car_236",
+  "car_237",
+  "car_241",
+  "car_244",
+  "car_249",
+  "car_250",
+  "car_251",
+  "car_253",
+  "car_254",
+  "car_256",
+  "car_262",
+  "car_264",
+  "car_269",
+  "car_270",
+  "car_273",
+  "car_274",
+  "car_276",
+  "car_281",
+  "car_283",
+  "car_355",
+  "car_356",
+  "car_372",
+  "car_516",
+  "car_517"
+ ],
+ "cars_left_out": [
+  "car_003",
+  "car_007",
+  "car_078",
+  "car_176",
+  "car_177"
+ ],
+ "signs": [
+  {
+   "sign": "the front was hit",
+   "cars": 23,
+   "also_damaged": {
+    "seat belts": 11,
+    "suspension": 11,
+    "radiator support": 10,
+    "frame": 10,
+    "axles": 7,
+    "radiator and fans": 6
+   }
+  },
+  {
+   "sign": "a side was hit",
+   "cars": 18,
+   "also_damaged": {
+    "seat belts": 11,
+    "suspension": 10,
+    "frame": 10,
+    "radiator support": 7,
+    "axles": 6
+   }
+  },
+  {
+   "sign": "the rear was hit",
+   "cars": 13,
+   "also_damaged": {
+    "seat belts": 9,
+    "suspension": 9,
+    "frame": 6,
+    "wiring": 6,
+    "axles": 5
+   }
+  },
+  {
+   "sign": "a wheel or tire is damaged",
+   "cars": 10,
+   "also_damaged": {
+    "seat belts": 6,
+    "suspension": 6,
+    "axles": 5,
+    "frame": 5,
+    "wiring": 3,
+    "airbag module": 3
+   }
+  },
+  {
+   "sign": "an airbag deployed",
+   "cars": 15,
+   "also_damaged": {
+    "seat belts": 15,
+    "suspension": 9,
+    "frame": 7,
+    "airbag module": 5,
+    "hoses and pumps": 4,
+    "axles": 4,
+    "radiator support": 4
+   }
+  }
+ ]
+}

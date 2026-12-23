@@ -1,0 +1,283 @@
+{
+ "car_id": "car_082",
+ "set": "training",
+ "car_type": "sports/performance",
+ "severity": "heavy",
+ "severity_basis": "11 parts replaced, structural, airbags, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2019 Audi RS3",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "WUABWHFF2KA903283",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "61157249",
+  "sale_date": "2020-02-20",
+  "location": null,
+  "title_type": "IL SC",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=WUABWHFF2KA903283",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/1-61157249/2019-Audi-RS3-WUABWHFF2KA903283",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/61157249",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front"
+ ],
+ "airbags": "driver and driver knee airbags deployed",
+ "runs_and_drives_on_arrival": "no; later yes with a new engine computer",
+ "mileage": "205",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Heavy front hit on a car with 205 miles. Both front frame rails had to be pulled. The engine computer was missing, the oil filter housing was snapped off, wiring was torn and the battery safety terminal had fired.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper cover and grille",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "11:52",
+   "evidence_url": "https://www.youtube.com/watch?v=7uHDH_VQOIU&t=709s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "destroyed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:48",
+   "evidence_url": "https://www.youtube.com/watch?v=4SpvKNOrPKY&t=585s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "broken by the loose hood",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:50",
+   "evidence_url": "https://www.youtube.com/watch?v=4SpvKNOrPKY&t=587s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "driver airbag",
+   "position": "steering wheel",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:03",
+   "evidence_url": "https://www.youtube.com/watch?v=4SpvKNOrPKY&t=360s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "knee airbag",
+   "position": "driver",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "12:39",
+   "evidence_url": "https://www.youtube.com/watch?v=UBxdIRk71AE&t=756s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "all",
+   "damage": "locked",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "14:48",
+   "evidence_url": "https://www.youtube.com/watch?v=UBxdIRk71AE&t=885s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "frame rails",
+   "position": "front, both sides",
+   "damage": "bent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "11:43",
+   "evidence_url": "https://www.youtube.com/watch?v=UBxdIRk71AE&t=700s"
+  },
+  {
+   "where": "hidden",
+   "part": "engine computer",
+   "position": "engine bay",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "19:32",
+   "evidence_url": "https://www.youtube.com/watch?v=4SpvKNOrPKY&t=1169s"
+  },
+  {
+   "where": "hidden",
+   "part": "oil filter housing",
+   "position": "engine",
+   "damage": "snapped off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "19:46",
+   "evidence_url": "https://www.youtube.com/watch?v=4SpvKNOrPKY&t=1183s"
+  },
+  {
+   "where": "hidden",
+   "part": "engine bay wiring",
+   "position": "front",
+   "damage": "torn",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "19:30",
+   "evidence_url": "https://www.youtube.com/watch?v=4SpvKNOrPKY&t=1167s"
+  },
+  {
+   "where": "hidden",
+   "part": "battery safety terminal",
+   "position": "rear",
+   "damage": "fired",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "6:46",
+   "evidence_url": "https://www.youtube.com/watch?v=UBxdIRk71AE&t=403s"
+  },
+  {
+   "where": "hidden",
+   "part": "hood hinges",
+   "position": "front, both sides",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "10:37",
+   "evidence_url": "https://www.youtube.com/watch?v=7uHDH_VQOIU&t=634s"
+  },
+  {
+   "where": "hidden",
+   "part": "hood latch",
+   "position": "front",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 7,
+   "timestamp": "1:56",
+   "evidence_url": "https://www.youtube.com/watch?v=7lujNhmIN1Y&t=113s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator mounts",
+   "position": "front",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "3:13",
+   "evidence_url": "https://www.youtube.com/watch?v=BhAfkcHh2vA&t=190s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Engine",
+  "interior",
+  "dashboard airbag"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The windshield was broken when auction staff laid the loose hood on the car.",
+ "channel": "BackYardBoyz",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Just BOUGHT A Badly WRECKED 2019 Audi RS3 From Copart, But Can I Fix It??",
+   "url": "https://www.youtube.com/watch?v=4SpvKNOrPKY",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Attempting to START My BADLY Damaged 2019 Audi RS3! It’s WORSE than I Thought!",
+   "url": "https://www.youtube.com/watch?v=UBxdIRk71AE",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "Pulling The FRAME On Our Badly Wrecked 2019 Audi RS3 ITS WORSE THAN I THOUGHT!!",
+   "url": "https://www.youtube.com/watch?v=YDm_Vt163fE",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "Rebuilding A Badly WRECKED 2019 Audi RS3 From Copart Auto Auctions | Will it Over heat? (Part 4)",
+   "url": "https://www.youtube.com/watch?v=7uHDH_VQOIU",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "Rebuilding A Wrecked 2019 Audi RS3 From Copart Part 5 (Interior Mod)",
+   "url": "https://www.youtube.com/watch?v=BhAfkcHh2vA",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "The BEST Paint Job In the WORLD! Rebuilding A Wrecked 2019 Audi RS3 From Copart Part 6!",
+   "url": "https://www.youtube.com/watch?v=iInyUVAgeio",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "My Badly WRECKED 2019 Audi RS3 Was A Crazy RISK But The REWARD Was Well WORTH it! (Part 7)",
+   "url": "https://www.youtube.com/watch?v=7lujNhmIN1Y",
+   "captions": true
+  },
+  {
+   "part": 8,
+   "title": "Rebuilding a WRECKED 2019 Audi RS3 From COPART (Part 8) UNITRONIC WAKES UP THE BEAST INSIDE THE RS3!",
+   "url": "https://www.youtube.com/watch?v=hI7i0CYSOv8",
+   "captions": true
+  },
+  {
+   "part": 9,
+   "title": "Rebuilding a WRECKED 2019 Audi RS3 From COPART (Part 9) These Are 2 “MUST GET” Mods For The Rs3!",
+   "url": "https://www.youtube.com/watch?v=6_o3hNzKhGM",
+   "captions": true
+  },
+  {
+   "part": 10,
+   "title": "Rebuilding a WRECKED 2019 Audi RS3 From COPART (Part 10) Unitronic Stage 2 + Maxton Aero Kit! (EPIC)",
+   "url": "https://www.youtube.com/watch?v=qxbjezQKgLs",
+   "captions": false
+  }
+ ],
+ "transcript": "transcript.txt"
+}

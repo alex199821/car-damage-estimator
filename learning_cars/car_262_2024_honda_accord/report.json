@@ -1,0 +1,207 @@
+{
+ "car_id": "car_262",
+ "set": "test",
+ "car_type": "sedan/hatch",
+ "severity": "moderate",
+ "severity_basis": "9 parts replaced, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2024 Honda Accord",
+ "model_year": 2024,
+ "market": "US",
+ "vin": "1HGCY1F30RA055294",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "99064515",
+  "sale_date": "2026-02-19",
+  "location": "MA - North Boston",
+  "title_type": "CO BS",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1HGCY1F30RA055294",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/1-99064515/2024-Honda-Accord-1HGCY1F30RA055294",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/99064515",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "right side",
+  "rear right wheel"
+ ],
+ "airbags": "right curtain and seat side airbags deployed",
+ "runs_and_drives_on_arrival": "starts, not drivable",
+ "mileage": "16,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Side hit that broke off the right rear suspension and bent the front as well. The curtain airbag tore the headliner, several seat belts fired, and a bent front knuckle was found only at the frame shop.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "wheel",
+   "position": "rear right",
+   "damage": "heavy curb damage",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:08",
+   "evidence_url": "https://www.youtube.com/watch?v=V8yR_xYwGrQ&t=785s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "curtain airbag",
+   "position": "right",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:14",
+   "evidence_url": "https://www.youtube.com/watch?v=V8yR_xYwGrQ&t=11s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat side airbag",
+   "position": "front right",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:01",
+   "evidence_url": "https://www.youtube.com/watch?v=V8yR_xYwGrQ&t=58s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "headliner",
+   "position": "roof",
+   "damage": "torn in two places by the airbag",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:52",
+   "evidence_url": "https://www.youtube.com/watch?v=V8yR_xYwGrQ&t=229s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "front right, rear right and rear left",
+   "damage": "fired",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:06",
+   "evidence_url": "https://www.youtube.com/watch?v=V8yR_xYwGrQ&t=63s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "rear control arms",
+   "position": "rear right",
+   "damage": "broken off and twisted",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:49",
+   "evidence_url": "https://www.youtube.com/watch?v=V8yR_xYwGrQ&t=106s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear knuckle and strut",
+   "position": "rear right",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:06",
+   "evidence_url": "https://www.youtube.com/watch?v=V8yR_xYwGrQ&t=123s"
+  },
+  {
+   "where": "hidden",
+   "part": "tie rod",
+   "position": "rear or front right",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:08",
+   "evidence_url": "https://www.youtube.com/watch?v=V8yR_xYwGrQ&t=125s"
+  },
+  {
+   "where": "hidden",
+   "part": "steering knuckle",
+   "position": "front right",
+   "damage": "bent, found at the frame shop",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:53",
+   "evidence_url": "https://www.youtube.com/watch?v=V8yR_xYwGrQ&t=590s"
+  },
+  {
+   "where": "hidden",
+   "part": "wheel speed sensor",
+   "position": "one wheel",
+   "damage": "torn out, ABS light",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "3:22",
+   "evidence_url": "https://www.youtube.com/watch?v=V8yR_xYwGrQ&t=199s"
+  },
+  {
+   "where": "hidden",
+   "part": "airbag control module",
+   "position": "center console",
+   "damage": "crash codes stored",
+   "action": "reset",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:14",
+   "evidence_url": "https://www.youtube.com/watch?v=V8yR_xYwGrQ&t=791s"
+  },
+  {
+   "where": "hidden",
+   "part": "seat weight sensors",
+   "position": "front right",
+   "damage": "needed setting up after the seat change",
+   "action": "reset",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:28",
+   "evidence_url": "https://www.youtube.com/watch?v=V8yR_xYwGrQ&t=805s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Engine",
+  "subframe (first suspected, but fine)",
+  "body panels"
+ ],
+ "costs": {
+  "purchase_with_fees": 11889.0
+ },
+ "costs_currency": "USD",
+ "notes": "The bent knuckle was found only after the strut and control arm had already been replaced.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2024 Honda Accord From Copart For Just $12,000!",
+   "url": "https://www.youtube.com/watch?v=V8yR_xYwGrQ",
+   "captions": true
+  }
+ ]
+}

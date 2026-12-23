@@ -1,0 +1,156 @@
+{
+ "car_id": "car_355",
+ "set": "test",
+ "car_type": "sedan/hatch",
+ "severity": "moderate",
+ "severity_basis": "3 parts replaced, structural",
+ "loss_group": "collision/other",
+ "vehicle": "2021 Tesla Model 3 Standard Range Plus",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "5YJ3E1EA8MF089944",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "40365832",
+  "sale_date": null,
+  "location": null,
+  "title_type": null,
+  "listing_url": "https://autoauctionhistory.com/search/?vin=5YJ3E1EA8MF089944",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/1-40365832/2021-Tesla-MODEL-3-5YJ3E1EA8MF089944. The lookup site has no record of this lot, so the date, yard and title are not filled in.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/40365832",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "rear side"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes, steering off-center",
+ "mileage": "9,600",
+ "coverage": "full",
+ "read": "full transcript",
+ "summary": "Hit on the rear side. It looked like quarter panel skin damage only, but the wheel had been pushed in about an inch, so the rear subframe had to be replaced.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "quarter panel",
+   "position": "rear, one side",
+   "damage": "crushed and flapping loose",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:26",
+   "evidence_url": "https://www.youtube.com/watch?v=9d02nn9kvO4&t=383s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tail light",
+   "position": "rear, one side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:43",
+   "evidence_url": "https://www.youtube.com/watch?v=9d02nn9kvO4&t=160s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear door",
+   "position": "same side",
+   "damage": "slight dent and scratches",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:07",
+   "evidence_url": "https://www.youtube.com/watch?v=9d02nn9kvO4&t=184s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear bumper cover",
+   "position": "rear",
+   "damage": "damaged, repaired and repainted",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 2,
+   "timestamp": "4:17",
+   "evidence_url": "https://www.youtube.com/watch?v=3V6qh7n8fAc&t=254s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "light scratch, tow hook cover missing",
+   "action": "none",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:41",
+   "evidence_url": "https://www.youtube.com/watch?v=9d02nn9kvO4&t=98s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "rear subframe",
+   "position": "rear",
+   "damage": "pushed in by the wheel, about 1 in",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:59",
+   "evidence_url": "https://www.youtube.com/watch?v=9d02nn9kvO4&t=176s"
+  },
+  {
+   "where": "hidden",
+   "part": "wheel alignment",
+   "position": "whole car",
+   "damage": "off after the hit",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:54",
+   "evidence_url": "https://www.youtube.com/watch?v=9d02nn9kvO4&t=351s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Frame under the quarter skin",
+  "door opens and closes",
+  "interior",
+  "no warning lights"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The side is not stated.",
+ "channel": "SimplyBuiltOne",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Rebuilding a Wrecked 2021 Tesla Model 3 from Copart (part 1)",
+   "url": "https://www.youtube.com/watch?v=9d02nn9kvO4",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Rebuilding a Wrecked 2021 Tesla Model 3 From Copart (Part 2)",
+   "url": "https://www.youtube.com/watch?v=3V6qh7n8fAc",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "Rebuilding A Wrecked 2021 Tesla Model 3 From Copart (Part 3) Finally Complete!!",
+   "url": "https://www.youtube.com/watch?v=ufavsQ_6D3c",
+   "captions": true
+  }
+ ]
+}

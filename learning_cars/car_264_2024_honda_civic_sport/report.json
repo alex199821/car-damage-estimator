@@ -1,0 +1,109 @@
+{
+ "car_id": "car_264",
+ "set": "test",
+ "car_type": "sedan/hatch",
+ "severity": "moderate",
+ "severity_basis": "4 parts replaced, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2024 Honda Civic Sport",
+ "model_year": 2024,
+ "market": "US",
+ "vin": "2HGFE2F56RH572114",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "53714105",
+  "sale_date": "2025-07-16",
+  "location": "Copart rental vehicle sale",
+  "title_type": "FL CD",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=2HGFE2F56RH572114",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/1-53714105/2024-Honda-Civic-2HGFE2F56RH572114",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/53714105",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": "undercarriage damage; damage type unknown; starts only",
+ "loss_type": "underbody hit, transmission",
+ "impact_zones": [
+  "front underbody"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "starts, does not move",
+ "mileage": "17,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Rental car with a hit under the front. The lower radiator support and splash shield were broken. It would not move because someone had already swapped in a worn-out transmission with over 100,000 miles.",
+ "external_damage": [],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "lower radiator support",
+   "position": "front underside",
+   "damage": "broken and pushed back",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:52",
+   "evidence_url": "https://www.youtube.com/watch?v=p1Onx0iip8g&t=169s"
+  },
+  {
+   "where": "hidden",
+   "part": "splash shield",
+   "position": "front underside, center",
+   "damage": "large piece missing",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:33",
+   "evidence_url": "https://www.youtube.com/watch?v=p1Onx0iip8g&t=90s"
+  },
+  {
+   "where": "hidden",
+   "part": "transmission",
+   "position": "front",
+   "damage": "not the original, does not engage",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "6:51",
+   "evidence_url": "https://www.youtube.com/watch?v=p1Onx0iip8g&t=408s"
+  },
+  {
+   "where": "hidden",
+   "part": "transmission bolts and connectors",
+   "position": "front",
+   "damage": "missing, rounded, unplugged",
+   "action": "replace",
+   "cause": "prior_repair",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:56",
+   "evidence_url": "https://www.youtube.com/watch?v=p1Onx0iip8g&t=413s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Cooling fan",
+  "radiators (no leaks)",
+  "engine"
+ ],
+ "costs": {
+  "purchase_with_fees": 10639.0,
+  "used_transmission": 800.0
+ },
+ "costs_currency": "USD",
+ "notes": "The wrong transmission was installed before the sale. Bolts and connectors were missing.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2024 Honda Civic from Copart for $10,000!",
+   "url": "https://www.youtube.com/watch?v=p1Onx0iip8g",
+   "captions": true
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "car_id": "car_176",
+ "set": "test",
+ "car_type": "SUV/van",
+ "severity": "light",
+ "severity_basis": "4 parts replaced",
+ "loss_group": "collision/other",
+ "vehicle": "2020 Honda CR-V",
+ "model_year": 2020,
+ "market": "US",
+ "vin": "5J6RW1H51LA010220",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "43914442",
+  "sale_date": "2026-01-29",
+  "location": "Austin North",
+  "title_type": "Clear",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=5J6RW1H51LA010220",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/0-43914442/2020-Honda-CR-V-5J6RW1H51LA010220",
+  "other_listings": null,
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "unknown",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Front hit. Behind the bumper the radiator support had snapped in half and the condenser was damaged. The frame rails were fine. The airbag light stayed on until the module and a seat belt were reset.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front end panels",
+   "position": "front",
+   "damage": "damaged, not named one by one",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:05",
+   "evidence_url": "https://www.youtube.com/watch?v=HrfH-2LtLnc&t=62s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "seat belt",
+   "position": "front",
+   "damage": "locked by the crash data",
+   "action": "reset",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:54",
+   "evidence_url": "https://www.youtube.com/watch?v=HrfH-2LtLnc&t=531s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "radiator support",
+   "position": "front",
+   "damage": "snapped in half",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:44",
+   "evidence_url": "https://www.youtube.com/watch?v=HrfH-2LtLnc&t=101s"
+  },
+  {
+   "where": "hidden",
+   "part": "a/c condenser",
+   "position": "front",
+   "damage": "damaged at the bottom",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:53",
+   "evidence_url": "https://www.youtube.com/watch?v=HrfH-2LtLnc&t=110s"
+  },
+  {
+   "where": "hidden",
+   "part": "front crash sensor",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:55",
+   "evidence_url": "https://www.youtube.com/watch?v=HrfH-2LtLnc&t=472s"
+  },
+  {
+   "where": "hidden",
+   "part": "airbag control module",
+   "position": "cabin",
+   "damage": "crash data stored, warning light on",
+   "action": "reset",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:53",
+   "evidence_url": "https://www.youtube.com/watch?v=HrfH-2LtLnc&t=530s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Frame rails",
+  "cooling pipes",
+  "front sensors work after the repair"
+ ],
+ "costs": {
+  "purchase_with_fees": 11100.0
+ },
+ "costs_currency": "USD",
+ "notes": "The repair paint had heavy orange peel and had to be redone.",
+ "channel": "M.V. Auto Styling",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Copart Gamble: Rebuilding A Totaled 2020 Honda CR-V!!",
+   "url": "https://www.youtube.com/watch?v=HrfH-2LtLnc",
+   "captions": true
+  }
+ ]
+}

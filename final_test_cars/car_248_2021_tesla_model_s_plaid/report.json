@@ -1,0 +1,241 @@
+{
+ "car_id": "car_248",
+ "set": "training",
+ "car_type": "sedan/hatch",
+ "severity": "moderate",
+ "severity_basis": "11 parts replaced, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2021 Tesla Model S Plaid",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "5YJSA1E68MF441519",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "65911075",
+  "sale_date": "2025-09-25",
+  "location": "KS - Kansas City",
+  "title_type": "VA CT",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=5YJSA1E68MF441519",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/1-65911075/2021-Tesla-MODEL-S-5YJSA1E68MF441519",
+  "other_listings": "same lot also offered 2025-08-05; Copart lot 75670985, 2026-02-27 (KY - Walton)",
+  "copart_lot_url": "https://www.copart.com/lot/65911075",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": "clean title",
+ "loss_type": "collision",
+ "impact_zones": [
+  "right rear wheel"
+ ],
+ "airbags": "side airbags deployed",
+ "runs_and_drives_on_arrival": "no, no power and no key",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "A hit on the right rear wheel broke the rear hub and arms and set off side airbags. That cut the power through the pyro fuse, and the car stayed dead until a low-voltage battery and a front controller were replaced.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front edge",
+   "damage": "dent",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:55",
+   "evidence_url": "https://www.youtube.com/watch?v=pf-k0QUvStI&t=52s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel",
+   "position": "rear right",
+   "damage": "hit hard",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:01",
+   "evidence_url": "https://www.youtube.com/watch?v=pf-k0QUvStI&t=58s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "cracked",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:38",
+   "evidence_url": "https://www.youtube.com/watch?v=pf-k0QUvStI&t=95s"
+  },
+  {
+   "where": "external_visible",
+   "part": "glass roof",
+   "position": "roof",
+   "damage": "cracked at the corner",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:26",
+   "evidence_url": "https://www.youtube.com/watch?v=pf-k0QUvStI&t=143s"
+  },
+  {
+   "where": "external_visible",
+   "part": "trunk lid",
+   "position": "rear",
+   "damage": "dent from a forklift",
+   "action": "repair",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:29",
+   "evidence_url": "https://www.youtube.com/watch?v=pf-k0QUvStI&t=146s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "two forklift marks",
+   "action": "repair",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "24:34",
+   "evidence_url": "https://www.youtube.com/watch?v=pf-k0QUvStI&t=1471s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear bumper cover",
+   "position": "rear",
+   "damage": "scuffed",
+   "action": "repair",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:13",
+   "evidence_url": "https://www.youtube.com/watch?v=pf-k0QUvStI&t=70s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "side airbags",
+   "position": "right",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:21",
+   "evidence_url": "https://www.youtube.com/watch?v=pf-k0QUvStI&t=258s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belt",
+   "position": "front left",
+   "damage": "fired",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "19:23",
+   "evidence_url": "https://www.youtube.com/watch?v=pf-k0QUvStI&t=1160s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "pyro fuse",
+   "position": "high-voltage battery",
+   "damage": "probably fired",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "4:26",
+   "evidence_url": "https://www.youtube.com/watch?v=pf-k0QUvStI&t=263s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear hub carrier",
+   "position": "rear right",
+   "damage": "broken in three or four places",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "15:22",
+   "evidence_url": "https://www.youtube.com/watch?v=pf-k0QUvStI&t=919s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear suspension arms",
+   "position": "rear right",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "15:28",
+   "evidence_url": "https://www.youtube.com/watch?v=pf-k0QUvStI&t=925s"
+  },
+  {
+   "where": "hidden",
+   "part": "low-voltage battery",
+   "position": "front",
+   "damage": "dead",
+   "action": "replace",
+   "cause": "mechanical_failure",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:21",
+   "evidence_url": "https://www.youtube.com/watch?v=pf-k0QUvStI&t=438s"
+  },
+  {
+   "where": "hidden",
+   "part": "front body controller",
+   "position": "front",
+   "damage": "failed, car had no power",
+   "action": "replace",
+   "cause": "mechanical_failure",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:53",
+   "evidence_url": "https://www.youtube.com/watch?v=pf-k0QUvStI&t=650s"
+  },
+  {
+   "where": "hidden",
+   "part": "front trunk cover",
+   "position": "front",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "23:11",
+   "evidence_url": "https://www.youtube.com/watch?v=pf-k0QUvStI&t=1388s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Most body panels"
+ ],
+ "costs": {
+  "purchase": 23000.0
+ },
+ "costs_currency": "USD",
+ "notes": "The trunk dent and bumper damage came from the yard forklift and were not in the Copart photos.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2021 Tesla Model S PLAID From Copart for $23,000!",
+   "url": "https://www.youtube.com/watch?v=pf-k0QUvStI",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

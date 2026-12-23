@@ -1,0 +1,131 @@
+{
+ "car_id": "car_214",
+ "set": "test",
+ "car_type": "SUV/van",
+ "severity": "heavy",
+ "severity_basis": "3 parts replaced, structural, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2023 Jeep Wrangler Rubicon",
+ "model_year": 2023,
+ "market": "US",
+ "vin": "1C4HJXFN8PW595845",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "76819285",
+  "sale_date": "2026-04-13",
+  "location": "AR - FAYETTEVILLE",
+  "title_type": "AR ST",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1C4HJXFN8PW595845",
+  "why": "the video buys it at a yard in Fayetteville, Arkansas and says it has a salvage title; white 2023 Wrangler Rubicon four-door with the RUBICON hood decal and stock wheels, front corner hit in the listing photo, as in the thumbnail; sold 5 days before the first video; the only Rubicon sold at Fayetteville in the months before",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/76819285",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "live auction in Fayetteville, Arkansas (house not named in the passages)",
+ "listed_damage": "run and drive",
+ "loss_type": "collision",
+ "impact_zones": [
+  "front corner"
+ ],
+ "airbags": "one deployed",
+ "runs_and_drives_on_arrival": "yes, driven 700 miles home",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Front corner hit that pushed the bumper sideways and bent the front of the frame. The sway bar touched the spring, which gave a steering shake on the road. After a frame pull it needed a bumper, one airbag and one seat belt.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper",
+   "position": "front",
+   "damage": "pushed sideways",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "4:42",
+   "evidence_url": "https://www.youtube.com/watch?v=V0N5ikMpZgA&t=279s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "airbag",
+   "position": "front",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "3:40",
+   "evidence_url": "https://www.youtube.com/watch?v=V0N5ikMpZgA&t=217s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belt",
+   "position": "front",
+   "damage": "fired",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "18:40",
+   "evidence_url": "https://www.youtube.com/watch?v=V0N5ikMpZgA&t=1117s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "frame end",
+   "position": "front, one side",
+   "damage": "bent sideways",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "0:07",
+   "evidence_url": "https://www.youtube.com/watch?v=V0N5ikMpZgA&t=4s"
+  },
+  {
+   "where": "hidden",
+   "part": "sway bar",
+   "position": "front",
+   "damage": "shifted, touching the spring",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "17:42",
+   "evidence_url": "https://www.youtube.com/watch?v=LvX2LDqQ_pM&t=1059s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Engine",
+  "cooling system",
+  "lights",
+  "doors",
+  "other side"
+ ],
+ "costs": {
+  "winning_bid": 15985.0,
+  "total": 18000.0
+ },
+ "costs_currency": "USD",
+ "notes": "The airbag light went off by itself after the airbag and seat belt were replaced; the module did not need a reset.",
+ "channel": "Niko Brothers",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I WON This Wrecked 2023 Jeep Wrangler Rubicon & Drove It 700 Miles Back!",
+   "url": "https://www.youtube.com/watch?v=LvX2LDqQ_pM",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "I Risked It on a Wrecked 2023 Jeep Rubicon… Here’s What It Cost Me",
+   "url": "https://www.youtube.com/watch?v=V0N5ikMpZgA",
+   "captions": true
+  }
+ ]
+}

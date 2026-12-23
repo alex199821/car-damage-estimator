@@ -1,0 +1,110 @@
+{
+ "car_id": "car_727",
+ "set": "test",
+ "car_type": "sedan/hatch",
+ "severity": "light",
+ "severity_basis": "1 parts replaced",
+ "loss_group": "flood",
+ "vehicle": "2021 Kia K5 LXS 1.6T (white)",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "5XXG14J27MG026215",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "52294101",
+  "sale_date": "2022-08-09",
+  "location": null,
+  "title_type": "CA SC",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=5XXG14J27MG026215",
+  "why": "white 2021 K5 LXS (1.6T), flood car, 2,601 mi exact (video: \"2 601 miles on the odometer\"), Copart walkaround published the day of the sale, listing photo shows the same white K5",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/52294101",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart (Oklahoma City)",
+ "listed_damage": "water/flood",
+ "loss_type": "flood",
+ "impact_zones": [
+  "none",
+  "flood"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "powers up after a jump, dash systems check passes; engine start not shown",
+ "mileage": "2,601",
+ "coverage": "first_look",
+ "read": "damage passages",
+ "summary": "A 2,601-mile 2021 K5 flood car that sat at Copart for over a year. Inside it barely smells of flood because water got in through a window left down. The real worry is water in the cylinders: after a year he expects the engine to be seized and the cylinder walls rusted. The oil looks clean, but on a car that has sat this long the water separates out. The 12 V battery still had almost 5 V. The front bumper is chewed up from being moved around the yard. Body, tires and key fob are fine.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper",
+   "position": "front",
+   "damage": "chewed up from yard moves",
+   "action": "repair",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:06",
+   "evidence_url": "https://www.youtube.com/watch?v=4aGzGOHbsYI&t=63s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "interior",
+   "position": "cabin",
+   "damage": "water came in through an open or broken window",
+   "action": "clean",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:03",
+   "evidence_url": "https://www.youtube.com/watch?v=4aGzGOHbsYI&t=120s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "engine",
+   "position": "engine bay",
+   "damage": "possible water in cylinders, may be seized",
+   "action": "unknown",
+   "cause": "flood",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "3:25",
+   "evidence_url": "https://www.youtube.com/watch?v=4aGzGOHbsYI&t=202s"
+  },
+  {
+   "where": "hidden",
+   "part": "12v battery",
+   "position": "engine bay",
+   "damage": "nearly flat after a year",
+   "action": "replace",
+   "cause": "flood",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "4:15",
+   "evidence_url": "https://www.youtube.com/watch?v=4aGzGOHbsYI&t=252s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Body",
+  "tires",
+  "key fob and remote start",
+  "dash systems check"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": null,
+ "channel": "Auto Auction Rebuilds",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Copart Walk Around 8-9-22 + Flood 2021 Kia K5 Turbo!!! $3500!!",
+   "url": "https://www.youtube.com/watch?v=4aGzGOHbsYI",
+   "captions": true
+  }
+ ]
+}

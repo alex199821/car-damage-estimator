@@ -1,0 +1,155 @@
+{
+ "car_id": "car_257",
+ "set": "training",
+ "car_type": "SUV/van",
+ "severity": "light",
+ "severity_basis": "5 parts replaced",
+ "loss_group": "theft",
+ "vehicle": "2023 Ford Bronco Sport Heritage",
+ "model_year": 2023,
+ "market": "US",
+ "vin": "3FMCR9G6XPRE10568",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "45711105",
+  "sale_date": "2025-03-10",
+  "location": "CO - Colorado Springs",
+  "title_type": "CO BS",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=3FMCR9G6XPRE10568",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/1-45711105/2023-Ford-Bronco-3FMCR9G6XPRE10568",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/45711105",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": "biohazard/chemical; no keys",
+ "loss_type": "theft, biohazard, rear damage",
+ "impact_zones": [
+  "rear"
+ ],
+ "airbags": "not mentioned",
+ "runs_and_drives_on_arrival": "unknown",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Stolen car listed as biohazard. Visible work was a rear bumper, tail light, dented tailgate and windshield. The mirror, camera and rain sensor wiring had been cut and the headliner was burned.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "rear bumper cover",
+   "position": "rear",
+   "damage": "hit",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:44",
+   "evidence_url": "https://www.youtube.com/watch?v=EiUpukZFJAc&t=41s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tailgate",
+   "position": "rear",
+   "damage": "two dents",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:07",
+   "evidence_url": "https://www.youtube.com/watch?v=EiUpukZFJAc&t=64s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tail light",
+   "position": "rear, one side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:01",
+   "evidence_url": "https://www.youtube.com/watch?v=EiUpukZFJAc&t=58s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:27",
+   "evidence_url": "https://www.youtube.com/watch?v=EiUpukZFJAc&t=84s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "headliner",
+   "position": "roof",
+   "damage": "symbols burned into it",
+   "action": "repair",
+   "cause": "vandalism",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:36",
+   "evidence_url": "https://www.youtube.com/watch?v=EiUpukZFJAc&t=93s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "inside mirror, front camera and rain sensor",
+   "position": "windshield",
+   "damage": "taken off, wires cut",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:30",
+   "evidence_url": "https://www.youtube.com/watch?v=EiUpukZFJAc&t=87s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "mirror wiring harness",
+   "position": "roof",
+   "damage": "cut",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:32",
+   "evidence_url": "https://www.youtube.com/watch?v=EiUpukZFJAc&t=509s"
+  },
+  {
+   "where": "hidden",
+   "part": "parking sensor",
+   "position": "rear left inner",
+   "damage": "fault, loose connector",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:34",
+   "evidence_url": "https://www.youtube.com/watch?v=EiUpukZFJAc&t=571s"
+  }
+ ],
+ "confirmed_undamaged": [],
+ "costs": {
+  "purchase": 11000.0
+ },
+ "costs_currency": "USD",
+ "notes": null,
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Complete 2023 Ford Bronco Restoration | Start to Finish",
+   "url": "https://www.youtube.com/watch?v=EiUpukZFJAc",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

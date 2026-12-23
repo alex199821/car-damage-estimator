@@ -1,0 +1,173 @@
+{
+ "car_id": "car_273",
+ "set": "test",
+ "car_type": "sedan/hatch",
+ "severity": "moderate",
+ "severity_basis": "5 parts replaced, powertrain",
+ "loss_group": "theft",
+ "vehicle": "2026 Acura Integra",
+ "model_year": 2026,
+ "market": "US",
+ "vin": "19UDE4H34TA008160",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "44828472",
+  "sale_date": "2026-09-15",
+  "location": "Long Island",
+  "title_type": "Non-Repairable",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=19UDE4H34TA008160",
+  "why": "black, New York, runs and drives; mileage range 600-800 (video 700); color compared with the video thumbnail",
+  "other_listings": "same lot also offered 2026-09-03, 09-08",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI",
+ "listed_damage": "run and drive; no lights on the dash",
+ "loss_type": "theft recovery, front hit with an unfinished repair",
+ "impact_zones": [
+  "front",
+  "engine mount"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "starts, engine hanging loose",
+ "mileage": "700",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Almost new car that looked undamaged. An insurer had started the repair with a new bumper and shields, then stopped. Underneath, all three engine mount bolts were broken off, the valve and timing covers cracked, an axle was pulled out and both headlights were patched with holes in them.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "headlights",
+   "position": "front, both sides",
+   "damage": "holes and glued tabs",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "14:25",
+   "evidence_url": "https://www.youtube.com/watch?v=SaJs9y9f4bg&t=862s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fog light and air duct",
+   "position": "front, one side",
+   "damage": "missing, taped over",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:53",
+   "evidence_url": "https://www.youtube.com/watch?v=SaJs9y9f4bg&t=230s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "engine mount studs",
+   "position": "engine",
+   "damage": "all three broken off",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:25",
+   "evidence_url": "https://www.youtube.com/watch?v=SaJs9y9f4bg&t=142s"
+  },
+  {
+   "where": "hidden",
+   "part": "valve cover",
+   "position": "engine",
+   "damage": "hole",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:19",
+   "evidence_url": "https://www.youtube.com/watch?v=SaJs9y9f4bg&t=556s"
+  },
+  {
+   "where": "hidden",
+   "part": "timing cover",
+   "position": "engine",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "9:24",
+   "evidence_url": "https://www.youtube.com/watch?v=SaJs9y9f4bg&t=561s"
+  },
+  {
+   "where": "hidden",
+   "part": "front axle shaft",
+   "position": "front, one side",
+   "damage": "pulled out",
+   "action": "refit",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:09",
+   "evidence_url": "https://www.youtube.com/watch?v=SaJs9y9f4bg&t=306s"
+  },
+  {
+   "where": "hidden",
+   "part": "washer tank, pump and filler neck",
+   "position": "front",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:19",
+   "evidence_url": "https://www.youtube.com/watch?v=SaJs9y9f4bg&t=736s"
+  },
+  {
+   "where": "hidden",
+   "part": "air intake hose",
+   "position": "engine",
+   "damage": "loose, boost fault code",
+   "action": "refit",
+   "cause": "prior_repair",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "21:07",
+   "evidence_url": "https://www.youtube.com/watch?v=SaJs9y9f4bg&t=1264s"
+  },
+  {
+   "where": "hidden",
+   "part": "air conditioning",
+   "position": "front",
+   "damage": "empty, no cooling",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "20:11",
+   "evidence_url": "https://www.youtube.com/watch?v=SaJs9y9f4bg&t=1208s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Oil pan",
+  "headliner",
+  "splash shields (new)",
+  "brakes"
+ ],
+ "costs": {
+  "purchase": 14540.0,
+  "transport": 900.0,
+  "total_cost": 20540.0
+ },
+ "costs_currency": "USD",
+ "notes": "The new bumper hid the damage in the photos. The insurer's repair had glued the broken headlight tabs.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2026 Acura Integra From IAAI For Just $15,000!",
+   "url": "https://www.youtube.com/watch?v=SaJs9y9f4bg",
+   "captions": true
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "car_id": "car_260",
+ "set": "training",
+ "car_type": "SUV/van",
+ "severity": "light",
+ "severity_basis": "3 parts replaced",
+ "loss_group": "flood",
+ "vehicle": "2023 Chevrolet Tahoe Z71",
+ "model_year": 2023,
+ "market": "US",
+ "vin": "1GNSKPKDXPR414265",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "64432025",
+  "sale_date": "2025-08-07",
+  "location": "NM - ALBUQUERQUE",
+  "title_type": "NM NR",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1GNSKPKDXPR414265",
+  "why": "the video says it was shipped from Albuquerque; gray 2023 Tahoe Z71, as in the thumbnail; listing photo shows front and left side damage; the only Tahoe Z71 sold at Copart Albuquerque in the months before the video; 14,687 miles (video gives none)",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/64432025",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "drove into deep water",
+ "impact_zones": [
+  "front",
+  "left side"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": null,
+ "coverage": "full",
+ "read": "full transcript",
+ "summary": "Hit deep water at speed. The water pushed both front fenders back into the doors and packed the engine bay with mud up to the throttle body, but the cabin and electrical connectors stayed dry.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front fender",
+   "position": "left",
+   "damage": "pushed back into the door",
+   "action": "replace",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:45",
+   "evidence_url": "https://www.youtube.com/watch?v=ESjFqiXeDVo&t=42s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front fender",
+   "position": "right",
+   "damage": "pushed back",
+   "action": "replace",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:44",
+   "evidence_url": "https://www.youtube.com/watch?v=ESjFqiXeDVo&t=101s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front and rear doors",
+   "position": "left",
+   "damage": "dents and scratches along the bottom",
+   "action": "repair",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:29",
+   "evidence_url": "https://www.youtube.com/watch?v=ESjFqiXeDVo&t=746s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front door",
+   "position": "right",
+   "damage": "scratches",
+   "action": "repair",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:09",
+   "evidence_url": "https://www.youtube.com/watch?v=ESjFqiXeDVo&t=726s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "scratched",
+   "action": "repair",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:26",
+   "evidence_url": "https://www.youtube.com/watch?v=ESjFqiXeDVo&t=743s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlight or marker light",
+   "position": "front",
+   "damage": "needs replacing",
+   "action": "replace",
+   "cause": "flood",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "11:47",
+   "evidence_url": "https://www.youtube.com/watch?v=ESjFqiXeDVo&t=704s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "engine bay",
+   "position": "front",
+   "damage": "packed with mud, grass and sticks; water line halfway up the throttle body",
+   "action": "clean",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:13",
+   "evidence_url": "https://www.youtube.com/watch?v=ESjFqiXeDVo&t=310s"
+  },
+  {
+   "where": "hidden",
+   "part": "underbody",
+   "position": "transmission and fuel tank",
+   "damage": "mud packed on top; both lowered for cleaning",
+   "action": "clean",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:04",
+   "evidence_url": "https://www.youtube.com/watch?v=ESjFqiXeDVo&t=241s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Cabin dry, seats work",
+  "electrical connectors dry",
+  "engine and starter"
+ ],
+ "costs": {
+  "purchase_with_fees": 30019.0,
+  "transport": 1000.0,
+  "mechanical_labor": 1700.0,
+  "fenders": 500.0,
+  "paint_materials": 650.0,
+  "body_labor": 1420.0,
+  "total": 35289.0
+ },
+ "costs_currency": "USD",
+ "notes": "The check-engine light after the repair came from sensors and fans the shop had left unplugged, so it is not listed as damage.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2023 Chevy Tahoe Z71 From Copart for $30,000!",
+   "url": "https://www.youtube.com/watch?v=ESjFqiXeDVo",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

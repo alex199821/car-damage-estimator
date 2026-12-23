@@ -1,0 +1,326 @@
+{
+ "car_id": "car_274",
+ "set": "test",
+ "car_type": "SUV/van",
+ "severity": "heavy",
+ "severity_basis": "7 parts replaced, structural, airbags, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2020 Subaru Forester Sport",
+ "model_year": 2020,
+ "market": "US",
+ "vin": "JF2SKAMC2LH539921",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "41073260",
+  "sale_date": "2020-09-03",
+  "location": null,
+  "title_type": "Texas salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=JF2SKAMC2LH539921",
+  "why": "Only 2020 Forester with exactly 384 miles, as said in the video; white Sport with a front hit.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/41073260",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAA or Copart (the speaker names both)",
+ "listed_damage": "several body parts already removed",
+ "loss_type": "collision",
+ "impact_zones": [
+  "front left",
+  "side",
+  "rear"
+ ],
+ "airbags": "both curtain airbags deployed",
+ "runs_and_drives_on_arrival": "battery dead",
+ "mileage": "384",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Almost new car with the front wheel broken off its knuckle. Fender, front door, bumper and headlight had been taken off. A body shop then found a big gap in the body structure and a pushed-in rear panel behind the bumper.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "taken off, damaged",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "1:53",
+   "evidence_url": "https://www.youtube.com/watch?v=eJWfhhRHhGM&t=110s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlight",
+   "position": "front left",
+   "damage": "tab broken",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "2:12",
+   "evidence_url": "https://www.youtube.com/watch?v=eJWfhhRHhGM&t=129s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front, one side",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:30",
+   "evidence_url": "https://www.youtube.com/watch?v=8uRcOzNAZZg&t=147s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front door",
+   "position": "one side",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:09",
+   "evidence_url": "https://www.youtube.com/watch?v=8uRcOzNAZZg&t=666s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear door",
+   "position": "one side",
+   "damage": "damaged",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 7,
+   "timestamp": "3:57",
+   "evidence_url": "https://www.youtube.com/watch?v=zHbW2YIm7wI&t=234s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear bumper cover",
+   "position": "rear",
+   "damage": "taken off, damaged",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:25",
+   "evidence_url": "https://www.youtube.com/watch?v=8uRcOzNAZZg&t=322s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "out of line",
+   "action": "refit",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 6,
+   "timestamp": "7:08",
+   "evidence_url": "https://www.youtube.com/watch?v=GzN6rNJldrk&t=425s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "curtain airbags",
+   "position": "both sides",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:10",
+   "evidence_url": "https://www.youtube.com/watch?v=8uRcOzNAZZg&t=427s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat side airbag",
+   "position": "front",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 4,
+   "timestamp": "6:18",
+   "evidence_url": "https://www.youtube.com/watch?v=eJWfhhRHhGM&t=375s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "all",
+   "damage": "locked",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:06",
+   "evidence_url": "https://www.youtube.com/watch?v=8uRcOzNAZZg&t=483s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "steering knuckle",
+   "position": "front, one side",
+   "damage": "broken off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:05",
+   "evidence_url": "https://www.youtube.com/watch?v=8uRcOzNAZZg&t=62s"
+  },
+  {
+   "where": "hidden",
+   "part": "strut",
+   "position": "front, one side",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:13",
+   "evidence_url": "https://www.youtube.com/watch?v=8uRcOzNAZZg&t=70s"
+  },
+  {
+   "where": "hidden",
+   "part": "cv axle",
+   "position": "front, one side",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:43",
+   "evidence_url": "https://www.youtube.com/watch?v=8uRcOzNAZZg&t=100s"
+  },
+  {
+   "where": "hidden",
+   "part": "lower control arm",
+   "position": "front, one side",
+   "damage": "may be bent",
+   "action": "unknown",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 3,
+   "timestamp": "5:00",
+   "evidence_url": "https://www.youtube.com/watch?v=fblnA25jCic&t=297s"
+  },
+  {
+   "where": "hidden",
+   "part": "front body structure",
+   "position": "front",
+   "damage": "pushed sideways",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 6,
+   "timestamp": "7:13",
+   "evidence_url": "https://www.youtube.com/watch?v=GzN6rNJldrk&t=430s"
+  },
+  {
+   "where": "hidden",
+   "part": "body structure behind the panel",
+   "position": "side or rear",
+   "damage": "large gap",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 7,
+   "timestamp": "2:07",
+   "evidence_url": "https://www.youtube.com/watch?v=zHbW2YIm7wI&t=124s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear panel",
+   "position": "rear",
+   "damage": "pushed in",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 6,
+   "timestamp": "6:11",
+   "evidence_url": "https://www.youtube.com/watch?v=GzN6rNJldrk&t=368s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Engine",
+  "wheels",
+  "interior"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "A body shop did the frame pulling and structure work.",
+ "channel": "Nobori Auto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "We Bought a Totaled 2020 Subaru Forester Sport",
+   "url": "https://www.youtube.com/watch?v=8uRcOzNAZZg",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Removing Seat Belts From Our Totaled 2020 Subaru Forester Sport",
+   "url": "https://www.youtube.com/watch?v=FigKdml0BSk",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "Tearing Out Damaged Suspension From Our Totaled 2020 Subaru Forester Sport",
+   "url": "https://www.youtube.com/watch?v=fblnA25jCic",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "Totaled 2020 Subaru Forester Sport Getting Ready for Reassembly",
+   "url": "https://www.youtube.com/watch?v=eJWfhhRHhGM",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "Lowering the 2020 Forester Sport with Tein Endurapro Plus & RS-R Springs",
+   "url": "https://www.youtube.com/watch?v=8jXxiNciXc0",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "Cutting Apart the 2020 Forester Sport... Worse Than We Thought",
+   "url": "https://www.youtube.com/watch?v=GzN6rNJldrk",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "Painting Our Wrecked 2020 Subaru Forester Sport",
+   "url": "https://www.youtube.com/watch?v=zHbW2YIm7wI",
+   "captions": true
+  },
+  {
+   "part": 8,
+   "title": "Our 2020 Subaru Forester Sport Is Finally Legal",
+   "url": "https://www.youtube.com/watch?v=snqKmefSE_Q",
+   "captions": true
+  },
+  {
+   "part": 9,
+   "title": "Road Tripping Our Copart Rebuild 2020 Subaru Forester Sport",
+   "url": "https://www.youtube.com/watch?v=MdLAw6esPz0",
+   "captions": true
+  },
+  {
+   "part": 10,
+   "title": "Surprised With Upgrades! Subaru Forester Sport",
+   "url": "https://www.youtube.com/watch?v=8LTxoxNduWE",
+   "captions": true
+  },
+  {
+   "part": 11,
+   "title": "Rebuilding a 2020 Subaru Forester Sport in 10 Minutes",
+   "url": "https://www.youtube.com/watch?v=QcVTBJbEdfc",
+   "captions": true
+  }
+ ]
+}

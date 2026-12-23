@@ -1,0 +1,124 @@
+{
+ "car_id": "car_276",
+ "set": "test",
+ "car_type": "pickup",
+ "severity": "light",
+ "severity_basis": "5 parts replaced",
+ "loss_group": "collision/other",
+ "vehicle": "2025 Toyota Tundra SR5",
+ "model_year": 2025,
+ "market": "US",
+ "vin": "5TFLA5DBXSX246728",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "56977375",
+  "sale_date": "2026-03-12",
+  "location": "TN - Knoxville",
+  "title_type": "TN salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=5TFLA5DBXSX246728",
+  "why": "only 2025 Tundra found with 8,800-8,870 miles (video 8,835); same white CrewMax; sold 3 weeks before the video. Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/56977375",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front left"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "8,835",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Light front hit. The bumper, grille and its shutter broke, and an extra radiator on the left had a cracked fitting. No metal bracket was bent and all warning lights went off after a short drive.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper pieces",
+   "position": "front left",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "17:58",
+   "evidence_url": "https://www.youtube.com/watch?v=cBg3QcIkO2U&t=1075s"
+  },
+  {
+   "where": "external_visible",
+   "part": "grille",
+   "position": "front",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:27",
+   "evidence_url": "https://www.youtube.com/watch?v=cBg3QcIkO2U&t=264s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "grille shutter",
+   "position": "front",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:27",
+   "evidence_url": "https://www.youtube.com/watch?v=cBg3QcIkO2U&t=264s"
+  },
+  {
+   "where": "hidden",
+   "part": "auxiliary radiator",
+   "position": "front left",
+   "damage": "fitting cracked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:36",
+   "evidence_url": "https://www.youtube.com/watch?v=cBg3QcIkO2U&t=513s"
+  },
+  {
+   "where": "hidden",
+   "part": "outside temperature sensor",
+   "position": "front",
+   "damage": "lost in the crash",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "15:56",
+   "evidence_url": "https://www.youtube.com/watch?v=cBg3QcIkO2U&t=953s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Right side",
+  "all metal brackets",
+  "interior",
+  "engine"
+ ],
+ "costs": {
+  "winning_bid": 27250.0,
+  "auction_fees": 2313.0,
+  "parts": 1537.0
+ },
+ "costs_currency": "USD",
+ "notes": null,
+ "channel": "Orange Wires Garage",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a WRECKED 2025 Toyota Tundra from COPART | Wrecked to UNWRECKED",
+   "url": "https://www.youtube.com/watch?v=cBg3QcIkO2U",
+   "captions": true
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "car_id": "car_075",
+ "set": "test",
+ "car_type": "SUV/van",
+ "severity": "light",
+ "severity_basis": "4 parts replaced",
+ "loss_group": "fire",
+ "vehicle": "2024 Subaru Ascent Limited 7-passenger (white)",
+ "model_year": 2024,
+ "market": "US",
+ "vin": "4S4WMAUD8R3419206",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "39943620",
+  "sale_date": "2024-09-11",
+  "location": "Oklahoma City",
+  "title_type": "CLEAR-OK",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=4S4WMAUD8R3419206",
+  "why": "white 2024 Ascent Limited, 6,367 mi exact (video: \"6,000 367\"), IAA Oklahoma City where the channel films, interior fire with clean exterior as in the photo, sold 1 week before the video. Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI (Oklahoma City)",
+ "listed_damage": "burn - interior",
+ "loss_type": "fire (interior, rear)",
+ "impact_zones": [
+  "none"
+ ],
+ "airbags": "not deployed, airbag warnings on",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "6,367",
+ "coverage": "first_look",
+ "read": "damage passages",
+ "summary": "Interior fire in the rear of a nearly new SUV. The outside has no dents or hail, and the engine bay is clean with the battery still connected. In the back the headliner was removed. There is fire damage near the sunroof, and the paint and trim are discolored from heat. Wiring and a part with heavy cables are melted and were disconnected, and a seat belt is melted. The car runs but smells of smoke and shows airbag and lane-keep errors. The tailgate still works.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "paint",
+   "position": "rear, interior side",
+   "damage": "discolored by heat",
+   "action": "repaint",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:11",
+   "evidence_url": "https://www.youtube.com/watch?v=fIXeZCVRrZE&t=128s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "headliner",
+   "position": "interior, rear",
+   "damage": "removed, fire damage near sunroof",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:48",
+   "evidence_url": "https://www.youtube.com/watch?v=fIXeZCVRrZE&t=105s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belt",
+   "position": "interior, rear",
+   "damage": "melted",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:03",
+   "evidence_url": "https://www.youtube.com/watch?v=fIXeZCVRrZE&t=180s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "interior trim",
+   "position": "interior, rear",
+   "damage": "heat discolored, smoke smell",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:10",
+   "evidence_url": "https://www.youtube.com/watch?v=fIXeZCVRrZE&t=247s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "wiring",
+   "position": "interior, rear",
+   "damage": "melted",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:34",
+   "evidence_url": "https://www.youtube.com/watch?v=fIXeZCVRrZE&t=151s"
+  },
+  {
+   "where": "hidden",
+   "part": "electronics",
+   "position": "interior",
+   "damage": "airbag and lane keep errors",
+   "action": "repair",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:45",
+   "evidence_url": "https://www.youtube.com/watch?v=fIXeZCVRrZE&t=282s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Exterior body",
+  "engine bay",
+  "tailgate",
+  "most modules"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": null,
+ "channel": "Auto Auction Rebuilds",
+ "videos": [
+  {
+   "part": 1,
+   "title": "A Brand New 2024 Subaru Caught Fire - How?",
+   "url": "https://www.youtube.com/watch?v=fIXeZCVRrZE",
+   "captions": true
+  }
+ ]
+}

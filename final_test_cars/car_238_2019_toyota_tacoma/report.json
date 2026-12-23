@@ -1,0 +1,136 @@
+{
+ "car_id": "car_238",
+ "set": "training",
+ "car_type": "pickup",
+ "severity": "light",
+ "severity_basis": "5 parts replaced",
+ "loss_group": "theft",
+ "vehicle": "2019 Toyota Tacoma",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "3TMCZ5AN0KM220698",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "46337144",
+  "sale_date": "2026-11-16",
+  "location": "Albuquerque",
+  "title_type": "Non-repairable",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=3TMCZ5AN0KM220698",
+  "why": "White Tacoma with black wheels, same photo as in the thumbnail; the video says it came from Albuquerque.",
+  "other_listings": "Same lot also offered 2026-11-13",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI",
+ "listed_damage": null,
+ "loss_type": "theft recovery, rear damage",
+ "impact_zones": [
+  "rear"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "80,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Recovered theft truck full of trash with a rear hit. It only needed a tailgate, rear bumper, tail light and tires. Nothing was cut or pulled in the cabin.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "tailgate",
+   "position": "rear",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:15",
+   "evidence_url": "https://www.youtube.com/watch?v=4Pk3Ra6ju4Y&t=192s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear bumper",
+   "position": "rear",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:17",
+   "evidence_url": "https://www.youtube.com/watch?v=4Pk3Ra6ju4Y&t=194s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tail light",
+   "position": "rear, one side",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:19",
+   "evidence_url": "https://www.youtube.com/watch?v=4Pk3Ra6ju4Y&t=196s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tire",
+   "position": "one",
+   "damage": "sidewall damaged",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "17:12",
+   "evidence_url": "https://www.youtube.com/watch?v=4Pk3Ra6ju4Y&t=1029s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tires",
+   "position": "other three",
+   "damage": "worn",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "17:17",
+   "evidence_url": "https://www.youtube.com/watch?v=4Pk3Ra6ju4Y&t=1034s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "cabin",
+   "position": "whole",
+   "damage": "full of trash",
+   "action": "clean",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:11",
+   "evidence_url": "https://www.youtube.com/watch?v=4Pk3Ra6ju4Y&t=8s"
+  }
+ ],
+ "hidden_damage": [],
+ "confirmed_undamaged": [
+  "Headliner",
+  "antenna",
+  "camera",
+  "cabin wiring",
+  "navigation"
+ ],
+ "costs": {
+  "purchase": 10000.0
+ },
+ "costs_currency": "USD",
+ "notes": null,
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2019 TOYOTA TACOMA From IAAI For Just $10,000!",
+   "url": "https://www.youtube.com/watch?v=4Pk3Ra6ju4Y",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

@@ -1,0 +1,239 @@
+{
+ "car_id": "car_517",
+ "set": "test",
+ "car_type": "pickup",
+ "severity": "heavy",
+ "severity_basis": "9 parts replaced, structural",
+ "loss_group": "collision/other",
+ "vehicle": "2023 Ford F-150 Raptor",
+ "model_year": 2023,
+ "market": "US",
+ "vin": "1FTFW1RG9PFC55655",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "66402405",
+  "sale_date": "2025-09-18",
+  "location": "MA - South Boston",
+  "title_type": "MA ST",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1FTFW1RG9PFC55655",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/1-66402405/2023-Ford-F-150-1FTFW1RG9PFC55655",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/66402405",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": "engine start",
+ "loss_type": "collision",
+ "impact_zones": [
+  "front corner",
+  "then along one side"
+ ],
+ "airbags": "unknown",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Front corner hit that carried on along the side to the door and bed. The bumper was bent like a bow and the radiator support broken. The intercooler, which looked fine at first, was also bad. One frame rail end was pushed back and the control arm bracket had to be pulled.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper",
+   "position": "front",
+   "damage": "bent like a bow",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "15:41",
+   "evidence_url": "https://www.youtube.com/watch?v=rT6BK8g4SqE&t=938s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "19:11",
+   "evidence_url": "https://www.youtube.com/watch?v=rT6BK8g4SqE&t=1148s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front, one side",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:44",
+   "evidence_url": "https://www.youtube.com/watch?v=rT6BK8g4SqE&t=101s"
+  },
+  {
+   "where": "external_visible",
+   "part": "door",
+   "position": "one side",
+   "damage": "dented",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:46",
+   "evidence_url": "https://www.youtube.com/watch?v=rT6BK8g4SqE&t=103s"
+  },
+  {
+   "where": "external_visible",
+   "part": "roof",
+   "position": "one side",
+   "damage": "slightly dented",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:48",
+   "evidence_url": "https://www.youtube.com/watch?v=rT6BK8g4SqE&t=105s"
+  },
+  {
+   "where": "external_visible",
+   "part": "bed skin, inner and outer",
+   "position": "one side",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:56",
+   "evidence_url": "https://www.youtube.com/watch?v=rT6BK8g4SqE&t=473s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender flares",
+   "position": "one side",
+   "damage": "scratched",
+   "action": "repaint",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "4:26",
+   "evidence_url": "https://www.youtube.com/watch?v=TH0Eq-zbzAU&t=263s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "upper radiator support",
+   "position": "front",
+   "damage": "cracked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:29",
+   "evidence_url": "https://www.youtube.com/watch?v=rT6BK8g4SqE&t=86s"
+  },
+  {
+   "where": "hidden",
+   "part": "lower radiator support",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "16:25",
+   "evidence_url": "https://www.youtube.com/watch?v=rT6BK8g4SqE&t=982s"
+  },
+  {
+   "where": "hidden",
+   "part": "frame rail end",
+   "position": "front, one side",
+   "damage": "pushed back",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "22:15",
+   "evidence_url": "https://www.youtube.com/watch?v=rT6BK8g4SqE&t=1332s"
+  },
+  {
+   "where": "hidden",
+   "part": "lower control arm bracket",
+   "position": "front, one side",
+   "damage": "pushed in",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "23:33",
+   "evidence_url": "https://www.youtube.com/watch?v=rT6BK8g4SqE&t=1410s"
+  },
+  {
+   "where": "hidden",
+   "part": "hood hinges",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "0:32",
+   "evidence_url": "https://www.youtube.com/watch?v=stlgWNHHKeU&t=29s"
+  },
+  {
+   "where": "hidden",
+   "part": "intercooler",
+   "position": "front",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "16:55",
+   "evidence_url": "https://www.youtube.com/watch?v=rT6BK8g4SqE&t=1012s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Engine",
+  "intercooler pipes",
+  "fog lights",
+  "rest of the frame rails"
+ ],
+ "costs": {
+  "purchase": 31000.0,
+  "shipping": 950.0,
+  "parts": 7500.0
+ },
+ "costs_currency": "USD",
+ "notes": "The builder expected bad frame damage; it was limited to the rail extension and one bracket.",
+ "channel": "Niko Brothers",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Buying a Crashed 2023 Ford Raptor… Did We Make a HUGE Mistake?",
+   "url": "https://www.youtube.com/watch?v=rT6BK8g4SqE",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Rebuilding a CRASHED 2023 Ford Raptor Finishing The Bed + Painting!",
+   "url": "https://www.youtube.com/watch?v=stlgWNHHKeU",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "Rebuilding WRECKED 2023 Ford Raptor How Much Did It Cost To Fix?",
+   "url": "https://www.youtube.com/watch?v=TH0Eq-zbzAU",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "This 2023 Raptor Was WRECKED… Now Look at It",
+   "url": "https://www.youtube.com/watch?v=qpvdyQbblZ4",
+   "captions": false
+  }
+ ]
+}

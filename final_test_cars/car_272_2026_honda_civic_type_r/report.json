@@ -1,0 +1,132 @@
+{
+ "car_id": "car_272",
+ "set": "training",
+ "car_type": "sports/performance",
+ "severity": "light",
+ "severity_basis": "2 parts replaced",
+ "loss_group": "theft",
+ "vehicle": "2026 Honda Civic Type R",
+ "model_year": 2026,
+ "market": "US",
+ "vin": "JHMFL5G42TX000034",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "46010951",
+  "sale_date": "2026-10-15",
+  "location": "Los Angeles",
+  "title_type": "Non-Repairable",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=JHMFL5G42TX000034",
+  "why": "only 2026 Type R found with 6,300-6,700 miles (video 6,500); same blue-gray color. Checked by the owner: correct.",
+  "other_listings": "same lot offered 4 times from 2026-10-03",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI",
+ "listed_damage": null,
+ "loss_type": "theft recovery",
+ "impact_zones": [
+  "none"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "6,500",
+ "coverage": "full",
+ "read": "full transcript",
+ "summary": "Stolen and recovered car, almost undamaged. The thieves tore into the dashboard looking for the GPS and broke the light sensor; an aftermarket front splitter was broken.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front splitter (aftermarket)",
+   "position": "front center and right",
+   "damage": "broken, pieces missing",
+   "action": "remove",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:36",
+   "evidence_url": "https://www.youtube.com/watch?v=aLBhJm-evVU&t=33s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "dashboard trim",
+   "position": "center, behind the screen",
+   "damage": "pulled off",
+   "action": "refit",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:12",
+   "evidence_url": "https://www.youtube.com/watch?v=aLBhJm-evVU&t=69s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "dashboard speaker",
+   "position": "center",
+   "damage": "ripped out of its mount",
+   "action": "refit",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:15",
+   "evidence_url": "https://www.youtube.com/watch?v=aLBhJm-evVU&t=72s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "automatic light sensor",
+   "position": "dashboard",
+   "damage": "broken apart",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:25",
+   "evidence_url": "https://www.youtube.com/watch?v=aLBhJm-evVU&t=502s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "12v battery",
+   "position": "engine bay",
+   "damage": "replaced, reason not stated",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "16:52",
+   "evidence_url": "https://www.youtube.com/watch?v=aLBhJm-evVU&t=1009s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Body panels",
+  "brakes",
+  "alignment",
+  "GPS antenna wire",
+  "headliner",
+  "air conditioning",
+  "air and cabin filters"
+ ],
+ "costs": {
+  "purchase_with_fees": 29453.0,
+  "transport": 1700.0,
+  "battery": 200.0,
+  "oil_change": 100.0,
+  "detailing": 250.0,
+  "total": 31703.0
+ },
+ "costs_currency": "USD",
+ "notes": null,
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2026 Honda Civic TYPE R From IAAI For $29,000!",
+   "url": "https://www.youtube.com/watch?v=aLBhJm-evVU",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

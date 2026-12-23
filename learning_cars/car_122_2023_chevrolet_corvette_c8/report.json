@@ -1,0 +1,308 @@
+{
+ "car_id": "car_122",
+ "set": "test",
+ "car_type": "sports/performance",
+ "severity": "heavy",
+ "severity_basis": "11 parts replaced, structural, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2023 Chevrolet Corvette C8",
+ "model_year": 2023,
+ "market": "US",
+ "vin": "1G1YC2D4XP5132921",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "73315523",
+  "sale_date": "2023-12-01",
+  "location": null,
+  "title_type": "AZ CT",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1G1YC2D4XP5132921",
+  "why": "blue C8 with the front clip off in the listing photo, as in the thumbnail; 2,760 miles (video: 2,700 read off the dash); sold 2 weeks before the video. The video's Atlanta car with a smashed front is the donor, not this car. Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/73315523",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "auction (house not named in the passages)",
+ "listed_damage": "clean title; no key",
+ "loss_type": "collision",
+ "impact_zones": [
+  "rear",
+  "one rear wheel"
+ ],
+ "airbags": "none deployed; seat belts fired",
+ "runs_and_drives_on_arrival": "no, battery dead",
+ "mileage": "2,700",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Hit in the rear so hard that the rear suspension was torn out. The composite rear tub, both rear frame rails and the subframe had to be replaced, so engine and gearbox came out. Wiring at the rear was ripped in many places.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "rear bumper cover",
+   "position": "rear",
+   "damage": "torn off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "5:18",
+   "evidence_url": "https://www.youtube.com/watch?v=LGTa6_koaVA&t=315s"
+  },
+  {
+   "where": "external_visible",
+   "part": "quarter panels",
+   "position": "rear",
+   "damage": "cracked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:10",
+   "evidence_url": "https://www.youtube.com/watch?v=96KxVx-8kv4&t=427s"
+  },
+  {
+   "where": "external_visible",
+   "part": "door",
+   "position": "one side",
+   "damage": "two holes",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:11",
+   "evidence_url": "https://www.youtube.com/watch?v=96KxVx-8kv4&t=488s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel",
+   "position": "rear, one side",
+   "damage": "torn off, in the car",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:53",
+   "evidence_url": "https://www.youtube.com/watch?v=96KxVx-8kv4&t=410s"
+  },
+  {
+   "where": "external_visible",
+   "part": "side skirts",
+   "position": "one side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:15",
+   "evidence_url": "https://www.youtube.com/watch?v=96KxVx-8kv4&t=492s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "front",
+   "damage": "fired",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "4:03",
+   "evidence_url": "https://www.youtube.com/watch?v=5BkmKVoKHwc&t=240s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "rear control arms",
+   "position": "rear, one side",
+   "damage": "torn off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:57",
+   "evidence_url": "https://www.youtube.com/watch?v=96KxVx-8kv4&t=414s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear axle shaft",
+   "position": "rear, one side",
+   "damage": "pulled out",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:01",
+   "evidence_url": "https://www.youtube.com/watch?v=96KxVx-8kv4&t=418s"
+  },
+  {
+   "where": "hidden",
+   "part": "composite rear tub",
+   "position": "rear",
+   "damage": "crushed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "5:28",
+   "evidence_url": "https://www.youtube.com/watch?v=LGTa6_koaVA&t=325s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear frame rails",
+   "position": "rear, both sides",
+   "damage": "cracked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "10:30",
+   "evidence_url": "https://www.youtube.com/watch?v=5BkmKVoKHwc&t=627s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear subframe",
+   "position": "rear",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "10:30",
+   "evidence_url": "https://www.youtube.com/watch?v=5BkmKVoKHwc&t=627s"
+  },
+  {
+   "where": "hidden",
+   "part": "exhaust",
+   "position": "rear",
+   "damage": "destroyed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:05",
+   "evidence_url": "https://www.youtube.com/watch?v=96KxVx-8kv4&t=662s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear and gearbox wiring",
+   "position": "rear",
+   "damage": "torn, clips broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "6:22",
+   "evidence_url": "https://www.youtube.com/watch?v=Ow4W2xSXNl8&t=379s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Front end",
+  "one door",
+  "seat airbags",
+  "dashboard"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The builders later hit a front bumper and crash bar themselves; that is not auction damage. The donor for the rear section also gave its wiring.",
+ "channel": "goonzquad",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Rebuilding A Wrecked 2023 Corvette C8!!!",
+   "url": "https://www.youtube.com/watch?v=96KxVx-8kv4",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Rebuilding A Wrecked 2023 Corvette C8 Part 2!!!",
+   "url": "https://www.youtube.com/watch?v=LGTa6_koaVA",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "Rebuilding A Wrecked 2023 Corvette C8 Part 3!!!",
+   "url": "https://www.youtube.com/watch?v=5BkmKVoKHwc",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "Rebuilding A Wrecked 2023 Corvette C8 Part 4!!!",
+   "url": "https://www.youtube.com/watch?v=Ow4W2xSXNl8",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "Rebuilding A Wrecked 2023 Corvette C8 Part 5!!!",
+   "url": "https://www.youtube.com/watch?v=RMYQzYH1TdE",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "Rebuilding A Wrecked 2023 Corvette C8 Part 6!!!",
+   "url": "https://www.youtube.com/watch?v=n8x97BCz5EU",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "Rebuilding A Wrecked 2023 Corvette C8 Part 7!!!",
+   "url": "https://www.youtube.com/watch?v=KNJZgXRD0xo",
+   "captions": true
+  },
+  {
+   "part": 8,
+   "title": "Rebuilding A Wrecked 2023 Corvette C8 Part 8!!!",
+   "url": "https://www.youtube.com/watch?v=RqbIcf-Vh_Y",
+   "captions": true
+  },
+  {
+   "part": 9,
+   "title": "Rebuilding A Wrecked 2023 Corvette C8 Part 9!!!",
+   "url": "https://www.youtube.com/watch?v=4NFCpZQUNwA",
+   "captions": true
+  },
+  {
+   "part": 10,
+   "title": "Rebuilding A Wrecked 2023 Corvette C8 Part 10!!!",
+   "url": "https://www.youtube.com/watch?v=DL9038d0nls",
+   "captions": true
+  },
+  {
+   "part": 11,
+   "title": "Rebuilding A Wrecked 2023 Corvette C8 Part 11!!!",
+   "url": "https://www.youtube.com/watch?v=ev3sw7pk_4s",
+   "captions": true
+  },
+  {
+   "part": 12,
+   "title": "Rebuilding A Wrecked 2023 Corvette C8 Part 12!!!",
+   "url": "https://www.youtube.com/watch?v=ZOK3AtSUz8c",
+   "captions": true
+  },
+  {
+   "part": 13,
+   "title": "Rebuilding A Wrecked 2023 Corvette C8 Part 13!!!",
+   "url": "https://www.youtube.com/watch?v=G15WgViS4fk",
+   "captions": true
+  },
+  {
+   "part": 14,
+   "title": "Rebuilding A Wrecked 2023 Corvette C8 Part 14!!!",
+   "url": "https://www.youtube.com/watch?v=QG4DdH5e4v4",
+   "captions": true
+  },
+  {
+   "part": 15,
+   "title": "Rebuilding A Wrecked 2023 Corvette C8 Part 15!!!",
+   "url": "https://www.youtube.com/watch?v=4EyT4Dtvfss",
+   "captions": true
+  },
+  {
+   "part": 16,
+   "title": "Rebuilding A Wrecked 2023 Corvette C8 Part 16!!!",
+   "url": "https://www.youtube.com/watch?v=3rePOd8VU8o",
+   "captions": true
+  }
+ ]
+}

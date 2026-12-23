@@ -1,0 +1,128 @@
+[
+ {
+  "car": "car_188_2019_honda_odyssey_ex_l",
+  "list": "external_damage",
+  "removed": "2026-12-23",
+  "why": "no crack in the photos; the video says probably the yard forklift",
+  "item": {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front corner",
+   "damage": "cracked, probably by the yard forklift",
+   "action": "repair",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:57",
+   "evidence_url": "https://www.youtube.com/watch?v=f4FUdq1iu_4&t=774s"
+  }
+ },
+ {
+  "car": "car_188_2019_honda_odyssey_ex_l",
+  "list": "external_damage",
+  "removed": "2026-12-23",
+  "why": "no hole in the photos; maybe it happened later",
+  "item": {
+   "where": "external_visible",
+   "part": "tire",
+   "position": "rear, one side",
+   "damage": "large hole in the sidewall",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:44",
+   "evidence_url": "https://www.youtube.com/watch?v=f4FUdq1iu_4&t=821s"
+  }
+ },
+ {
+  "car": "car_197_2020_infiniti_qx60",
+  "list": "external_damage",
+  "removed": "2026-12-23",
+  "why": "no damage in the photos",
+  "item": {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "needs replacing, reason not given",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:24",
+   "evidence_url": "https://www.youtube.com/watch?v=PXqQPj0wWh0&t=741s"
+  }
+ },
+ {
+  "car": "car_249_2021_honda_pilot_se",
+  "list": "external_damage",
+  "removed": "2026-12-23",
+  "why": "no close-up of the tires; worn, not crash damage",
+  "item": {
+   "where": "external_visible",
+   "part": "tires",
+   "position": "all",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:47",
+   "evidence_url": "https://www.youtube.com/watch?v=OsQCmVdyoBs&t=284s"
+  }
+ },
+ {
+  "car": "car_249_2021_honda_pilot_se",
+  "list": "cabin_damage",
+  "removed": "2026-12-23",
+  "why": "no photo of the visor",
+  "item": {
+   "where": "cabin_visible",
+   "part": "sun visor",
+   "position": "driver",
+   "damage": "broken by the airbag",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:53",
+   "evidence_url": "https://www.youtube.com/watch?v=OsQCmVdyoBs&t=290s"
+  }
+ },
+ {
+  "car": "car_253_2022_tesla_model_s_dual_motor",
+  "list": "external_damage",
+  "removed": "2026-12-23",
+  "why": "happened later: the paint was damaged when the foil was pulled off",
+  "item": {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "clear coat damaged in three places",
+   "action": "repaint",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "42:09",
+   "evidence_url": "https://www.youtube.com/watch?v=LCx-9mGzVFo&t=2526s"
+  }
+ },
+ {
+  "car": "car_262_2024_honda_accord",
+  "list": "external_damage",
+  "removed": "2026-12-23",
+  "why": "happened later: both covers are still on in the photos",
+  "item": {
+   "where": "external_visible",
+   "part": "mirror cover",
+   "position": "one side",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:43",
+   "evidence_url": "https://www.youtube.com/watch?v=V8yR_xYwGrQ&t=160s"
+  }
+ }
+]

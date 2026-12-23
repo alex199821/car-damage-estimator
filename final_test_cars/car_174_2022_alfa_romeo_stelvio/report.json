@@ -1,0 +1,225 @@
+{
+ "car_id": "car_174",
+ "set": "training",
+ "car_type": "SUV/van",
+ "severity": "heavy",
+ "severity_basis": "10 parts replaced, structural, airbags, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2022 Alfa Romeo Stelvio",
+ "model_year": 2022,
+ "market": "US",
+ "vin": "ZASPAJAN4N7D28121",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "32921026",
+  "sale_date": "2022-06-09",
+  "location": "Houston-North",
+  "title_type": "Original (TX)",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=ZASPAJAN4N7D28121",
+  "why": "the price paid is spoken in part 1: he bids live, the reserve comes off and he wins at 23,500 ([03:09]-[03:39]), the same as the IAAI Houston-North sale of 2022-06-09 (sold, 23,500). The video also says Texas, clean title (listing: Original TX), left side collision (listing: Left Side) and no key (listing: Stationary); 4,844 miles (video: about 5,000); gray Stelvio as in the thumbnail. Checked by the owner: correct.",
+  "other_listings": "same lot 32921026 ran weekly from 2022-04-21 to 2022-06-02 as 'on approval' (the seller turned down top bids of 14,400 to 23,025) before it sold on 2022-06-09. After the repair it was offered again as IAAI lot 33882671 (Dream Rides, 4,852 miles, run and drive) on 2022-08-08 and 2022-08-15, not sold (on approval at 24,250 and 22,075); part 4 says he cannot register it in California and offers it for sale out of state",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "auction in Texas (house not named in the passages)",
+ "listed_damage": "clean title; key missing",
+ "loss_type": "collision",
+ "impact_zones": [
+  "one side",
+  "two doors and rocker"
+ ],
+ "airbags": "one curtain and one seat airbag deployed",
+ "runs_and_drives_on_arrival": "no, fuel cut off after the crash",
+ "mileage": "5,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Side hit into two doors and the rocker. The car would not start because the crash had cut the fuel and fired the battery safety sensor. Once running it vibrated: an engine mount was torn and leaking, its bracket rubbed, and a strut had snapped at the top.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front door",
+   "position": "one side",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "1:01",
+   "evidence_url": "https://www.youtube.com/watch?v=-67c4shTR5c&t=58s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear door",
+   "position": "one side",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "1:01",
+   "evidence_url": "https://www.youtube.com/watch?v=-67c4shTR5c&t=58s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rocker panel",
+   "position": "one side",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "1:01",
+   "evidence_url": "https://www.youtube.com/watch?v=-67c4shTR5c&t=58s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "curtain airbag",
+   "position": "one side",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:31",
+   "evidence_url": "https://www.youtube.com/watch?v=Xi05IzdHz9U&t=88s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat side airbag",
+   "position": "one front seat",
+   "damage": "deployed, seat torn",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "18:59",
+   "evidence_url": "https://www.youtube.com/watch?v=Xi05IzdHz9U&t=1136s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belt",
+   "position": "front",
+   "damage": "fired",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:54",
+   "evidence_url": "https://www.youtube.com/watch?v=Xi05IzdHz9U&t=831s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "battery safety sensor",
+   "position": "battery",
+   "damage": "fired",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:01",
+   "evidence_url": "https://www.youtube.com/watch?v=Xi05IzdHz9U&t=598s"
+  },
+  {
+   "where": "hidden",
+   "part": "fuel cut-off",
+   "position": "vehicle system",
+   "damage": "active after the crash",
+   "action": "reset",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:56",
+   "evidence_url": "https://www.youtube.com/watch?v=Xi05IzdHz9U&t=473s"
+  },
+  {
+   "where": "hidden",
+   "part": "engine mount",
+   "position": "engine, one side",
+   "damage": "torn, leaking oil",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "21:43",
+   "evidence_url": "https://www.youtube.com/watch?v=Xi05IzdHz9U&t=1300s"
+  },
+  {
+   "where": "hidden",
+   "part": "engine mount bracket",
+   "position": "engine, one side",
+   "damage": "rubbing, bushing gone",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "19:47",
+   "evidence_url": "https://www.youtube.com/watch?v=Xi05IzdHz9U&t=1184s"
+  },
+  {
+   "where": "hidden",
+   "part": "strut",
+   "position": "front, one side",
+   "damage": "snapped at the top",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "23:38",
+   "evidence_url": "https://www.youtube.com/watch?v=Xi05IzdHz9U&t=1415s"
+  },
+  {
+   "where": "hidden",
+   "part": "airbag control module",
+   "position": "cabin",
+   "damage": "crash codes stored",
+   "action": "reset",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "34:05",
+   "evidence_url": "https://www.youtube.com/watch?v=Xi05IzdHz9U&t=2042s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Front",
+  "rear",
+  "quarter panel",
+  "other side"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The dealer refused to reset the car until all airbags were replaced; another dealer did it.",
+ "channel": "LNC Motorsport",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Bought A Clean Title Wrecked 2022 Alfa Romeo Stelvio, Sight Unseen 50% OFF From A Salvage Auction!",
+   "url": "https://www.youtube.com/watch?v=Xi05IzdHz9U",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Rebuilding A Wrecked 2022 Alfa Romeo Stelvio Part #2",
+   "url": "https://www.youtube.com/watch?v=-67c4shTR5c",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "Rebuilding A Wrecked 2022 Alfa Romeo Stelvio Part #3",
+   "url": "https://www.youtube.com/watch?v=THYCJYD19Xg",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "Rebuilding A Cheap Wrecked 2022 Alfa Romeo Stelvio In 15 Minutes￼",
+   "url": "https://www.youtube.com/watch?v=fIqLRHpNqe8",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

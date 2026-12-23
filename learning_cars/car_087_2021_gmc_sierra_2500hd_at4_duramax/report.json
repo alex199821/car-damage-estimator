@@ -1,0 +1,205 @@
+{
+ "car_id": "car_087",
+ "set": "test",
+ "car_type": "pickup",
+ "severity": "moderate",
+ "severity_basis": "5 parts replaced, structural",
+ "loss_group": "collision/other",
+ "vehicle": "2021 GMC Sierra 2500HD AT4 Duramax",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "1GT49PEY7MF296278",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "60775402",
+  "sale_date": "2022-11-28",
+  "location": null,
+  "title_type": "NC SC",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1GT49PEY7MF296278",
+  "why": "white 2021 Sierra 2500HD AT4 Duramax; 15,261 miles (video: 15,000); listing photo shows a broken windshield and a bent hood, which fits a tree falling on it; salvage title, as in the video; sold 9 days before the first video. Another white AT4 Duramax (1GT49PEY2MF307171, 16,249 miles, TX, sold 2022-08-31) is less likely. Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/60775402",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "auction yard (house not named in the passages)",
+ "listed_damage": "salvage title; roof and hood damage",
+ "loss_type": "tree fell on it",
+ "impact_zones": [
+  "hood",
+  "roof",
+  "windshield pillar",
+  "bed"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes, driven home",
+ "mileage": "15,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "A tree fell across the hood, windshield, roof and one side. The roof skin, hood, windshield and driver's fender were replaced, and the top of the windshield pillar was cut out and rebuilt. No mechanical or frame damage.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "roof panel",
+   "position": "roof",
+   "damage": "crushed",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "0:18",
+   "evidence_url": "https://www.youtube.com/watch?v=DglP3rJwHpY&t=15s",
+   "note": "falling tree"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "23:08",
+   "evidence_url": "https://www.youtube.com/watch?v=DglP3rJwHpY&t=1385s",
+   "note": "falling tree"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:50",
+   "evidence_url": "https://www.youtube.com/watch?v=ud5iQaRI-Lw&t=647s",
+   "note": "falling tree"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front left",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "20:53",
+   "evidence_url": "https://www.youtube.com/watch?v=ud5iQaRI-Lw&t=1250s",
+   "note": "falling tree"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front right",
+   "damage": "dent",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "21:34",
+   "evidence_url": "https://www.youtube.com/watch?v=ud5iQaRI-Lw&t=1291s",
+   "note": "falling tree"
+  },
+  {
+   "where": "external_visible",
+   "part": "door",
+   "position": "front right",
+   "damage": "damaged frame",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:23",
+   "evidence_url": "https://www.youtube.com/watch?v=ud5iQaRI-Lw&t=440s",
+   "note": "falling tree"
+  },
+  {
+   "where": "external_visible",
+   "part": "bed side",
+   "position": "rear",
+   "damage": "dent",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "15:05",
+   "evidence_url": "https://www.youtube.com/watch?v=DglP3rJwHpY&t=902s",
+   "note": "falling tree"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "windshield pillar",
+   "position": "top, one side",
+   "damage": "crushed, cut out and rebuilt",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "13:52",
+   "evidence_url": "https://www.youtube.com/watch?v=DglP3rJwHpY&t=829s",
+   "note": "falling tree"
+  },
+  {
+   "where": "hidden",
+   "part": "brake pads",
+   "position": "wheels",
+   "damage": "noisy",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "18:37",
+   "evidence_url": "https://www.youtube.com/watch?v=ud5iQaRI-Lw&t=1114s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Engine",
+  "transmission",
+  "frame",
+  "sunroof glass",
+  "interior",
+  "rear window"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "Good example of a salvage title for body damage only.",
+ "channel": "Brad DeBerti",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Rebuilding A Wrecked 2021 GMC Duramax With My Dad Part 1",
+   "url": "https://www.youtube.com/watch?v=ud5iQaRI-Lw",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Rebuilding A Wrecked 2021 GMC Duramax With My Dad Part 2",
+   "url": "https://www.youtube.com/watch?v=DglP3rJwHpY",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "Rebuilding A Wrecked 2021 GMC Duramax With My Dad Part 3",
+   "url": "https://www.youtube.com/watch?v=I0B1hvrMI7o",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "Re Auctioning The Truck I Just Bought From An Auction.. Rebuilt 2021 GMC AT4 Duramax Part 1",
+   "url": "https://www.youtube.com/watch?v=RzPFHWPQM1g",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "I Auctioned Off My New GMC Duramax Truck To See What Would Happen..*Bad Decision?  Part 2",
+   "url": "https://www.youtube.com/watch?v=jh2Ec0Oj2kU",
+   "captions": true
+  }
+ ]
+}

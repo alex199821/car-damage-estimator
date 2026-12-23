@@ -1,0 +1,175 @@
+{
+ "car_id": "car_244",
+ "set": "test",
+ "car_type": "sports/performance",
+ "severity": "moderate",
+ "severity_basis": "5 parts replaced, powertrain",
+ "loss_group": "flood",
+ "vehicle": "2021 Chevrolet Camaro 1LT (listed as LS)",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "1G1FB1RS0M0102458",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "46874365",
+  "sale_date": "2025-04-01",
+  "location": "MI - DETROIT",
+  "title_type": "MI F1",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1G1FB1RS0M0102458",
+  "why": "red LS listing, 72,761 mi (video 70,000), Detroit water damage, photo matches. Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/46874365",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart (Detroit, Michigan)",
+ "listed_damage": "water damage",
+ "loss_type": "flood",
+ "impact_zones": [
+  "none"
+ ],
+ "airbags": "unknown",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "72,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Flood car where the water line stayed below the door sills, so the cabin and engine stayed dry and no warning lights were on. Real faults were a dead driver window motor, pulsing front brakes, a dirty transmission and a thermostat that set a low-temperature engine light. A previous owner had stuffed wood spacers into the rear suspension and hammered the pinch welds flat for bigger wheels.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "body below door sills",
+   "position": "both sides",
+   "damage": "water line from receding flood",
+   "action": "clean",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:58",
+   "evidence_url": "https://www.youtube.com/watch?v=P5h7wfnTH4g&t=115s"
+  },
+  {
+   "where": "external_visible",
+   "part": "grille inserts",
+   "position": "front",
+   "damage": "popped out, one piece missing",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:33",
+   "evidence_url": "https://www.youtube.com/watch?v=P5h7wfnTH4g&t=450s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "front door speakers",
+   "position": "both doors",
+   "damage": "no sound",
+   "action": "unknown",
+   "cause": "unknown",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "3:57",
+   "evidence_url": "https://www.youtube.com/watch?v=P5h7wfnTH4g&t=234s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "driver door window motor",
+   "position": "driver door",
+   "damage": "not working",
+   "action": "replace",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:42",
+   "evidence_url": "https://www.youtube.com/watch?v=P5h7wfnTH4g&t=699s"
+  },
+  {
+   "where": "hidden",
+   "part": "front brake rotors and pads",
+   "position": "front",
+   "damage": "pulsing",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:25",
+   "evidence_url": "https://www.youtube.com/watch?v=P5h7wfnTH4g&t=442s"
+  },
+  {
+   "where": "hidden",
+   "part": "transmission fluid and filter",
+   "position": "transmission",
+   "damage": "fluid black, shifting poorly",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:14",
+   "evidence_url": "https://www.youtube.com/watch?v=P5h7wfnTH4g&t=251s"
+  },
+  {
+   "where": "hidden",
+   "part": "thermostat",
+   "position": "engine",
+   "damage": "low operating temperature code",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:47",
+   "evidence_url": "https://www.youtube.com/watch?v=P5h7wfnTH4g&t=704s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear suspension spacers",
+   "position": "rear",
+   "damage": "wood spacers stuffed in by a previous owner",
+   "action": "remove",
+   "cause": "modification",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:41",
+   "evidence_url": "https://www.youtube.com/watch?v=P5h7wfnTH4g&t=338s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear pinch welds",
+   "position": "rear wheel arches",
+   "damage": "hammered flat by a previous owner",
+   "action": "none",
+   "cause": "modification",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:55",
+   "evidence_url": "https://www.youtube.com/watch?v=P5h7wfnTH4g&t=352s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Engine (no water in oil)",
+  "cabin and carpets (water did not get inside)",
+  "instrument cluster (no lights)",
+  "tires"
+ ],
+ "costs": {
+  "purchase": 3894.0,
+  "transport": 400.0,
+  "parts": 2394.0,
+  "detail": 250.0,
+  "total": 9238.0
+ },
+ "costs_currency": "USD",
+ "notes": "The VIN read in the video matches the listing. The history report showed it is an LT although the auction listed it as an LS.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2021 Camaro LT for Just $3,000! Now Let's Fix It!",
+   "url": "https://www.youtube.com/watch?v=P5h7wfnTH4g",
+   "captions": true
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "car_id": "car_078",
+ "set": "test",
+ "car_type": "SUV/van",
+ "severity": "moderate",
+ "severity_basis": "5 parts replaced, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2023 Toyota RAV4 Hybrid",
+ "model_year": 2023,
+ "market": "US",
+ "vin": "2T3W1RFV6PC237890",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "64947016",
+  "sale_date": "2026-10-07",
+  "location": "AL - Tanner",
+  "title_type": "AL ST",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=2T3W1RFV6PC237890",
+  "why": "the only 2023 RAV4 on the site with exactly 680 miles (the number in every video title); white, no visible damage, which fits the electrical fault with no crash; sold 2 months before the first video. The listing is a gas XLE, while the report calls it a Hybrid (the thumbnail is a stock-style picture of a hybrid); the video mentions a start-stop module, which the gas model has. Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/64947016",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "electrical, lightning strike suspected",
+ "impact_zones": [
+  "none clear; light mark high on the front"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "no",
+ "mileage": "680",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Almost new car that would not run and accepted no keys. Testing found the data line shorted to ground in all four window motors and in the engine computer, which points to a lightning strike. Earlier workshops had already opened and swapped modules.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front end",
+   "position": "front, high up",
+   "damage": "light marks",
+   "action": "repair",
+   "cause": "transport_or_yard",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "3:00",
+   "evidence_url": "https://www.youtube.com/watch?v=8iuNf3Om00I&t=177s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wiper arms",
+   "position": "front",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:53",
+   "evidence_url": "https://www.youtube.com/watch?v=8iuNf3Om00I&t=170s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "trim and floor panels",
+   "position": "cabin and rear",
+   "damage": "taken off, bolts missing",
+   "action": "refit",
+   "cause": "prior_repair",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:57",
+   "evidence_url": "https://www.youtube.com/watch?v=8iuNf3Om00I&t=354s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "engine cover",
+   "position": "engine bay",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:57",
+   "evidence_url": "https://www.youtube.com/watch?v=8iuNf3Om00I&t=174s"
+  },
+  {
+   "where": "hidden",
+   "part": "smart key module",
+   "position": "cabin",
+   "damage": "already replaced once, keys not accepted",
+   "action": "replace",
+   "cause": "prior_repair",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:17",
+   "evidence_url": "https://www.youtube.com/watch?v=8iuNf3Om00I&t=74s"
+  },
+  {
+   "where": "hidden",
+   "part": "window motors",
+   "position": "all four doors",
+   "damage": "data line shorted to ground",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "51:59",
+   "evidence_url": "https://www.youtube.com/watch?v=8iuNf3Om00I&t=3116s",
+   "note": "lightning suspected"
+  },
+  {
+   "where": "hidden",
+   "part": "engine and transmission computer",
+   "position": "engine bay",
+   "damage": "data line shorted to ground",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "32:13",
+   "evidence_url": "https://www.youtube.com/watch?v=u6EgSz3Bblc&t=1930s",
+   "note": "lightning suspected"
+  },
+  {
+   "where": "hidden",
+   "part": "brake and steering angle modules",
+   "position": "vehicle network",
+   "damage": "no communication",
+   "action": "unknown",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "17:19",
+   "evidence_url": "https://www.youtube.com/watch?v=u6EgSz3Bblc&t=1036s"
+  },
+  {
+   "where": "hidden",
+   "part": "body computer",
+   "position": "dashboard",
+   "damage": "opened before, bracket broken",
+   "action": "repair",
+   "cause": "prior_repair",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:24",
+   "evidence_url": "https://www.youtube.com/watch?v=8iuNf3Om00I&t=261s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Fuses",
+  "battery polarity",
+  "engine mechanically"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The visible damage says nothing about the real problem. Lightning is the technician's conclusion, not proven.",
+ "channel": "Automotive Diagnostics & Programming",
+ "videos": [
+  {
+   "part": 1,
+   "title": "2023 Toyota RAV4 Copart Mystery – Only 680 Miles! | Part 1Part 1",
+   "url": "https://www.youtube.com/watch?v=8iuNf3Om00I",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "2023 Toyota RAV4 Copart Mystery – Only 680 Miles! | Part 2",
+   "url": "https://www.youtube.com/watch?v=u6EgSz3Bblc",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "2023 Toyota RAV4 Copart Mystery – Only 680 Miles! | Part 3",
+   "url": "https://www.youtube.com/watch?v=1HghOsjVjac",
+   "captions": true
+  }
+ ]
+}

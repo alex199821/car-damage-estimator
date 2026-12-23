@@ -1,0 +1,261 @@
+{
+ "car_id": "car_091",
+ "set": "training",
+ "car_type": "sports/performance",
+ "severity": "moderate",
+ "severity_basis": "8 parts replaced, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2020 Toyota GR Supra",
+ "model_year": 2020,
+ "market": "US",
+ "vin": "WZ1DB4C0XLW029135",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "38317480",
+  "sale_date": "2020-07-13",
+  "location": "California (yard not shown)",
+  "title_type": "CA salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=WZ1DB4C0XLW029135",
+  "why": "only 2020 Supra found with 2,500-2,600 miles (video 2,546); same gray color; sold 5 days before the video. Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/38317480",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front"
+ ],
+ "airbags": "dashboard, steering wheel, two knee and both curtain airbags deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "2,546",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Light front hit with six airbags deployed. Bumper, both headlights, crash bar and brackets were damaged while radiators and frame were fine. Most of the work was inside: dashboard, headliner, airbags and seat belts.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:31",
+   "evidence_url": "https://www.youtube.com/watch?v=q51q0_M4KWM&t=328s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlights",
+   "position": "front, both sides",
+   "damage": "lenses cracked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:37",
+   "evidence_url": "https://www.youtube.com/watch?v=q51q0_M4KWM&t=334s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "cracked by the dashboard airbag",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:41",
+   "evidence_url": "https://www.youtube.com/watch?v=q51q0_M4KWM&t=398s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "small damage in the crash",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:45",
+   "evidence_url": "https://www.youtube.com/watch?v=q51q0_M4KWM&t=282s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "dashboard airbag and pad",
+   "position": "front right",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:21",
+   "evidence_url": "https://www.youtube.com/watch?v=q51q0_M4KWM&t=558s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "driver airbag",
+   "position": "steering wheel",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:30",
+   "evidence_url": "https://www.youtube.com/watch?v=q51q0_M4KWM&t=567s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "knee airbags",
+   "position": "front, both sides",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "1:40",
+   "evidence_url": "https://www.youtube.com/watch?v=loG31fqXj4w&t=97s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "curtain airbags",
+   "position": "both sides",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:38",
+   "evidence_url": "https://www.youtube.com/watch?v=q51q0_M4KWM&t=575s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "headliner",
+   "position": "roof",
+   "damage": "damaged by the airbags",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:54",
+   "evidence_url": "https://www.youtube.com/watch?v=q51q0_M4KWM&t=591s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "front",
+   "damage": "fired",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:01",
+   "evidence_url": "https://www.youtube.com/watch?v=q51q0_M4KWM&t=598s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "front crash bar",
+   "position": "front",
+   "damage": "bent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:11",
+   "evidence_url": "https://www.youtube.com/watch?v=q51q0_M4KWM&t=368s"
+  },
+  {
+   "where": "hidden",
+   "part": "headlight brackets",
+   "position": "front, both sides",
+   "damage": "pieces broken off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "14:07",
+   "evidence_url": "https://www.youtube.com/watch?v=UgxvLwYpfqE&t=844s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Radiators",
+  "condenser",
+  "frame",
+  "engine",
+  "doors"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The owner drove with the hood unlatched; it flew open, bent the hinges and struts and dented the hood. That damage is not from the crash.",
+ "channel": "CA Buildz",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Rebuilding a Wrecked 2020 Toyota SUPRA from Copart for CHEAP!!",
+   "url": "https://www.youtube.com/watch?v=q51q0_M4KWM",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Rebuilding a CHEAP 2020 TOYOTA SUPRA from COPART Part 2",
+   "url": "https://www.youtube.com/watch?v=UgxvLwYpfqE",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "Rebuilding a 2020 Toyota Supra MK5 from COPART for CHEAP! (More Damage)",
+   "url": "https://www.youtube.com/watch?v=YXPEFe4K66E",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "Rebuilding the CHEAPEST 2020 Toyota SUPRA MK5 From copart!",
+   "url": "https://www.youtube.com/watch?v=loG31fqXj4w",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "Rebuilding a 2020 Toyota Supra from COPART for CHEAP!!",
+   "url": "https://www.youtube.com/watch?v=0r1nPCo06Z4",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "Rebuilding the CHEAPEST 2020 Toyota SUPRA in the WORLD Part 6",
+   "url": "https://www.youtube.com/watch?v=0rYXbqFuOPs",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "Rebuilding a WRECKED 2020 Toyota SUPRA MK5 From COPART (Part 7) Interior is done!",
+   "url": "https://www.youtube.com/watch?v=iidyL9p_PS0",
+   "captions": true
+  },
+  {
+   "part": 8,
+   "title": "I Bought a WRECKED 2020 Toyota SUPRA from Copart and completely rebuilt it for CHEAP!",
+   "url": "https://www.youtube.com/watch?v=gAOSgFubGuQ",
+   "captions": true
+  },
+  {
+   "part": 9,
+   "title": "I Bought a WRECKED 2020 Toyota SUPRA and here is how much it COST! + ( SUPRA DRIFT )",
+   "url": "https://www.youtube.com/watch?v=YP5I01t4sXc",
+   "captions": true
+  },
+  {
+   "part": 10,
+   "title": "My 2020 Toyota Supra Got STOLEN and DAMAGED!! Supra Rebuild",
+   "url": "https://www.youtube.com/watch?v=Zzv42JnE8us",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

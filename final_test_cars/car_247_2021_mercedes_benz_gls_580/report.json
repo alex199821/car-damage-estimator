@@ -1,0 +1,243 @@
+{
+ "car_id": "car_247",
+ "set": "training",
+ "car_type": "SUV/van",
+ "severity": "heavy",
+ "severity_basis": "12 parts replaced, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2021 Mercedes-Benz GLS 580",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "4JGFF8GE7MA479571",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "47153226",
+  "sale_date": "2026-05-08",
+  "location": "DC - WASHINGTON DC",
+  "title_type": "MD S1",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=4JGFF8GE7MA479571",
+  "why": "the video says it was bought at Copart Washington DC; white 2021 GLS 580, as in the thumbnail; listing photo shows the left side undamaged (the hit was at the front right wheel); the only GLS 580 sold at Copart Washington DC in the months before the video",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/47153226",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front right wheel"
+ ],
+ "airbags": "not deployed, airbag light on",
+ "runs_and_drives_on_arrival": "not drivable, wheel torn off",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "The right front wheel was torn off with its whole suspension. The fender, trim and headlight were damaged, both control arms and the axle shaft were broken, and brake, airbag and sensor faults followed.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front right",
+   "damage": "mangled",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:07",
+   "evidence_url": "https://www.youtube.com/watch?v=nyM7svec2cY&t=244s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel opening trim",
+   "position": "front right",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:09",
+   "evidence_url": "https://www.youtube.com/watch?v=nyM7svec2cY&t=246s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlight",
+   "position": "front right",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:02",
+   "evidence_url": "https://www.youtube.com/watch?v=nyM7svec2cY&t=239s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel",
+   "position": "front right",
+   "damage": "torn off, 23 inch",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:12",
+   "evidence_url": "https://www.youtube.com/watch?v=nyM7svec2cY&t=249s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield pillar area",
+   "position": "right",
+   "damage": "dent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "35:40",
+   "evidence_url": "https://www.youtube.com/watch?v=nyM7svec2cY&t=2137s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "seat weight sensor",
+   "position": "front right",
+   "damage": "airbag light",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "28:56",
+   "evidence_url": "https://www.youtube.com/watch?v=nyM7svec2cY&t=1733s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "upper control arm",
+   "position": "front right",
+   "damage": "ball joint gone",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:48",
+   "evidence_url": "https://www.youtube.com/watch?v=nyM7svec2cY&t=705s"
+  },
+  {
+   "where": "hidden",
+   "part": "lower control arm",
+   "position": "front right",
+   "damage": "piece broken off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:10",
+   "evidence_url": "https://www.youtube.com/watch?v=nyM7svec2cY&t=727s"
+  },
+  {
+   "where": "hidden",
+   "part": "steering knuckle",
+   "position": "front right",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:26",
+   "evidence_url": "https://www.youtube.com/watch?v=nyM7svec2cY&t=83s"
+  },
+  {
+   "where": "hidden",
+   "part": "front axle shaft",
+   "position": "front right",
+   "damage": "end torn off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:00",
+   "evidence_url": "https://www.youtube.com/watch?v=nyM7svec2cY&t=717s"
+  },
+  {
+   "where": "hidden",
+   "part": "sway bar link",
+   "position": "front right",
+   "damage": "stud torn out",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:14",
+   "evidence_url": "https://www.youtube.com/watch?v=nyM7svec2cY&t=731s"
+  },
+  {
+   "where": "hidden",
+   "part": "inner tie rod",
+   "position": "front right",
+   "damage": "torn off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "17:38",
+   "evidence_url": "https://www.youtube.com/watch?v=nyM7svec2cY&t=1055s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear lower arm",
+   "position": "front right",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "14:10",
+   "evidence_url": "https://www.youtube.com/watch?v=nyM7svec2cY&t=847s"
+  },
+  {
+   "where": "hidden",
+   "part": "brake caliper and line",
+   "position": "front right",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:42",
+   "evidence_url": "https://www.youtube.com/watch?v=nyM7svec2cY&t=99s"
+  },
+  {
+   "where": "hidden",
+   "part": "fender mounting brackets",
+   "position": "front right",
+   "damage": "bent, one torn off the body",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:12",
+   "evidence_url": "https://www.youtube.com/watch?v=nyM7svec2cY&t=789s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Seat belts",
+  "airbags did not fire",
+  "rest of the body"
+ ],
+ "costs": {
+  "purchase": 30000.0
+ },
+ "costs_currency": "USD",
+ "notes": "Copart sold the wheel and knuckle with the car. The first scan showed 11 codes.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2021 Mercedes- Benz GLS-580 From Copart For Just $30,000!?",
+   "url": "https://www.youtube.com/watch?v=nyM7svec2cY",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

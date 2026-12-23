@@ -1,0 +1,313 @@
+{
+ "car_id": "car_371",
+ "set": "training",
+ "car_type": "SUV/van",
+ "severity": "heavy",
+ "severity_basis": "15 parts replaced, structural, airbags, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2023 Nissan Murano",
+ "model_year": 2023,
+ "market": "US",
+ "vin": "5N1AZ2CS0PC115222",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "82399315",
+  "sale_date": "2025-12-04",
+  "location": "PA - Altoona",
+  "title_type": "PA SC",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=5N1AZ2CS0PC115222",
+  "why": "VIN chosen by the owner from the candidates, with the bid.cars listing they checked (Copart lot 82399315). 2023 Murano SL listed gray (the video car looks silver); 32,090 miles (video: about 32,000); sold 2025-12-04, 7 weeks before the first video (2026-01-24). The other candidates were 5N1AZ2CS1PC135737 (Minneapolis) and 5N1AZ2BS1PC110693 (Houston)",
+  "other_listings": "same lot also offered 2025-11-20 and 2025-11-26",
+  "copart_lot_url": "https://www.copart.com/lot/82399315",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front",
+  "one corner"
+ ],
+ "airbags": "deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Front corner hit that looked like headlight, fender and hood hinges. The real problem was the subframe: pushed back, its bolt bent, pulling the frame rail out of line and moving the engine over. That dented the transmission pan and damaged a drive shaft carrier bearing.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "headlight",
+   "position": "front, hit side",
+   "damage": "tabs broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "34:20",
+   "evidence_url": "https://www.youtube.com/watch?v=jquYtLg4M2Y&t=2057s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front, hit side",
+   "damage": "pushed back, deformed",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:04",
+   "evidence_url": "https://www.youtube.com/watch?v=jquYtLg4M2Y&t=721s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "out of line",
+   "action": "refit",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:59",
+   "evidence_url": "https://www.youtube.com/watch?v=jquYtLg4M2Y&t=716s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "airbags",
+   "position": "cabin",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:38",
+   "evidence_url": "https://www.youtube.com/watch?v=jquYtLg4M2Y&t=215s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "hood hinges",
+   "position": "front",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:42",
+   "evidence_url": "https://www.youtube.com/watch?v=jquYtLg4M2Y&t=699s"
+  },
+  {
+   "where": "hidden",
+   "part": "front subframe",
+   "position": "front",
+   "damage": "pushed back",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:01",
+   "evidence_url": "https://www.youtube.com/watch?v=jquYtLg4M2Y&t=238s"
+  },
+  {
+   "where": "hidden",
+   "part": "subframe bolt",
+   "position": "front, hit side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "5:51",
+   "evidence_url": "https://www.youtube.com/watch?v=5DQccYn5Scc&t=348s"
+  },
+  {
+   "where": "hidden",
+   "part": "frame rail",
+   "position": "front, hit side",
+   "damage": "pulled about a quarter inch out",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "5:31",
+   "evidence_url": "https://www.youtube.com/watch?v=5DQccYn5Scc&t=328s"
+  },
+  {
+   "where": "hidden",
+   "part": "fender mount",
+   "position": "front, hit side",
+   "damage": "pushed up, folded",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:52",
+   "evidence_url": "https://www.youtube.com/watch?v=jquYtLg4M2Y&t=589s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator support",
+   "position": "front",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:24",
+   "evidence_url": "https://www.youtube.com/watch?v=jquYtLg4M2Y&t=381s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator",
+   "position": "front",
+   "damage": "holes, drained",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "44:05",
+   "evidence_url": "https://www.youtube.com/watch?v=jquYtLg4M2Y&t=2642s"
+  },
+  {
+   "where": "hidden",
+   "part": "a/c condenser and lines",
+   "position": "front",
+   "damage": "mangled",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:52",
+   "evidence_url": "https://www.youtube.com/watch?v=jquYtLg4M2Y&t=349s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator fans",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "56:40",
+   "evidence_url": "https://www.youtube.com/watch?v=5DQccYn5Scc&t=3397s"
+  },
+  {
+   "where": "hidden",
+   "part": "transmission pan",
+   "position": "transmission",
+   "damage": "dented corner, leaking",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "21:50",
+   "evidence_url": "https://www.youtube.com/watch?v=jquYtLg4M2Y&t=1307s"
+  },
+  {
+   "where": "hidden",
+   "part": "motor mount",
+   "position": "front",
+   "damage": "pulled to an angle",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "49:13",
+   "evidence_url": "https://www.youtube.com/watch?v=jquYtLg4M2Y&t=2950s"
+  },
+  {
+   "where": "hidden",
+   "part": "drive shaft carrier bearing",
+   "position": "front",
+   "damage": "worn by the impact",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 6,
+   "timestamp": "21:37",
+   "evidence_url": "https://www.youtube.com/watch?v=reeuK3dY0BQ&t=1294s"
+  },
+  {
+   "where": "hidden",
+   "part": "bumper wiring",
+   "position": "front",
+   "damage": "connectors broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "54:10",
+   "evidence_url": "https://www.youtube.com/watch?v=5DQccYn5Scc&t=3247s"
+  },
+  {
+   "where": "hidden",
+   "part": "refrigerant pressure sensor",
+   "position": "front",
+   "damage": "faulty",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "18:03",
+   "evidence_url": "https://www.youtube.com/watch?v=K34kt6iwn3A&t=1080s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Frame rail itself",
+  "fog light",
+  "some parking sensors",
+  "inner fender liner"
+ ],
+ "costs": {
+  "transmission_pan": 60.0,
+  "pan_gasket": 15.0,
+  "fender_bracket": 200.0
+ },
+ "costs_currency": "USD",
+ "notes": "The hood lined up again as soon as the bent subframe bolt was taken out.",
+ "channel": "UnWrecked",
+ "videos": [
+  {
+   "part": 1,
+   "title": "How Bad Is This 2023 Nissan Murano from Copart Really?",
+   "url": "https://www.youtube.com/watch?v=jquYtLg4M2Y",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Copart 2023 Nissan Murano Rebuild | Subframe, Seat Belts & Crash Module Replacement",
+   "url": "https://www.youtube.com/watch?v=5DQccYn5Scc",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "Transmission Problem? | 2023 Nissan Murano Copart Rebuild Is Taking Shape",
+   "url": "https://www.youtube.com/watch?v=0VUi-LS9vcs",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "Rebuilding a Wrecked 2023 Nissan Murano | Crash Module, Seat Belts & Body Repair",
+   "url": "https://www.youtube.com/watch?v=K34kt6iwn3A",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "Copart 2023 Nissan Murano Rebuild | Final Paint Job Goes WRONG",
+   "url": "https://www.youtube.com/watch?v=W4hKcvep1BM",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "Final Part of My 2023 Nissan Murano Copart Rebuild… More Problems?",
+   "url": "https://www.youtube.com/watch?v=reeuK3dY0BQ",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

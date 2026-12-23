@@ -1,0 +1,60 @@
+# --- Secrets: never upload ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+# Has a live ScrapeBadger key in the code. Take the key out before removing this line.
+/load.py
+
+# --- Auction and video content that belongs to others: never publish ---
+# Saved auction pages and lots
+/results.jsonl
+/markdown_lots/
+/copart_lots.json
+# Listings parsed from those pages
+listing.json
+/learning_cars/listings.json
+/learning_cars/listings.csv
+/final_test_cars/bidcars_links.txt
+# Full YouTube transcripts
+transcript.txt
+# Car photos, wherever they are saved
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+# engine/data has its own rules in engine/.gitignore
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# --- Logs and temporary files ---
+*.log
+*.tmp
+*.bak
+
+# --- Mac and editors ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# --- Claude Code, personal settings only ---
+.claude/settings.local.json
+.claude/worktrees/

@@ -1,0 +1,284 @@
+{
+ "car_id": "car_121",
+ "set": "test",
+ "car_type": "pickup",
+ "severity": "heavy",
+ "severity_basis": "7 parts replaced, structural, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2021 Honda Ridgeline",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "5FPYK3F7XMB012139",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "78420904",
+  "sale_date": "2024-11-20",
+  "location": "PA - Philadelphia",
+  "title_type": "PA SC",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=5FPYK3F7XMB012139",
+  "why": "pearl white RTL at Copart Philadelphia, the yard named in the video; 63,984 miles (video: 65,000); same white truck with roof rails as the thumbnail; last listed 5 days before the first video",
+  "other_listings": "Copart lot 78420904 listed 6 times 2024-11-01 to 2024-11-20; earlier sale Copart Hartford CT lot 41516484 on 2024-03-29",
+  "copart_lot_url": "https://www.copart.com/lot/78420904",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": "side damage; other damage: none",
+ "loss_type": "collision and underbody hit",
+ "impact_zones": [
+  "side doors",
+  "front underbody"
+ ],
+ "airbags": "deployed (replacement mentioned); seat belts fired",
+ "runs_and_drives_on_arrival": "yes, driveshaft hanging loose",
+ "mileage": "65,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "The listing showed damaged doors and \"no other damage\". Underneath, the front subframe was bashed in, the driveshaft and muffler were hit, and the radiator support was torn from the frame, which had to be cut and welded.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "doors",
+   "position": "one side",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:22",
+   "evidence_url": "https://www.youtube.com/watch?v=d9ESUtqWu_w&t=19s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheels and tires",
+   "position": "all four",
+   "damage": "deep scratches, maybe bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:51",
+   "evidence_url": "https://www.youtube.com/watch?v=d9ESUtqWu_w&t=468s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlights",
+   "position": "front",
+   "damage": "damaged, repaired with epoxy",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 6,
+   "timestamp": "6:55",
+   "evidence_url": "https://www.youtube.com/watch?v=dlVYGBCRAW4&t=412s"
+  },
+  {
+   "where": "external_visible",
+   "part": "side step",
+   "position": "one side",
+   "damage": "bent, hanger broken",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "10:53",
+   "evidence_url": "https://www.youtube.com/watch?v=KPcx3DqUurg&t=650s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "front",
+   "damage": "fired",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 9,
+   "timestamp": "1:57",
+   "evidence_url": "https://www.youtube.com/watch?v=ygyWHzYdsP0&t=114s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "front subframe",
+   "position": "front",
+   "damage": "bashed in",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:25",
+   "evidence_url": "https://www.youtube.com/watch?v=d9ESUtqWu_w&t=262s"
+  },
+  {
+   "where": "hidden",
+   "part": "driveshaft",
+   "position": "underbody",
+   "damage": "broken loose",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:20",
+   "evidence_url": "https://www.youtube.com/watch?v=d9ESUtqWu_w&t=317s"
+  },
+  {
+   "where": "hidden",
+   "part": "muffler",
+   "position": "underbody",
+   "damage": "dented",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:40",
+   "evidence_url": "https://www.youtube.com/watch?v=d9ESUtqWu_w&t=277s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator support",
+   "position": "front",
+   "damage": "torn out of the frame",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:58",
+   "evidence_url": "https://www.youtube.com/watch?v=d9ESUtqWu_w&t=295s"
+  },
+  {
+   "where": "hidden",
+   "part": "frame rail end",
+   "position": "front, one side",
+   "damage": "wrinkled, cut off and rebuilt",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "7:15",
+   "evidence_url": "https://www.youtube.com/watch?v=TdFrfgi87lg&t=432s"
+  },
+  {
+   "where": "hidden",
+   "part": "a/c condenser",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 8,
+   "timestamp": "2:01",
+   "evidence_url": "https://www.youtube.com/watch?v=xCiOkk4gA-I&t=118s"
+  },
+  {
+   "where": "hidden",
+   "part": "parking brake lines",
+   "position": "underbody",
+   "damage": "hit",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "10:36",
+   "evidence_url": "https://www.youtube.com/watch?v=KPcx3DqUurg&t=633s"
+  },
+  {
+   "where": "hidden",
+   "part": "fuel vapor valve",
+   "position": "rear",
+   "damage": "fault code stays",
+   "action": "unknown",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 10,
+   "timestamp": "2:02",
+   "evidence_url": "https://www.youtube.com/watch?v=drXT83mcu9o&t=119s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Engine",
+  "transmission"
+ ],
+ "costs": {
+  "purchase": 11000.0
+ },
+ "costs_currency": "USD",
+ "notes": "A clear example of a listing hiding underbody damage. The nine photos did not show it. A fault with the fuel vapor system was not solved in the passages read.",
+ "channel": "Furrylittleotter",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Copart 2021 Honda Ridgeline salvage rebuild Part 1",
+   "url": "https://www.youtube.com/watch?v=d9ESUtqWu_w",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Copart 2021 Honda Ridgeline Salvage Rebuild Part2",
+   "url": "https://www.youtube.com/watch?v=TdFrfgi87lg",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "Copart 2021 Honda Ridgeline Salvage Rebuild Part3 Welding High Tensile Steel",
+   "url": "https://www.youtube.com/watch?v=PRJfgEfXZw8",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "Copart 2021 Honda Ridgeline Salvage Rebuild Part 4",
+   "url": "https://www.youtube.com/watch?v=A-JRYSxhTvE",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "Copart 2021 Honda Ridgeline Salvage Rebuild Part 5 Update and corrosion prevention.",
+   "url": "https://www.youtube.com/watch?v=KPcx3DqUurg",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "Copart 2021 Honda Ridgeline Salvage Rebuild Part 6. Update: It RUNS AGAIN!",
+   "url": "https://www.youtube.com/watch?v=dlVYGBCRAW4",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "Copart 2021 Honda Ridgeline Salvage Rebuild Part 8.",
+   "url": "https://www.youtube.com/watch?v=xrjoKhthQSA",
+   "captions": true
+  },
+  {
+   "part": 8,
+   "title": "Recharging R1234yf air conditioning refrigerant in  2021 Honda Ridgeline after replacing condenser",
+   "url": "https://www.youtube.com/watch?v=xCiOkk4gA-I",
+   "captions": true
+  },
+  {
+   "part": 9,
+   "title": "Copart 2021 Honda Ridgeline Salvage Rebuild Part 9",
+   "url": "https://www.youtube.com/watch?v=ygyWHzYdsP0",
+   "captions": true
+  },
+  {
+   "part": 10,
+   "title": "Copart 2021 Honda Ridgeline Salvage Rebuild Part 10. The saga continues...",
+   "url": "https://www.youtube.com/watch?v=drXT83mcu9o",
+   "captions": true
+  },
+  {
+   "part": 11,
+   "title": "Honda Ridgeline Troubleshooting Update",
+   "url": "https://www.youtube.com/watch?v=DSHxxsvh1tw",
+   "captions": true
+  },
+  {
+   "part": 12,
+   "title": "Honda Ridgeline Update. More bad news!",
+   "url": "https://www.youtube.com/watch?v=KQmypwxNggs",
+   "captions": true
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "car_id": "car_253",
+ "set": "test",
+ "car_type": "sedan/hatch",
+ "severity": "heavy",
+ "severity_basis": "10 parts replaced, structural, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2022 Tesla Model S Dual Motor",
+ "model_year": 2022,
+ "market": "US",
+ "vin": "5YJSA1E56NF471420",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "43086249",
+  "sale_date": "2026-01-22",
+  "location": "Electric Vehicle Auctions",
+  "title_type": "Clear",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=5YJSA1E56NF471420",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/0-43086249/2022-Tesla-Model-S-5YJSA1E56NF471420",
+  "other_listings": "same lot also offered 2026-01-15",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": "clean title",
+ "loss_type": "collision",
+ "impact_zones": [
+  "right side",
+  "front right wheel",
+  "rear right"
+ ],
+ "airbags": "not mentioned",
+ "runs_and_drives_on_arrival": "unknown",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Scraped down the right side, apparently on a guard rail, with the right front suspension torn apart. The battery was fine, but the car needed a front hub, axle, strut with its sensor and wiring, tie rod, a fender and a frame shop visit.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front right",
+   "damage": "dents at the top and bottom",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:01",
+   "evidence_url": "https://www.youtube.com/watch?v=LCx-9mGzVFo&t=118s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel liner",
+   "position": "front right",
+   "damage": "torn out",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:05",
+   "evidence_url": "https://www.youtube.com/watch?v=LCx-9mGzVFo&t=122s"
+  },
+  {
+   "where": "external_visible",
+   "part": "mirror",
+   "position": "right",
+   "damage": "broken off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:09",
+   "evidence_url": "https://www.youtube.com/watch?v=LCx-9mGzVFo&t=126s"
+  },
+  {
+   "where": "external_visible",
+   "part": "quarter panel",
+   "position": "rear right",
+   "damage": "guard rail damage",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:57",
+   "evidence_url": "https://www.youtube.com/watch?v=LCx-9mGzVFo&t=114s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel and tire",
+   "position": "front right",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:54",
+   "evidence_url": "https://www.youtube.com/watch?v=LCx-9mGzVFo&t=171s"
+  },
+  {
+   "where": "external_visible",
+   "part": "bumper cover",
+   "position": "one end",
+   "damage": "torn, repaired with staples",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "44:44",
+   "evidence_url": "https://www.youtube.com/watch?v=LCx-9mGzVFo&t=2681s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "steering knuckle",
+   "position": "front right",
+   "damage": "control arm torn out of it",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:16",
+   "evidence_url": "https://www.youtube.com/watch?v=LCx-9mGzVFo&t=73s"
+  },
+  {
+   "where": "hidden",
+   "part": "front axle shaft",
+   "position": "front right",
+   "damage": "boot torn",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:19",
+   "evidence_url": "https://www.youtube.com/watch?v=LCx-9mGzVFo&t=76s"
+  },
+  {
+   "where": "hidden",
+   "part": "air suspension strut sensor",
+   "position": "front right",
+   "damage": "broken off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "20:06",
+   "evidence_url": "https://www.youtube.com/watch?v=LCx-9mGzVFo&t=1203s"
+  },
+  {
+   "where": "hidden",
+   "part": "strut wiring",
+   "position": "front right",
+   "damage": "broken connector",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "20:35",
+   "evidence_url": "https://www.youtube.com/watch?v=LCx-9mGzVFo&t=1232s"
+  },
+  {
+   "where": "hidden",
+   "part": "tie rod",
+   "position": "front right",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "54:39",
+   "evidence_url": "https://www.youtube.com/watch?v=LCx-9mGzVFo&t=3276s"
+  },
+  {
+   "where": "hidden",
+   "part": "sway bar links",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "56:40",
+   "evidence_url": "https://www.youtube.com/watch?v=LCx-9mGzVFo&t=3397s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Battery pack",
+  "most of the underbody"
+ ],
+ "costs": {
+  "purchase": 15500.0
+ },
+ "costs_currency": "USD",
+ "notes": "The car had a vinyl wrap that hid paint damage; a grille trim broke while it was being removed. The frame shop kept it for a month and a half, partly because a wrong fender was ordered.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2022 TESLA MODEL S For $15,500!!",
+   "url": "https://www.youtube.com/watch?v=LCx-9mGzVFo",
+   "captions": true
+  }
+ ]
+}

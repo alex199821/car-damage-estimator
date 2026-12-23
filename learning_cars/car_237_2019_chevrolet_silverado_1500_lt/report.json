@@ -1,0 +1,230 @@
+{
+ "car_id": "car_237",
+ "set": "test",
+ "car_type": "pickup",
+ "severity": "moderate",
+ "severity_basis": "11 parts replaced, powertrain",
+ "loss_group": "fire",
+ "vehicle": "2019 Chevrolet Silverado 1500 LT",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "2GCVKPECXK1102344",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "68818885",
+  "sale_date": "2025-11-06",
+  "location": "RI - Exeter",
+  "title_type": "RI PO",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=2GCVKPECXK1102344",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/1-68818885/2019-Chevrolet-Silverado-2GCVKPECXK1102344",
+  "other_listings": "same lot also offered 2025-10-30",
+  "copart_lot_url": "https://www.copart.com/lot/68818885",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": "burn damage; hood would not open in the photos",
+ "loss_type": "fire (engine bay)",
+ "impact_zones": [
+  "engine bay",
+  "front left"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes, despite the fire",
+ "mileage": "30,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "The photos showed light burn marks, but the closed hood hid a full engine-bay fire. Fuse box, battery, hoses, intake and wiring had melted. It was rebuilt with a donor truck.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "burnt",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:04",
+   "evidence_url": "https://www.youtube.com/watch?v=Qy1hTEjVkFg&t=661s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlight",
+   "position": "front left",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:21",
+   "evidence_url": "https://www.youtube.com/watch?v=Qy1hTEjVkFg&t=438s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper assembly",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:20",
+   "evidence_url": "https://www.youtube.com/watch?v=Qy1hTEjVkFg&t=437s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front, one side",
+   "damage": "fire damage on the front edge and a dent",
+   "action": "repair",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:21",
+   "evidence_url": "https://www.youtube.com/watch?v=Qy1hTEjVkFg&t=678s"
+  },
+  {
+   "where": "external_visible",
+   "part": "bed side",
+   "position": "one side",
+   "damage": "scratched through the paint",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:44",
+   "evidence_url": "https://www.youtube.com/watch?v=Qy1hTEjVkFg&t=701s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "four-wheel-drive switch",
+   "position": "dashboard",
+   "damage": "broken out",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "12:57",
+   "evidence_url": "https://www.youtube.com/watch?v=Qy1hTEjVkFg&t=774s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "fuse box",
+   "position": "engine bay",
+   "damage": "melted",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:23",
+   "evidence_url": "https://www.youtube.com/watch?v=Qy1hTEjVkFg&t=560s"
+  },
+  {
+   "where": "hidden",
+   "part": "battery",
+   "position": "engine bay",
+   "damage": "melted",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:38",
+   "evidence_url": "https://www.youtube.com/watch?v=Qy1hTEjVkFg&t=35s"
+  },
+  {
+   "where": "hidden",
+   "part": "engine bay wiring",
+   "position": "front and firewall",
+   "damage": "melted, about 25 wires joined by hand",
+   "action": "repair",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:45",
+   "evidence_url": "https://www.youtube.com/watch?v=Qy1hTEjVkFg&t=462s"
+  },
+  {
+   "where": "hidden",
+   "part": "intake and upper covers",
+   "position": "engine",
+   "damage": "melted",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:22",
+   "evidence_url": "https://www.youtube.com/watch?v=Qy1hTEjVkFg&t=559s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator support",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:38",
+   "evidence_url": "https://www.youtube.com/watch?v=Qy1hTEjVkFg&t=395s"
+  },
+  {
+   "where": "hidden",
+   "part": "heater hoses",
+   "position": "engine bay",
+   "damage": "burnt",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:57",
+   "evidence_url": "https://www.youtube.com/watch?v=Qy1hTEjVkFg&t=414s"
+  },
+  {
+   "where": "hidden",
+   "part": "drive belt",
+   "position": "engine",
+   "damage": "burnt",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:01",
+   "evidence_url": "https://www.youtube.com/watch?v=Qy1hTEjVkFg&t=418s"
+  },
+  {
+   "where": "hidden",
+   "part": "transmission dipstick",
+   "position": "engine bay",
+   "damage": "melted",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:09",
+   "evidence_url": "https://www.youtube.com/watch?v=Qy1hTEjVkFg&t=786s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Engine itself",
+  "dashboard harness could stay in"
+ ],
+ "costs": {
+  "purchase_with_fees": 6679.0
+ },
+ "costs_currency": "USD",
+ "notes": "The photos did not show the engine bay because the hood would not open.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2019 CHEVROLET SILVERADO LT From Copart for $6,000!",
+   "url": "https://www.youtube.com/watch?v=Qy1hTEjVkFg",
+   "captions": true
+  }
+ ]
+}

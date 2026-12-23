@@ -1,0 +1,231 @@
+{
+ "car_id": "car_234",
+ "set": "training",
+ "car_type": "SUV/van",
+ "severity": "heavy",
+ "severity_basis": "13 parts replaced, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2019 Ford Escape Titanium",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "1FMCU0F70JUD60266",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "61968765",
+  "sale_date": "2025-07-16",
+  "location": "NCS - Eastern Region",
+  "title_type": "KY RJ",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1FMCU0F70JUD60266",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/1-61968765/2018-Ford-Escape-1FMCU0F70JUD60266. The VIN is a 2018 Escape (10th character J); the video calls it a 2019. Owner says the VIN is right.",
+  "other_listings": "same lot also offered 2025-06-27; Copart lot 91781395, 2025-11-07 to 2025-11-21",
+  "copart_lot_url": "https://www.copart.com/lot/61968765",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front",
+  "right front wheel",
+  "right side",
+  "rear"
+ ],
+ "airbags": "both curtain airbags deployed",
+ "runs_and_drives_on_arrival": "unknown",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Front, side and rear damage with deployed curtain airbags. It was rebuilt with parts from an identical flooded Escape. Hidden work included the radiator support, front knuckle assembly, about 20 cut wires and the airbag module.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper assembly",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:29",
+   "evidence_url": "https://www.youtube.com/watch?v=EH7gNUReYQM&t=86s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front right",
+   "damage": "big dent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:20",
+   "evidence_url": "https://www.youtube.com/watch?v=EH7gNUReYQM&t=137s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rocker molding",
+   "position": "right",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:28",
+   "evidence_url": "https://www.youtube.com/watch?v=EH7gNUReYQM&t=25s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel opening trim",
+   "position": "right",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:35",
+   "evidence_url": "https://www.youtube.com/watch?v=EH7gNUReYQM&t=452s"
+  },
+  {
+   "where": "external_visible",
+   "part": "liftgate",
+   "position": "rear",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:32",
+   "evidence_url": "https://www.youtube.com/watch?v=EH7gNUReYQM&t=29s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear bumper",
+   "position": "rear",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:00",
+   "evidence_url": "https://www.youtube.com/watch?v=EH7gNUReYQM&t=117s",
+   "note": "anchor text is from the parts list"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "curtain airbags",
+   "position": "both sides",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:35",
+   "evidence_url": "https://www.youtube.com/watch?v=EH7gNUReYQM&t=152s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "headliner",
+   "position": "roof",
+   "damage": "creased by the airbags",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:41",
+   "evidence_url": "https://www.youtube.com/watch?v=EH7gNUReYQM&t=158s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "lower radiator support",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:06",
+   "evidence_url": "https://www.youtube.com/watch?v=EH7gNUReYQM&t=363s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiators",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:16",
+   "evidence_url": "https://www.youtube.com/watch?v=EH7gNUReYQM&t=133s"
+  },
+  {
+   "where": "hidden",
+   "part": "steering knuckle assembly",
+   "position": "front right",
+   "damage": "pushed back",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:24",
+   "evidence_url": "https://www.youtube.com/watch?v=EH7gNUReYQM&t=141s"
+  },
+  {
+   "where": "hidden",
+   "part": "front wiring harness",
+   "position": "front",
+   "damage": "about 20 wires cut",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:59",
+   "evidence_url": "https://www.youtube.com/watch?v=EH7gNUReYQM&t=236s"
+  },
+  {
+   "where": "hidden",
+   "part": "airbag control module",
+   "position": "center console",
+   "damage": "crash codes stored",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:14",
+   "evidence_url": "https://www.youtube.com/watch?v=EH7gNUReYQM&t=611s"
+  },
+  {
+   "where": "hidden",
+   "part": "front lower control arms",
+   "position": "front, both sides",
+   "damage": "bent, probably by a forklift",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "14:18",
+   "evidence_url": "https://www.youtube.com/watch?v=EH7gNUReYQM&t=855s"
+  }
+ ],
+ "confirmed_undamaged": [],
+ "costs": {
+  "purchase": 3500.0
+ },
+ "costs_currency": "USD",
+ "notes": "The parts car was a flood car, so some problems found later (liftgate latch, washer pump) came from it.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2019 Ford Escape FRANKENSTIEN EDITION From Copart for $3,500!",
+   "url": "https://www.youtube.com/watch?v=EH7gNUReYQM",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

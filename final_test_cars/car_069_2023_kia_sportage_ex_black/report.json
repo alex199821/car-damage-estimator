@@ -1,0 +1,121 @@
+{
+ "car_id": "car_069",
+ "set": "training",
+ "car_type": "SUV/van",
+ "severity": "moderate",
+ "severity_basis": "0 parts replaced, structural",
+ "loss_group": "hail",
+ "vehicle": "2023 Kia Sportage EX (black)",
+ "model_year": 2023,
+ "market": "US",
+ "vin": "5XYK33AF2PG122349",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "63495904",
+  "sale_date": "2024-09-24",
+  "location": "OK - OKLAHOMA CITY",
+  "title_type": "OK ST",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=5XYK33AF2PG122349",
+  "why": "black 2023 Sportage EX at Copart Oklahoma City (the channel buys there), 19,412 mi; video reads 19,623 after \"I drove it 210 mi\" (19,412 + 210 = 19,622); hail-only car with no visible damage as in the photo; sold 18 days before the video. Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/63495904",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart (Oklahoma City)",
+ "listed_damage": "hail",
+ "loss_type": "hail",
+ "impact_zones": [
+  "top surfaces",
+  "light"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes, drove it over 200 miles",
+ "mileage": "19,412 (listing); 19,623 after he drove it",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Very light hail. After washing it he found only about 12 or 13 small dents on the whole car, about four of them on the hood and a few on the roof. Even Carfax did not say why it was totaled. It runs and drives perfectly. One tire was low (24 psi) after sitting. He paid $14,600; retail was about $26,000 to $28,000.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "top",
+   "damage": "about four small hail dents",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:47",
+   "evidence_url": "https://www.youtube.com/watch?v=9WRktIPv7Qw&t=164s"
+  },
+  {
+   "where": "external_visible",
+   "part": "roof",
+   "position": "top",
+   "damage": "small hail dents",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:57",
+   "evidence_url": "https://www.youtube.com/watch?v=9WRktIPv7Qw&t=174s"
+  },
+  {
+   "where": "external_visible",
+   "part": "body",
+   "position": "all over",
+   "damage": "12 or 13 small hail dents in total",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:54",
+   "evidence_url": "https://www.youtube.com/watch?v=9WRktIPv7Qw&t=231s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "tire",
+   "position": "wheel",
+   "damage": "low pressure after sitting",
+   "action": "reset",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "15:11",
+   "evidence_url": "https://www.youtube.com/watch?v=9WRktIPv7Qw&t=908s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Engine",
+  "transmission",
+  "interior",
+  "electronics",
+  "glass",
+  "sides",
+  "wheels and tires"
+ ],
+ "costs": {
+  "purchase": 14600.0
+ },
+ "costs_currency": "USD",
+ "notes": null,
+ "channel": "Auto Auction Rebuilds",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Won this $30k 2023 Kia Sportage for $14K SALVAGED for NO REASON!",
+   "url": "https://www.youtube.com/watch?v=9WRktIPv7Qw",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "I'm Selling my 2023 Kia Sportage at Copart for Crazy Cheap!",
+   "url": "https://www.youtube.com/watch?v=Cz6SN2OAnek",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

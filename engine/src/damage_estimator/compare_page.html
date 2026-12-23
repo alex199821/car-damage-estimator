@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Damage report: 8 test cars</title>
+<style>
+:root {
+  --yard: #e4e7e4; --sheet: #fafbf9; --ink: #22282e; --soft: #5c666e; --line: #cdd3cf; --pen: #f2cf3b;
+  --caught: #1c7a4b; --partly: #9a5b00; --missed: #bb2a26; --unknown: #56677b;
+  --caught-bg: #dcefe4; --partly-bg: #f8e8c8; --missed-bg: #f8dcd9; --unknown-bg: #e0e6ec;
+  --head: "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", sans-serif;
+  --body: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --yard: #1b2024; --sheet: #252b30; --ink: #e8ebe8; --soft: #a6b0b6; --line: #3c454c; --pen: #e0bd2c;
+    --caught: #6fd09c; --partly: #ecb257; --missed: #f48f88; --unknown: #a9bace;
+    --caught-bg: #1d3f2e; --partly-bg: #46340f; --missed-bg: #4d2321; --unknown-bg: #323d49;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--yard); color: var(--ink); font: 15px/1.5 var(--body); }
+h1, h2, h3, p, ul { margin: 0; }
+h1, h2, h3 { font-family: var(--head); line-height: 1.12; text-wrap: balance; }
+h1 { font-size: 36px; font-weight: 700; }
+h2 { font-size: 25px; font-weight: 700; }
+h3 { font-size: 19px; font-weight: 600; }
+a { color: inherit; text-underline-offset: 3px; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
+:focus-visible { outline: 3px solid var(--pen); outline-offset: 2px; }
+.soft { color: var(--soft); }
+
+.frame { display: grid; grid-template-columns: 232px minmax(0, 1fr); min-height: 100vh; }
+nav { position: sticky; top: 0; align-self: start; height: 100vh; overflow-y: auto; padding: 22px 12px; border-right: 1px solid var(--line); }
+nav button { display: block; width: 100%; padding: 9px 12px; border-radius: 5px; font-family: var(--head); font-size: 18px; font-weight: 600; line-height: 1.2; }
+nav button small { display: block; font: 13px/1.35 var(--body); color: var(--soft); }
+nav button:hover { background: var(--sheet); }
+nav button[aria-current="page"] { background: var(--pen); color: #22282e; }
+nav button[aria-current="page"] small { color: #4a4220; }
+main { padding: 30px 34px 90px; max-width: 1180px; }
+
+/* One tile for every real damaged part: full, half or crossed */
+.tiles { display: flex; flex-wrap: wrap; gap: 4px; margin: 2px 0 5px; }
+.tile { width: 20px; height: 20px; border: 2px solid; border-radius: 3px; flex: none; display: block; }
+.tile.caught { color: var(--caught); background: currentColor; }
+.tile.listed { color: var(--caught); background: radial-gradient(circle, currentColor 0 4px, transparent 4.8px); }
+.tile.partly { color: var(--partly); background: linear-gradient(to top, currentColor 50%, transparent 50%); }
+.tile.missed { color: var(--missed); background: linear-gradient(45deg, transparent 44%, currentColor 44% 56%, transparent 56%), linear-gradient(-45deg, transparent 44%, currentColor 44% 56%, transparent 56%); }
+.key { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 18px 0 0; }
+.key span { display: inline-flex; align-items: center; gap: 7px; }
+
+.mark { display: inline-block; padding: 1px 8px; border-radius: 3px; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.listed-m { background: none; box-shadow: inset 0 0 0 1.5px currentColor; }
+summary { cursor: pointer; font-family: var(--head); font-size: 19px; font-weight: 600; margin-bottom: 8px; }
+.lead b { font-variant-numeric: tabular-nums; }
+.caught-m, .real-m, .listed-m { color: var(--caught); background: var(--caught-bg); }
+.partly-m { color: var(--partly); background: var(--partly-bg); }
+.missed-m, .wrong-m { color: var(--missed); background: var(--missed-bg); }
+.unknown-m { color: var(--unknown); background: var(--unknown-bg); }
+
+.intro { max-width: 68ch; margin-top: 10px; }
+.sum { width: 100%; border-collapse: collapse; margin-top: 26px; background: var(--sheet); }
+.sum th { font-weight: 600; text-align: left; vertical-align: bottom; color: var(--soft); font-size: 14px; }
+.sum th, .sum td { padding: 11px 14px; border-bottom: 1px solid var(--line); }
+.sum td { vertical-align: middle; }
+.sum td b { font-variant-numeric: tabular-nums; }
+.sum .name { font-family: var(--head); font-size: 19px; font-weight: 600; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px; }
+.sum .name:hover { text-decoration-color: currentColor; }
+.sum tfoot td { font-weight: 600; border-bottom: 0; }
+.scroll { overflow-x: auto; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 14px 28px; }
+.sticker { background: #fff; color: #22282e; border: 1px solid #b9bfbb; padding: 7px 14px 8px; transform: rotate(-1.2deg); font-family: var(--head); line-height: 1.2; }
+.sticker b { display: block; font-size: 27px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.sticker span { font-size: 15px; }
+.facts { margin-top: 8px; max-width: 72ch; }
+
+.warns { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 12px; margin-top: 24px; align-items: start; }
+.warn { padding: 14px 18px 16px; background: var(--pen); color: #22282e; }
+.warn.missed, .warn.quiet { background: var(--sheet); color: var(--ink); }
+.warn h2 { font-size: 23px; margin-bottom: 4px; }
+.warn details { margin-top: 8px; } .warn summary { font: 600 14px/1.4 var(--body); margin: 0; } .warn details p { margin-top: 6px; font-size: 14px; }
+.warn .truth { margin-top: 6px; }
+.flag { display: inline-block; padding: 1px 8px; margin: 0 4px 4px 0; background: var(--pen); color: #22282e; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.photos { margin-top: 24px; }
+.stage { display: block; width: 100%; background: #14181b; position: relative; }
+.stage img { display: block; width: 100%; height: min(56vh, 560px); object-fit: contain; }
+.stage span { position: absolute; left: 0; bottom: 0; background: var(--pen); color: #22282e; font-family: var(--head); font-size: 17px; font-weight: 600; padding: 3px 12px; }
+.strip { display: flex; gap: 6px; overflow-x: auto; padding: 8px 0; }
+.strip button { flex: none; position: relative; border: 3px solid transparent; }
+.strip button[aria-pressed="true"] { border-color: var(--pen); }
+.strip img { display: block; height: 68px; width: 90px; object-fit: cover; }
+
+section { margin-top: 38px; }
+.lead { margin: 5px 0 14px; max-width: 72ch; }
+.rows { background: var(--sheet); border-top: 3px solid var(--ink); }
+.row { display: grid; grid-template-columns: 92px minmax(0, 1.05fr) minmax(0, 1.3fr); gap: 4px 20px; padding: 13px 16px; border-bottom: 1px solid var(--line); scroll-margin-top: 12px; }
+.row.head { color: var(--soft); font-size: 14px; font-weight: 600; padding-block: 8px; }
+.row.flash { background: color-mix(in srgb, var(--pen) 35%, var(--sheet)); }
+.part { font-weight: 600; }
+.said + .said { margin-top: 7px; }
+.conf { font-size: 13px; color: var(--soft); }
+.note { margin-top: 6px; padding-left: 10px; border-left: 3px solid var(--pen); max-width: 60ch; }
+.pic { display: inline-block; border: 1px solid var(--line); border-radius: 3px; padding: 0 7px; font-size: 13px; background: var(--yard); margin: 2px 3px 0 0; }
+.pic:hover { border-color: var(--ink); }
+.group { margin-top: 20px; }
+.group h3 { margin-bottom: 8px; display: flex; align-items: center; gap: 10px; }
+.extra { grid-template-columns: 92px minmax(0, 1.2fr) minmax(0, 1fr); }
+.real-h { color: var(--caught); } .wrong-h { color: var(--missed); }
+.none { padding: 14px 16px; background: var(--sheet); }
+.more { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 26px 34px; }
+.more ul { padding-left: 19px; }
+.more h3 { margin-bottom: 6px; }
+
+dialog { border: 0; padding: 0; width: 100vw; height: 100vh; max-width: none; max-height: none; background: rgba(13, 16, 18, .95); color: #fff; }
+dialog img { width: 100%; height: 100%; object-fit: contain; }
+dialog button { position: absolute; background: var(--pen); color: #22282e; font-family: var(--head); font-size: 18px; font-weight: 600; padding: 8px 16px; border-radius: 4px; }
+#close { top: 16px; right: 16px; } #prev { left: 16px; bottom: 16px; } #next { right: 16px; bottom: 16px; }
+#count { position: absolute; top: 20px; left: 20px; font-family: var(--head); font-size: 20px; }
+
+@media (max-width: 860px) {
+  .frame { display: block; }
+  nav { position: static; height: auto; display: flex; overflow-x: auto; gap: 4px; padding: 10px; border-right: 0; border-bottom: 1px solid var(--line); }
+  nav button { width: auto; flex: none; }
+  main { padding: 20px 16px 70px; }
+  h1 { font-size: 30px; }
+}
+@media (max-width: 640px) {
+  .row, .extra { grid-template-columns: minmax(0, 1fr); }
+  .row.head { display: none; }
+}
+@media (prefers-reduced-motion: no-preference) { .row { transition: background-color .5s; } }
+</style>
+</head>
+<body>
+<div class="frame">
+  <nav aria-label="Cars"></nav>
+  <main tabindex="-1"></main>
+</div>
+<dialog aria-label="Photo"><img alt=""><span id="count"></span><button id="close">Close</button><button id="prev">Previous</button><button id="next">Next</button></dialog>
+<script>
+const CARS = /*DATA*/null;
+const WIDE = CARS[0].wide, SIGNS = CARS.some(c => c.signs);
+const NAME = {caught: WIDE ? "Seen" : "Caught", listed: SIGNS ? "Guessed" : "Possible", partly: SIGNS ? "Half right" : "Partly", missed: "Missed", real: "Really damaged", wrong: "Wrong", unknown: "Can't tell"};
+const CONF = {seen: "AI: seen in the photos", likely: "AI: likely", possible: "AI: only possible"};
+const PLACES = {visible: "Outside and cabin", internal: "Under the metal"};
+const $ = (q, from = document) => from.querySelector(q);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const cap = t => esc(t.charAt(0).toUpperCase() + t.slice(1));
+const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
+const count = (list, key, value) => list.filter(x => x[key] === value).length;
+const at = (car, place) => car.real.map((r, i) => ({...r, i})).filter(r => r.place === place);
+const mark = s => `<span class="mark ${s}-m">${NAME[s]}</span>`;
+const pics = numbers => numbers.map(n => `<button class="pic" data-photo="${n}">Photo ${n}</button>`).join("");
+let car = null, shot = 0;
+
+const tiles = (rows, link) => `<div class="tiles">${["caught", "listed", "partly", "missed"].flatMap(k => rows.filter(r => r.status === k)).map(r => link
+  ? `<button class="tile ${r.status}" data-row="${r.i}" title="${NAME[r.status]}: ${esc(r.part)}" aria-label="${NAME[r.status]}: ${esc(r.part)}"></button>`
+  : `<span class="tile ${r.status}" title="${NAME[r.status]}: ${esc(r.part)}"></span>`).join("")}</div>`;
+const list = pairs => pairs.map(([n, word]) => `${n}&nbsp;${word.replace(" ", "&nbsp;")}`).join(", ");
+const score = rows => list([[count(rows, "status", "caught"), WIDE ? "seen" : "caught"], ...(WIDE ? [[count(rows, "status", "listed"), SIGNS ? "guessed" : "possible"]] : []), [count(rows, "status", "partly"), SIGNS ? "half right" : "partly"], [count(rows, "status", "missed"), "missed"]]);
+const verdicts = rows => `<b>${rows.length}</b><br><span class="soft">${list([[count(rows, "verdict", "real"), "real"], [count(rows, "verdict", "wrong"), "wrong"], ...(SIGNS ? [] : [[count(rows, "verdict", "unknown"), "can't tell"]])])}</span>`;
+const tally = (n, right) => `<td><b>${n}</b><br><span class="soft">${list([[right, "right"], [n - right, "wrong"]])}</span></td>`;
+const guessed = rows => WIDE ? 0 : rows.filter(r => r.status === "caught" && !r.ai.some(a => a.confidence === "seen")).length;
+const key = `<p class="key soft"><span><i class="tile caught"></i>${WIDE ? "Seen in the photos" : "Caught"}</span>${WIDE ? `<span><i class="tile listed"></i>${SIGNS ? "Guessed right" : "On the possible list"}</span>` : ""}<span><i class="tile partly"></i>${SIGNS ? "Half right" : "Partly caught"}</span><span><i class="tile missed"></i>Missed</span></p>`;
+
+const AREA = {frame: "Frame", suspension: "Wheels"};
+const JUDGED = {right: "Right", strong: "Too strong", missed: "Missed"};
+function warnings(c) {
+  if (!c.warnings) return "";
+  if (!c.warnings.length) return `<div class="warns"><div class="warn quiet"><h2>No big warning</h2><p>Right: the report has no damage to the frame or around the wheels.</p></div></div>`;
+  return `<div class="warns">${c.warnings.map(w => w.result === "missed"
+    ? `<div class="warn missed"><h2>No warning about the ${AREA[w.area].toLowerCase()}</h2><p class="truth"><b>Missed.</b> ${esc(w.truth)}</p></div>`
+    : `<div class="warn"><h2>${w.area === "frame" ? "Big warning: the frame is likely damaged" : "Big warning: something around the wheels is likely broken"}</h2><p class="truth"><b>${JUDGED[w.result]}.</b> ${esc(w.truth)}</p>
+       <details><summary>Why the AI warns, and how to check</summary><p>${esc(w.reason)}</p>${w.how_to_check ? `<p><b>How to check:</b> ${esc(w.how_to_check)}</p>` : ""}</details></div>`).join("")}</div>`;
+}
+const flags = c => c.warnings.filter(w => w.result !== "missed").map(w => `<span class="flag">${AREA[w.area]}</span><span class="soft">${JUDGED[w.result].toLowerCase()}</span><br>`).join("")
+  + c.warnings.filter(w => w.result === "missed").map(w => `<span class="soft">${AREA[w.area]}: missed</span><br>`).join("") || `<span class="soft">None, right</span>`;
+
+function said(p) {
+  const side = /left|right/.test(p.position) && !/left|right|driver|passenger/i.test(p.part) ? ` (${p.position})` : "";
+  return `<div class="said"><span class="part">${cap(p.part)}</span>${side}: ${esc(p.damage)}<br><span class="conf">${p.confidence ? CONF[p.confidence] : p.sign ? `AI guessed it from this sign: ${esc(p.sign)}` : `AI: possible, ${p.chance}% chance. To settle it: ${esc(p.settled_by)}`}</span> ${pics(p.photos)}</div>`;
+}
+
+function realRow(r) {
+  const more = [r.where, {wear: "wear, not the crash", transport_or_yard: "damaged at the yard", mechanical_failure: "a fault, not the crash"}[r.cause]].filter(Boolean).join("; ");
+  const video = r.evidence_url ? `<a class="conf" href="${esc(r.evidence_url)}" target="_blank" rel="noreferrer">See it in the video at ${esc(r.timestamp)}</a>` : "";
+  const ai = r.ai.length ? r.ai.map(said).join("") : `<span class="soft">The AI did not name it.</span>`;
+  const note = r.note ? `<p class="note">${esc(r.note)}</p>` : "";
+  return `<div class="row" id="row-${r.i}"><div>${mark(r.status)}</div>
+    <div><div class="part">${cap(r.part)}</div>${esc(r.damage)}<br><span class="conf">${esc(more)}</span><br>${video}</div>
+    <div>${ai}${note}</div></div>`;
+}
+
+function place(name) {
+  const order = ["missed", "partly", "listed", "caught"], rows = at(car, name).sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status));
+  const shown = rows.filter(r => r.status === "missed" && r.shown === "yes").length, missed = count(rows, "status", "missed");
+  const caught = count(rows, "status", "caught"), g = guessed(rows);
+  const guess = g ? (g === caught ? ` The AI expected ${caught === 1 ? "the caught part" : "all the caught parts"}, but did not see ${caught === 1 ? "it" : "them"} in the photos.` : ` The AI saw ${caught - g} of the caught parts in the photos and only expected ${g}.`) : "";
+  const lead = guess + (missed ? ` ${shown ? (missed === 1 ? "The photos do show the one we missed." : `The photos show ${shown} of the ${missed} missed.`) : missed === 1 ? "The photos do not clearly show the one we missed." : `The photos do not clearly show any of the ${missed} missed.`}` : "");
+  return `<section><h2>${PLACES[name]}</h2><p class="lead">${plural(rows.length, "part")} really damaged: ${score(rows)}.${lead}</p>
+    <div class="rows"><div class="row head"><div>Result</div><div>Real damage</div><div>What the AI said</div></div>${rows.map(realRow).join("")}</div></section>`;
+}
+
+function extras() {
+  if (WIDE) return extraList(SIGNS ? "Seen by the AI, but not in the report" : "Extra damage on the definite list", car.extra.filter(e => e.confidence)) + extraList(SIGNS ? "Guessed by the AI, but not in the report" : "Extra damage on the possible list", car.extra.filter(e => !e.confidence));
+  return extraList("Extra damage the AI named", car.extra);
+}
+
+function extraList(title, list) {
+  if (!list.length) return `<section><h2>${title}</h2><p class="lead">None.</p></section>`;
+  const text = {real: "Really damaged, but not in the report", wrong: SIGNS ? "Wrong: not in the report" : "Wrong: this was not damaged", unknown: "Can't tell from the photos or the video"};
+  const groups = Object.keys(text).map(v => {
+    const rows = list.filter(e => e.verdict === v).sort((a, b) => b.place.localeCompare(a.place));
+    const long = rows.length > 15, head = `${text[v]} (${rows.length})`;
+    return rows.length ? `<div class="group">${long ? `<details><summary>${head}</summary>` : `<h3 class="${v}-h">${head}</h3>`}<div class="rows">${rows.map(e =>
+      `<div class="row extra"><div class="conf">${e.place === "visible" ? "Outside" : "Under the metal"}</div>${said(e)}<div class="soft">${esc(e.note) || "Neither the photos nor the video settle it."}</div></div>`).join("")}</div>${long ? "</details>" : ""}</div>` : "";
+  }).join("");
+  return `<section><h2>${title}</h2><p class="lead">${plural(list.length, "part")} that the real report does not list.</p>${groups}</section>`;
+}
+
+function crossed() {
+  if (!car.crossed.length) return "";
+  const text = {wrong: "Rightly taken off: it was not damaged", right: "Taken off by mistake: it was damaged"};
+  return `<section><h2>Taken off the list in the second look</h2><p class="lead">${plural(car.crossed.length, "part")}. They no longer count above.</p>${Object.keys(text).map(w => {
+    const rows = car.crossed.filter(c => c.was === w);
+    return rows.length ? `<div class="group"><h3 class="${w === "wrong" ? "real" : "wrong"}-h">${text[w]} (${rows.length})</h3><div class="rows">${rows.map(c =>
+      `<div class="row extra"><div class="conf">${c.moved ? "Check it" : "Crossed out"}</div>${said(c)}<div class="soft">${esc(c.sees)}</div></div>`).join("")}</div></div>` : "";
+  }).join("")}</section>`;
+}
+
+function side() {
+  if (!car.side.length) return "";
+  return `<div><h3>In the report, but not counted</h3><ul>${car.side.map(s => `<li>${esc(s.part)}: ${esc(s.damage)} (${s.why}). The AI ${s.ai.length ? "named it: " + s.ai.map(x => `${esc(x.part)}, ${x.confidence || x.chance + "%"}`).join("; ") : "did not name it"}.</li>`).join("")}</ul></div>`;
+}
+
+function showCar(i) {
+  car = CARS[i]; shot = 0;
+  $("main").innerHTML = `
+    <div class="top"><div><h1>${esc(car.name)}</h1>
+      <p class="facts">The auction listed: ${esc(car.listed.join(" and ") || "no damage area")}${car.estimate ? `, with a repair estimate of $${car.estimate.toLocaleString("en-US")}` : ""}. ${car.miles ? `${car.miles.toLocaleString("en-US")} miles. ` : ""}<a href="${esc(car.listing_url)}" target="_blank" rel="noreferrer">Open the listing</a></p>
+      <p class="facts"><b>What really happened:</b> ${esc(car.story)}</p></div>
+      <div class="sticker"><span>${esc(car.auction)} lot</span><b>${esc(car.lot)}</b><span>${esc(car.vin)}</span></div></div>
+    <div class="scroll"><table class="sum"><thead><tr><th></th><th>Each tile is one damaged part</th><th>Result</th><th>Extra damage named</th></tr></thead><tbody>
+      ${Object.keys(PLACES).map(p => `<tr><td><b>${PLACES[p]}</b></td><td>${tiles(at(car, p), true)}</td><td>${score(at(car, p))}</td><td>${verdicts(car.extra.filter(e => e.place === p))}</td></tr>`).join("")}</tbody></table></div>${key}
+    ${warnings(car)}<div class="photos"><button class="stage" data-photo="1" aria-label="Open the photo in full size"><img alt=""><span></span></button>
+      <div class="strip">${car.photos.map((src, n) => `<button data-pick="${n}" aria-label="Photo ${n + 1}"><img src="${src}" alt="" loading="lazy"></button>`).join("")}</div></div>
+    ${place("visible")}${place("internal")}${extras()}${crossed()}
+    <section class="more"><div><h3>What the AI told the buyer</h3><p>${esc(car.ai_summary)}</p></div>
+      <div><h3>What the AI said to check first</h3><ul>${car.ai_checks.map(c => `<li>${esc(c)}</li>`).join("")}</ul></div>
+      <div><h3>What the video says was fine</h3><ul>${(car.fine || []).map(f => `<li>${esc(f)}</li>`).join("") || "<li>Nothing said</li>"}</ul></div>${side()}</section>`;
+  pick(0);
+}
+
+function pick(n) {
+  shot = n;
+  const stage = $(".stage");
+  $("img", stage).src = car.photos[n]; $("img", stage).alt = `Photo ${n + 1} of the ${car.name}`;
+  $("span", stage).textContent = `Photo ${n + 1} of ${car.photos.length}`; stage.dataset.photo = n + 1;
+  document.querySelectorAll("[data-pick]").forEach(b => b.setAttribute("aria-pressed", b.dataset.pick == n));
+}
+
+function showAll() {
+  car = null;
+  const all = CARS.flatMap(c => c.real), ex = CARS.flatMap(c => c.extra), by = p => all.filter(r => r.place === p);
+  const missed = all.filter(r => r.status === "missed"), total = key => CARS.reduce((n, c) => n + c[key], 0);
+  const guesses = {all: total("possible"), right: total("right")};
+  $("main").innerHTML = `<h1>What was really damaged, and what the AI caught</h1>
+    <p class="intro">${SIGNS ? `These 8 cars had ${all.length} broken parts. The AI saw ${count(all, "status", "caught")} in the photos and guessed ${count(all, "status", "listed")} more. ${count(all, "status", "partly")} are half right and ${missed.length} were missed. It made ${guesses.all} guesses about hidden damage: ${guesses.right} right and ${guesses.all - guesses.right} wrong.</p>` : WIDE ? `These 8 cars had ${all.length} damaged parts. The AI saw ${count(all, "status", "caught")} in the photos and put ${count(all, "status", "listed")} more on its list of possible damage. It partly named ${count(all, "status", "partly")} and missed ${missed.length}. The possible lists are long on purpose: about ${Math.round(CARS.reduce((n, c) => n + c.possible, 0) / CARS.length)} parts a car. Clearing out the extras is the next step.</p>` : `These 8 cars had ${all.length} damaged parts. The AI caught ${count(all, "status", "caught")} (${count(all, "status", "caught") - guessed(all)} seen in the photos, ${guessed(all)} only expected), partly caught ${count(all, "status", "partly")} and missed ${missed.length}. The photos clearly show only ${count(missed, "shown", "yes")} of the ${missed.length} missed parts. It also named ${ex.length} extra parts: ${count(ex, "verdict", "real")} were really damaged, ${count(ex, "verdict", "wrong")} were wrong, and for ${count(ex, "verdict", "unknown")} we can't tell.</p>`}
+    <p class="intro soft">The real damage comes from the rebuild videos. Every part was compared by hand. Choose a car to see its photos and every part.</p>
+    ${key}<div class="scroll"><table class="sum"><thead><tr><th>Car</th><th>Outside and cabin</th><th>Under the metal</th>${CARS[0].warnings ? "<th>Big warning</th>" : ""}${SIGNS ? "<th>Guesses</th>" : "<th>Extras outside</th><th>Extras under the metal</th>"}</tr></thead><tbody>
+    ${CARS.map((c, i) => `<tr><td><button class="name" data-car="${i}">${esc(c.name)}</button></td>${Object.keys(PLACES).map(p => `<td>${tiles(at(c, p))}<span class="soft">${score(at(c, p))}</span></td>`).join("")}
+      ${c.warnings ? `<td>${flags(c)}</td>` : ""}${SIGNS ? tally(c.possible, c.right) : Object.keys(PLACES).map(p => `<td>${verdicts(c.extra.filter(e => e.place === p))}</td>`).join("")}</tr>`).join("")}</tbody>
+    <tfoot><tr><td>All 8 cars</td>${Object.keys(PLACES).map(p => `<td>${by(p).length} parts: ${score(by(p))}</td>`).join("")}${CARS[0].warnings ? `<td>${list(Object.entries(JUDGED).map(([k, name]) => [CARS.reduce((n, c) => n + count(c.warnings, "result", k), 0), name.toLowerCase()]))}</td>` : ""}${SIGNS ? tally(guesses.all, guesses.right) : Object.keys(PLACES).map(p => `<td>${verdicts(ex.filter(e => e.place === p))}</td>`).join("")}</tr></tfoot></table></div>`;
+}
+
+function route() {
+  const i = CARS.findIndex(c => c.key === location.hash.slice(1));
+  i < 0 ? showAll() : showCar(i);
+  $("nav").innerHTML = `<button data-car="-1" ${i < 0 ? 'aria-current="page"' : ""}>All 8 cars</button>` + CARS.map((c, n) =>
+    `<button data-car="${n}" ${n === i ? 'aria-current="page"' : ""}>${esc(c.name)}<small>${count(c.real, "status", "missed")} of ${c.real.length} missed</small></button>`).join("");
+  scrollTo(0, 0);
+}
+
+const box = $("dialog");
+function open(n) {
+  pick((n + car.photos.length) % car.photos.length);
+  $("img", box).src = car.photos[shot]; $("#count").textContent = `Photo ${shot + 1} of ${car.photos.length}`;
+  if (!box.open) box.showModal();
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  if (b.dataset.car) location.hash = b.dataset.car < 0 ? "" : CARS[b.dataset.car].key;
+  else if (b.dataset.pick) pick(+b.dataset.pick);
+  else if (b.dataset.photo) open(b.dataset.photo - 1);
+  else if (b.dataset.row) {
+    const row = $("#row-" + b.dataset.row);
+    row.scrollIntoView({block: "center"}); row.classList.add("flash"); setTimeout(() => row.classList.remove("flash"), 1600);
+  }
+  else if (b.id === "close") box.close();
+  else if (b.id === "prev") open(shot - 1);
+  else if (b.id === "next") open(shot + 1);
+});
+document.addEventListener("keydown", e => {
+  if (box.open && e.key === "ArrowLeft") open(shot - 1);
+  if (box.open && e.key === "ArrowRight") open(shot + 1);
+});
+history.scrollRestoration = "manual";
+addEventListener("hashchange", route);
+route();
+</script>
+</body>
+</html>

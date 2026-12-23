@@ -1,0 +1,234 @@
+{
+ "car_id": "car_094b",
+ "set": "training",
+ "car_type": "sports/performance",
+ "severity": "heavy",
+ "severity_basis": "8 parts replaced, structural, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2022 Toyota GR86 Premium (car B of two in the series: gray, rear hit)",
+ "model_year": 2022,
+ "market": "US",
+ "vin": "JF1ZNBF16N8752417",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "45792842",
+  "sale_date": "2022-06-24",
+  "location": null,
+  "title_type": "TX SV",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=JF1ZNBF16N8752417",
+  "why": "car B of the pair: gray 2022 GR86 Premium (VIN shows Premium trim, as the video says); exactly 1,036 miles, as read in the video; rear hit; bought at Copart together with car_094, which sold 4 days later",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/45792842",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "rear quarter",
+  "rear wheel"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes, with a torn-off rear axle",
+ "mileage": "1,036",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "The second of two GR86s rebuilt in the car_094 video series (the first, a blue base model with a front hit, is car_094). Hit in the rear quarter, which destroyed the whole rear suspension on one side and an axle.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "quarter panel",
+   "position": "rear one side",
+   "damage": "crushed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:45",
+   "evidence_url": "https://www.youtube.com/watch?v=VtQfUHZCspE&t=462s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear bumper cover",
+   "position": "rear",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:51",
+   "evidence_url": "https://www.youtube.com/watch?v=VtQfUHZCspE&t=468s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tail light",
+   "position": "rear one side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 13,
+   "timestamp": "2:48",
+   "evidence_url": "https://www.youtube.com/watch?v=oW74eQ1vOzg&t=165s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheels",
+   "position": "unknown",
+   "damage": "curb damage, one broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:36",
+   "evidence_url": "https://www.youtube.com/watch?v=VtQfUHZCspE&t=453s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "rear control arms",
+   "position": "rear one side",
+   "damage": "all broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 13,
+   "timestamp": "2:27",
+   "evidence_url": "https://www.youtube.com/watch?v=oW74eQ1vOzg&t=144s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear knuckle",
+   "position": "rear one side",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 13,
+   "timestamp": "2:33",
+   "evidence_url": "https://www.youtube.com/watch?v=oW74eQ1vOzg&t=150s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear axle shaft",
+   "position": "rear one side",
+   "damage": "in two pieces",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 13,
+   "timestamp": "2:55",
+   "evidence_url": "https://www.youtube.com/watch?v=oW74eQ1vOzg&t=172s"
+  },
+  {
+   "where": "hidden",
+   "part": "front control arm",
+   "position": "front one side",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 13,
+   "timestamp": "3:03",
+   "evidence_url": "https://www.youtube.com/watch?v=oW74eQ1vOzg&t=180s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Front end",
+  "interior",
+  "brake disc and caliper"
+ ],
+ "costs": {
+  "winning_bid": 10200.0,
+  "fees_and_shipping": 3600.0,
+  "parts": 2715.0,
+  "total": 16615.0
+ },
+ "costs_currency": "USD",
+ "notes": "A Subaru BRZ rear bumper fitted.",
+ "channel": "Crez818",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought TWO 2022 WRECKED Toyota GR86’s From Copart And I Am Going To Rebuild Them!",
+   "url": "https://www.youtube.com/watch?v=VtQfUHZCspE",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "REBUILDING TWO WRECKED 2022 TOYOTA GR86! (Copart Rebuild) *CAN WE SAVE THEM?!* TOTALED 2022 GR86/BRZ",
+   "url": "https://www.youtube.com/watch?v=-Mm4tK5lyXs",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "REBUILDING A WRECKED 2022 TOYOTA GR86! (CRASHED GR86 COPART REBUILD! * NEW PARTS ARRIVED!*",
+   "url": "https://www.youtube.com/watch?v=aSXrJij_LG8",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "REBUILDING A CRASHED 2022 TOYOTA GR86! *MORE PARTS ARRIVED! *(Copart Rebuild!)",
+   "url": "https://www.youtube.com/watch?v=sHCchFp74vc",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "REBUILDING A WRECKED 2022 TOYOTA GR86! *HIDDEN DAMAGE FOUND!?* (Copart Rebuild!)",
+   "url": "https://www.youtube.com/watch?v=J6A4KcXNofo",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "TEARING DOWN MY WRECKED 2022 TOYOTA GR86! (Copart Rebuild on my crashed 2022 GR86!)",
+   "url": "https://www.youtube.com/watch?v=0QG53cP0Sdg",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "REBUILDING A WRECKED 2022 TOYOTA GR86! *PARTS ARRIVE FROM DEALER!* (Copart Rebuild!)",
+   "url": "https://www.youtube.com/watch?v=dVEblzZAvWg",
+   "captions": true
+  },
+  {
+   "part": 8,
+   "title": "REBUILDING THE CHEAPEST TOYOTA GR86 IN THE WORLD! (Copart Rebuild!)",
+   "url": "https://www.youtube.com/watch?v=kYGbtg6w3aM",
+   "captions": true
+  },
+  {
+   "part": 9,
+   "title": "REBUILDING MY WRECKED 2022 TOYOTA GR86! (FRONT END COMPLETE!)",
+   "url": "https://www.youtube.com/watch?v=P-vyU4LKWSA",
+   "captions": true
+  },
+  {
+   "part": 10,
+   "title": "TOYOTA GR86 WRECKED REBUILD! (COPART REBUILD!) *INTERIOR COMPLETE!*",
+   "url": "https://www.youtube.com/watch?v=qE43sXMb8D8",
+   "captions": true
+  },
+  {
+   "part": 11,
+   "title": "REBUILDING A CRASHED 2022 GR86! (GR86 GOES FOR PAINT!) *Copart sports car rebuild*",
+   "url": "https://www.youtube.com/watch?v=cPPVOnCoxVU",
+   "captions": true
+  },
+  {
+   "part": 12,
+   "title": "REBUILDING TWO 2022 TOYOTA GR86! (FINALLY COMPLETE!) *Copart Rebuild!",
+   "url": "https://www.youtube.com/watch?v=I4CRqPRxOMg",
+   "captions": true
+  },
+  {
+   "part": 13,
+   "title": "HOW MUCH DID I PAY FOR BOTH OF MY CRASHED GR86’s ?! *CHEAP*  (Copart Salvage Rebuild Price Reveal!)",
+   "url": "https://www.youtube.com/watch?v=oW74eQ1vOzg",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

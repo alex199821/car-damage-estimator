@@ -1,0 +1,259 @@
+{
+ "car_id": "car_725",
+ "set": "training",
+ "car_type": "SUV/van",
+ "severity": "moderate",
+ "severity_basis": "11 parts replaced, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2021 Tesla Model Y Performance (white)",
+ "model_year": null,
+ "market": "US",
+ "vin": "5YJYGDEF3MF246163",
+ "auction_listing": {
+  "match": "strong",
+  "auction": "Copart",
+  "lot": "41762996",
+  "sale_date": "2026-05-14",
+  "location": "AL - MONTGOMERY",
+  "title_type": "AL ST",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=5YJYGDEF3MF246163",
+  "why": "white 2021 Model Y Performance, 47,742 mi (video: \"48,000 mi\"), Copart as he says, front damage and black wheels match the thumbnail, the only white Performance near 48k sold Jan-Jul 2026; no unique detail",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/41762996",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": "front end",
+ "loss_type": "collision",
+ "impact_zones": [
+  "front"
+ ],
+ "airbags": "steering wheel airbag, knee airbag, driver seat belt",
+ "runs_and_drives_on_arrival": "no power on arrival; drivable after the pyro fuse was replaced",
+ "mileage": "48,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "A front hit on a 48,000-mile Model Y Performance bought for $10,000. It arrived locked with no power. The HV pyro fuse under the rear seat had blown; after it was replaced the car came alive. The bumper, fender and hood were destroyed and replaced (aftermarket bumper), and the windshield was broken. The header panel and a bumper support were damaged and replaced. The fender brackets were bent and hammered straight. The hood hinges had to be pulled forward, and the front camera was broken. The steering wheel airbag, knee airbag and driver seat belt were replaced and the airbag module reprogrammed. The radiators had only small cracks on an outer part and were kept. There is no frame damage. Supercharging is disabled after the salvage title until an HV inspection. Total cost was about $17,000.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper",
+   "position": "front",
+   "damage": "destroyed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:38",
+   "evidence_url": "https://www.youtube.com/watch?v=m2YenjEosaw&t=215s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front",
+   "damage": "destroyed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:39",
+   "evidence_url": "https://www.youtube.com/watch?v=m2YenjEosaw&t=216s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "destroyed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:41",
+   "evidence_url": "https://www.youtube.com/watch?v=m2YenjEosaw&t=218s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:45",
+   "evidence_url": "https://www.youtube.com/watch?v=m2YenjEosaw&t=222s"
+  },
+  {
+   "where": "external_visible",
+   "part": "camera",
+   "position": "front",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:19",
+   "evidence_url": "https://www.youtube.com/watch?v=m2YenjEosaw&t=196s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "steering wheel airbag",
+   "position": "driver",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:07",
+   "evidence_url": "https://www.youtube.com/watch?v=m2YenjEosaw&t=664s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "knee airbag",
+   "position": "driver",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:14",
+   "evidence_url": "https://www.youtube.com/watch?v=m2YenjEosaw&t=671s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belt",
+   "position": "driver",
+   "damage": "locked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:11",
+   "evidence_url": "https://www.youtube.com/watch?v=m2YenjEosaw&t=668s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "header panel",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:52",
+   "evidence_url": "https://www.youtube.com/watch?v=m2YenjEosaw&t=529s"
+  },
+  {
+   "where": "hidden",
+   "part": "bumper support",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:29",
+   "evidence_url": "https://www.youtube.com/watch?v=m2YenjEosaw&t=506s"
+  },
+  {
+   "where": "hidden",
+   "part": "fender brackets",
+   "position": "front",
+   "damage": "bent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:58",
+   "evidence_url": "https://www.youtube.com/watch?v=m2YenjEosaw&t=475s"
+  },
+  {
+   "where": "hidden",
+   "part": "hood hinges",
+   "position": "front",
+   "damage": "pushed back",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:19",
+   "evidence_url": "https://www.youtube.com/watch?v=m2YenjEosaw&t=496s"
+  },
+  {
+   "where": "hidden",
+   "part": "pyro fuse",
+   "position": "high voltage battery",
+   "damage": "blown, car dead",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:49",
+   "evidence_url": "https://www.youtube.com/watch?v=m2YenjEosaw&t=406s"
+  },
+  {
+   "where": "hidden",
+   "part": "airbag module",
+   "position": "interior",
+   "damage": "needs reprogramming",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "15:45",
+   "evidence_url": "https://www.youtube.com/watch?v=m2YenjEosaw&t=942s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiators",
+   "position": "front",
+   "damage": "small cracks on an outer part",
+   "action": "none",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:12",
+   "evidence_url": "https://www.youtube.com/watch?v=m2YenjEosaw&t=549s"
+  },
+  {
+   "where": "hidden",
+   "part": "supercharging",
+   "position": "high voltage system",
+   "damage": "blocked after salvage",
+   "action": "unknown",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "23:34",
+   "evidence_url": "https://www.youtube.com/watch?v=m2YenjEosaw&t=1411s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Frame",
+  "impact bar",
+  "radiators",
+  "headlights",
+  "air filter box",
+  "wheels"
+ ],
+ "costs": {
+  "purchase": 10000.0,
+  "total": 17000.0
+ },
+ "costs_currency": "USD",
+ "notes": null,
+ "channel": "Artems Workshop",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a WRECKED Tesla Model Y… Big Mistake?!",
+   "url": "https://www.youtube.com/watch?v=m2YenjEosaw",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

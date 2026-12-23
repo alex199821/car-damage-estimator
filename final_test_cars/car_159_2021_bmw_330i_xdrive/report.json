@@ -1,0 +1,169 @@
+{
+ "car_id": "car_159",
+ "set": "training",
+ "car_type": "sedan/hatch",
+ "severity": "moderate",
+ "severity_basis": "4 parts replaced, structural",
+ "loss_group": "collision/other",
+ "vehicle": "2021 BMW 330i xDrive",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "3MW5R7J04M8C08183",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "49616552",
+  "sale_date": "2022-07-13",
+  "location": null,
+  "title_type": "Colorado certificate",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=3MW5R7J04M8C08183",
+  "why": "White 330i xDrive with exactly the same stripped front end as the \"before\" picture in the thumbnail; 9,000 to 9,499 miles.",
+  "other_listings": "Same lot also offered 2022-07-06",
+  "copart_lot_url": "https://www.copart.com/lot/49616552",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "unknown",
+ "mileage": "10,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Front hit on a former rental that stopped just short of the radiator. The bumper, headlights, radiator support and reinforcement were replaced; the hood and fender were repaired.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:35",
+   "evidence_url": "https://www.youtube.com/watch?v=AfyvwIJ7Vrs&t=752s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlights",
+   "position": "front, both sides",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:25",
+   "evidence_url": "https://www.youtube.com/watch?v=AfyvwIJ7Vrs&t=442s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "bent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:08",
+   "evidence_url": "https://www.youtube.com/watch?v=AfyvwIJ7Vrs&t=485s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front, one side",
+   "damage": "small tear in the metal",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:21",
+   "evidence_url": "https://www.youtube.com/watch?v=AfyvwIJ7Vrs&t=498s"
+  },
+  {
+   "where": "external_visible",
+   "part": "door",
+   "position": "one side",
+   "damage": "door ding",
+   "action": "repair",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:39",
+   "evidence_url": "https://www.youtube.com/watch?v=AfyvwIJ7Vrs&t=756s"
+  },
+  {
+   "where": "external_visible",
+   "part": "quarter panel",
+   "position": "rear",
+   "damage": "door ding",
+   "action": "repair",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:23",
+   "evidence_url": "https://www.youtube.com/watch?v=AfyvwIJ7Vrs&t=680s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel",
+   "position": "one",
+   "damage": "badly scraped",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:25",
+   "evidence_url": "https://www.youtube.com/watch?v=AfyvwIJ7Vrs&t=742s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "radiator support",
+   "position": "front, upper",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:23",
+   "evidence_url": "https://www.youtube.com/watch?v=AfyvwIJ7Vrs&t=140s"
+  },
+  {
+   "where": "hidden",
+   "part": "front bumper reinforcement with frame extension",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:29",
+   "evidence_url": "https://www.youtube.com/watch?v=AfyvwIJ7Vrs&t=146s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Radiator",
+  "condenser",
+  "airbags",
+  "interior"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": null,
+ "channel": "LNC Motorsport",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Bought A Crashed Cheap 2021 BMW 330XI Sight Unseen From A COPART Salvage Auction",
+   "url": "https://www.youtube.com/watch?v=AfyvwIJ7Vrs",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

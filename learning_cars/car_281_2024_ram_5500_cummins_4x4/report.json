@@ -1,0 +1,193 @@
+{
+ "car_id": "car_281",
+ "set": "test",
+ "car_type": "pickup",
+ "severity": "light",
+ "severity_basis": "3 parts replaced",
+ "loss_group": "collision/other",
+ "vehicle": "2024 Ram 5500 Cummins 4x4",
+ "model_year": 2024,
+ "market": "US",
+ "vin": "3C7WRNEL7RG349832",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "45442242",
+  "sale_date": "2026-07-28",
+  "location": "Taunton",
+  "title_type": "Non-Repairable",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=3C7WRNEL7RG349832",
+  "why": "only 2024 Ram 5500 found with 84,000-88,000 miles (video 86,000); black cab-chassis as in the video thumbnail; Florida certificate of destruction as in the video",
+  "other_listings": "IAAI 44305890 Atlanta East 2026-04-16; Copart 55342686 MA - South Boston 2026-06-01 to 2026-06-15 (FL certificate of destruction); IAAI 45442242 also 2026-06-30, 07-07, 07-14",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI",
+ "listed_damage": "certificate of destruction (Florida); fender damage",
+ "loss_type": "collision with a hidden earlier repair",
+ "impact_zones": [
+  "side",
+  "cab"
+ ],
+ "airbags": "not mentioned",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "86,000",
+ "coverage": "partial",
+ "read": "damage passages",
+ "summary": "It looked like a truck with only a torn fender, but the title said it can never be registered again. Closer checks showed a badly repaired cab: bent pillar, beaten door hinges, thick filler and modules not bolted in.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "rear or side, one side",
+   "damage": "torn off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:18",
+   "evidence_url": "https://www.youtube.com/watch?v=Ty86V10YU4g&t=75s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel",
+   "position": "one",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:18",
+   "evidence_url": "https://www.youtube.com/watch?v=Ty86V10YU4g&t=75s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlight",
+   "position": "front, one side",
+   "damage": "water inside",
+   "action": "replace",
+   "cause": "prior_repair",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:06",
+   "evidence_url": "https://www.youtube.com/watch?v=Ty86V10YU4g&t=783s"
+  },
+  {
+   "where": "external_visible",
+   "part": "cab panels",
+   "position": "cab",
+   "damage": "thick, badly shaped filler",
+   "action": "unknown",
+   "cause": "prior_repair",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "14:08",
+   "evidence_url": "https://www.youtube.com/watch?v=Ty86V10YU4g&t=845s"
+  },
+  {
+   "where": "external_visible",
+   "part": "filler trim",
+   "position": "side",
+   "damage": "wrong part, painted over",
+   "action": "unknown",
+   "cause": "prior_repair",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:02",
+   "evidence_url": "https://www.youtube.com/watch?v=Ty86V10YU4g&t=779s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "dash trim and module",
+   "position": "dashboard",
+   "damage": "not bolted in",
+   "action": "refit",
+   "cause": "prior_repair",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:01",
+   "evidence_url": "https://www.youtube.com/watch?v=Ty86V10YU4g&t=658s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "coolant and check engine warnings",
+   "position": "cluster",
+   "damage": "coolant low, check engine light",
+   "action": "unknown",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:43",
+   "evidence_url": "https://www.youtube.com/watch?v=Ty86V10YU4g&t=160s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "fifth wheel plate",
+   "position": "bed",
+   "damage": "bent and pulled up",
+   "action": "unknown",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:20",
+   "evidence_url": "https://www.youtube.com/watch?v=Ty86V10YU4g&t=77s"
+  },
+  {
+   "where": "hidden",
+   "part": "frame crossmember",
+   "position": "rear",
+   "damage": "bent down",
+   "action": "unknown",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:34",
+   "evidence_url": "https://www.youtube.com/watch?v=Ty86V10YU4g&t=91s"
+  },
+  {
+   "where": "hidden",
+   "part": "door hinges",
+   "position": "cab",
+   "damage": "holes enlarged, hammered",
+   "action": "unknown",
+   "cause": "prior_repair",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:54",
+   "evidence_url": "https://www.youtube.com/watch?v=Ty86V10YU4g&t=591s"
+  },
+  {
+   "where": "hidden",
+   "part": "cab pillar",
+   "position": "front",
+   "damage": "bent in and filled",
+   "action": "unknown",
+   "cause": "prior_repair",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "12:29",
+   "evidence_url": "https://www.youtube.com/watch?v=Ty86V10YU4g&t=746s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Main frame rails",
+  "four-wheel drive",
+  "interior looks clean"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The seller was a private seller, not an insurer. Useful as an example of hidden earlier repairs.",
+ "channel": "Project Endless",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Don't Get Burned at a Salvage Auction | Buying a 2024 Ram 5500",
+   "url": "https://www.youtube.com/watch?v=Ty86V10YU4g",
+   "captions": true
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "car_id": "car_004",
+ "set": "test",
+ "car_type": "sports/performance",
+ "severity": "light",
+ "severity_basis": "1 parts replaced",
+ "loss_group": "collision/other",
+ "vehicle": "2019 Dodge Challenger GT",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "2C3CDZJG8KH690178",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "45312923",
+  "sale_date": "2026-11-11",
+  "location": "Sacramento",
+  "title_type": "Salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=2C3CDZJG8KH690178",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/0-45312923/2019-Dodge-Challenger-2C3CDZJG8KH690178",
+  "other_listings": "same lot also offered 2026-10-19",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": null,
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front left"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": null,
+ "coverage": "first_look",
+ "read": "full transcript",
+ "summary": "Hit on the left side, with the damage mostly in the front suspension. First look only; no repair is shown.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front fender",
+   "position": "left",
+   "damage": "damaged",
+   "action": "unknown",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "4:07",
+   "evidence_url": "https://www.youtube.com/watch?v=cwhBTcDMOM0&t=244s"
+  },
+  {
+   "where": "external_visible",
+   "part": "left side",
+   "position": "left",
+   "damage": "heavy hit",
+   "action": "unknown",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:46",
+   "evidence_url": "https://www.youtube.com/watch?v=cwhBTcDMOM0&t=43s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "control arms",
+   "position": "front left",
+   "damage": "bent, need suspension work",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "3:53",
+   "evidence_url": "https://www.youtube.com/watch?v=cwhBTcDMOM0&t=230s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Airbags",
+  "left headlight survived",
+  "crossmember (\"puente\") looks straight",
+  "engine oil clean"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "Spanish-language video.",
+ "channel": "About_cars",
+ "videos": [
+  {
+   "part": 1,
+   "title": "🔥 new project  2019 Dodge Challenger GT | Insurance Auction 💥 | Salvage Rebuild 🔧 | Fix & Flip 💰",
+   "url": "https://www.youtube.com/watch?v=cwhBTcDMOM0",
+   "captions": true
+  }
+ ]
+}

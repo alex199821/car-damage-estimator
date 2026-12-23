@@ -1,0 +1,160 @@
+{
+ "car_id": "car_270",
+ "set": "test",
+ "car_type": "sedan/hatch",
+ "severity": "light",
+ "severity_basis": "5 parts replaced",
+ "loss_group": "flood",
+ "vehicle": "2025 Kia K4",
+ "model_year": 2025,
+ "market": "US",
+ "vin": "3KPFT4DE2SE100318",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "63678696",
+  "sale_date": "2026-09-02",
+  "location": "Copart rental vehicle sale",
+  "title_type": "FL CD",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=3KPFT4DE2SE100318",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/1-63678696/2025-KIA-K4-3KPFT4DE2SE100318",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/63678696",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "flood",
+ "impact_zones": [
+  "water a few inches into the cabin"
+ ],
+ "airbags": "not deployed, airbag light on",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "30,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Low-level flood. The body looked perfect, but water reached the airbag module, the plugs at the bottom of the windshield pillars and the body computer, so the screen, a window and half of the dash did not work.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "headlight",
+   "position": "front right",
+   "damage": "water inside, not working",
+   "action": "replace",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:08",
+   "evidence_url": "https://www.youtube.com/watch?v=l8l0clPqhSU&t=425s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tires",
+   "position": "all",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:20",
+   "evidence_url": "https://www.youtube.com/watch?v=l8l0clPqhSU&t=737s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "center screen",
+   "position": "dashboard",
+   "damage": "not working",
+   "action": "repair",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:03",
+   "evidence_url": "https://www.youtube.com/watch?v=l8l0clPqhSU&t=420s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "window switch wiring",
+   "position": "right door",
+   "damage": "window did not work",
+   "action": "repair",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:51",
+   "evidence_url": "https://www.youtube.com/watch?v=l8l0clPqhSU&t=828s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "airbag control module",
+   "position": "under the console",
+   "damage": "water in the lower pins",
+   "action": "replace",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:27",
+   "evidence_url": "https://www.youtube.com/watch?v=l8l0clPqhSU&t=444s"
+  },
+  {
+   "where": "hidden",
+   "part": "floor connector",
+   "position": "bottom of the left windshield pillar",
+   "damage": "shorted and corroded",
+   "action": "repair",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "15:22",
+   "evidence_url": "https://www.youtube.com/watch?v=l8l0clPqhSU&t=919s"
+  },
+  {
+   "where": "hidden",
+   "part": "body computer",
+   "position": "dashboard",
+   "damage": "water damage on the pins",
+   "action": "replace",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "18:50",
+   "evidence_url": "https://www.youtube.com/watch?v=l8l0clPqhSU&t=1127s"
+  },
+  {
+   "where": "hidden",
+   "part": "backup battery",
+   "position": "cabin",
+   "damage": "failed",
+   "action": "replace",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:41",
+   "evidence_url": "https://www.youtube.com/watch?v=l8l0clPqhSU&t=638s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Body panels",
+  "trunk",
+  "spare tire well",
+  "engine and transmission fluids",
+  "upper wiring"
+ ],
+ "costs": {
+  "purchase": 10000.0
+ },
+ "costs_currency": "USD",
+ "notes": "The water line marked by the auction was higher than the real one. The first main short was in a connector at the bottom of a pillar.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2025 Kia K4 From Copart For Just $10,000!",
+   "url": "https://www.youtube.com/watch?v=l8l0clPqhSU",
+   "captions": true
+  }
+ ]
+}

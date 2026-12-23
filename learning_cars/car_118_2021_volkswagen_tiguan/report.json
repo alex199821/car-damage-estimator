@@ -1,0 +1,193 @@
+{
+ "car_id": "car_118",
+ "set": "test",
+ "car_type": "SUV/van",
+ "severity": "moderate",
+ "severity_basis": "5 parts replaced, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2021 Volkswagen Tiguan",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "3VV2B7AX3MM057594",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "37202477",
+  "sale_date": "2023-09-19",
+  "location": "Phoenix",
+  "title_type": null,
+  "listing_url": "https://autoauctionhistory.com/search/?vin=3VV2B7AX3MM057594",
+  "why": "White with black wheels like the video car; 26,500 to 27,999 miles (video: 27,000). Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "rear corner"
+ ],
+ "airbags": "both curtain and one front seat airbag deployed",
+ "runs_and_drives_on_arrival": "unknown",
+ "mileage": "27,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "A small hit on the rear corner set off both curtain airbags and a seat airbag, because it landed on a crash sensor. The bumper and corner metal were small jobs; airbags, seat belts and seat cover were the main cost.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "rear bumper cover",
+   "position": "rear",
+   "damage": "damaged, missing from the car",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:00",
+   "evidence_url": "https://www.youtube.com/watch?v=yPPZhlSYyxM&t=57s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear corner body metal",
+   "position": "rear, one side",
+   "damage": "bent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "8:03",
+   "evidence_url": "https://www.youtube.com/watch?v=bJHSt4kqJDk&t=480s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "curtain airbags",
+   "position": "both sides",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:32",
+   "evidence_url": "https://www.youtube.com/watch?v=yPPZhlSYyxM&t=269s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat side airbag",
+   "position": "front, one side",
+   "damage": "deployed, seat torn",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:21",
+   "evidence_url": "https://www.youtube.com/watch?v=yPPZhlSYyxM&t=78s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "front, both sides",
+   "damage": "locked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:18",
+   "evidence_url": "https://www.youtube.com/watch?v=yPPZhlSYyxM&t=75s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "headliner clips and pillar trims",
+   "position": "roof",
+   "damage": "clips broken",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "5:41",
+   "evidence_url": "https://www.youtube.com/watch?v=FLjg9O_h2Jc&t=338s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "rear crash sensor",
+   "position": "rear corner",
+   "damage": "hit",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "2:46",
+   "evidence_url": "https://www.youtube.com/watch?v=yPPZhlSYyxM&t=163s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear crash bar",
+   "position": "rear",
+   "damage": "slightly bent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:07",
+   "evidence_url": "https://www.youtube.com/watch?v=yPPZhlSYyxM&t=184s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear wiring",
+   "position": "rear corner",
+   "damage": "torn",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:15",
+   "evidence_url": "https://www.youtube.com/watch?v=yPPZhlSYyxM&t=192s"
+  },
+  {
+   "where": "hidden",
+   "part": "wheel speed sensor cable",
+   "position": "rear, one side",
+   "damage": "cut",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "8:23",
+   "evidence_url": "https://www.youtube.com/watch?v=bJHSt4kqJDk&t=500s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Rear crash bar (slightly bent)",
+  "headliner not ripped"
+ ],
+ "costs": {
+  "purchase": 15200.0
+ },
+ "costs_currency": "USD",
+ "notes": "ABS, parking brake and traction control did not work until a cut speed sensor cable was repaired.",
+ "channel": "FixItNick",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Part 1 - Rebuilding 2021 VW Tiguan from IAAI Auction",
+   "url": "https://www.youtube.com/watch?v=yPPZhlSYyxM",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Part 2 - Rebuilding 2021 VW Tiguan from IAAI Auction",
+   "url": "https://www.youtube.com/watch?v=FLjg9O_h2Jc",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "Part 3 - Rebuilding 2021 VW Tiguan from IAAI Auction",
+   "url": "https://www.youtube.com/watch?v=bJHSt4kqJDk",
+   "captions": true
+  }
+ ]
+}

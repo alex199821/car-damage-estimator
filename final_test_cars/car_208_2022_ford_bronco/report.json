@@ -1,0 +1,411 @@
+{
+ "car_id": "car_208",
+ "set": "training",
+ "car_type": "SUV/van",
+ "severity": "heavy",
+ "severity_basis": "15 parts replaced, structural, airbags, powertrain, rollover",
+ "loss_group": "rollover",
+ "vehicle": "2022 Ford Bronco",
+ "model_year": 2022,
+ "market": "US",
+ "vin": "1FMDE5AH2NLB59267",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "35511986",
+  "sale_date": "2023-03-02",
+  "location": "Grenada",
+  "title_type": "Salvage (MS)",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1FMDE5AH2NLB59267",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/0-35511986/2022-Ford-Bronco-1FMDE5AH2NLB59267",
+  "other_listings": "same lot also offered 2023-02-23",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "auction (house not named in the passages)",
+ "listed_damage": null,
+ "loss_type": "rollover, five or six times",
+ "impact_zones": [
+  "all around",
+  "roof",
+  "suspension"
+ ],
+ "airbags": "side airbags deployed; steering wheel and dashboard not",
+ "runs_and_drives_on_arrival": "yes, after a jump",
+ "mileage": "4,900",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Rolled several times. Outside, the hood, fenders, roof, glass, mirror and tail light were damaged. Underneath, both axles, a lower control arm, tie rod and sway bars were broken. A hairline crack in the oil pan was only found when oil kept leaking.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:01",
+   "evidence_url": "https://www.youtube.com/watch?v=Q_0ASpCm7Q0&t=238s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fenders",
+   "position": "front, both sides",
+   "damage": "destroyed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:10",
+   "evidence_url": "https://www.youtube.com/watch?v=Q_0ASpCm7Q0&t=247s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlights",
+   "position": "front",
+   "damage": "tabs broken, cracked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 6,
+   "timestamp": "6:54",
+   "evidence_url": "https://www.youtube.com/watch?v=uE9bMIJMo6U&t=411s"
+  },
+  {
+   "where": "external_visible",
+   "part": "mirror",
+   "position": "one side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:20",
+   "evidence_url": "https://www.youtube.com/watch?v=Q_0ASpCm7Q0&t=317s"
+  },
+  {
+   "where": "external_visible",
+   "part": "roof",
+   "position": "roof",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:53",
+   "evidence_url": "https://www.youtube.com/watch?v=Q_0ASpCm7Q0&t=110s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear glass",
+   "position": "rear",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:53",
+   "evidence_url": "https://www.youtube.com/watch?v=Q_0ASpCm7Q0&t=470s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tail light",
+   "position": "rear, one side",
+   "damage": "smashed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:20",
+   "evidence_url": "https://www.youtube.com/watch?v=Q_0ASpCm7Q0&t=437s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear bumper",
+   "position": "rear, one side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:16",
+   "evidence_url": "https://www.youtube.com/watch?v=Q_0ASpCm7Q0&t=493s"
+  },
+  {
+   "where": "external_visible",
+   "part": "doors",
+   "position": "both sides",
+   "damage": "dents",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 7,
+   "timestamp": "0:41",
+   "evidence_url": "https://www.youtube.com/watch?v=kG4OF-zmmyM&t=38s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tailgate",
+   "position": "rear",
+   "damage": "dented",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 7,
+   "timestamp": "0:42",
+   "evidence_url": "https://www.youtube.com/watch?v=kG4OF-zmmyM&t=39s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheels and tires",
+   "position": "several",
+   "damage": "scuffed, dented, flat",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:42",
+   "evidence_url": "https://www.youtube.com/watch?v=Q_0ASpCm7Q0&t=279s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "side airbags",
+   "position": "cabin",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:12",
+   "evidence_url": "https://www.youtube.com/watch?v=Q_0ASpCm7Q0&t=669s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "airbag control module",
+   "position": "cabin",
+   "damage": "crash codes stored",
+   "action": "reset",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "13:06",
+   "evidence_url": "https://www.youtube.com/watch?v=5EB_sIrE168&t=783s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "lower control arm",
+   "position": "front, one side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:48",
+   "evidence_url": "https://www.youtube.com/watch?v=Q_0ASpCm7Q0&t=285s"
+  },
+  {
+   "where": "hidden",
+   "part": "front axle shaft",
+   "position": "front, one side",
+   "damage": "popped out",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "1:46",
+   "evidence_url": "https://www.youtube.com/watch?v=i0jKdlQS-kY&t=103s"
+  },
+  {
+   "where": "hidden",
+   "part": "tie rod end",
+   "position": "front, one side",
+   "damage": "snapped off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "1:52",
+   "evidence_url": "https://www.youtube.com/watch?v=i0jKdlQS-kY&t=109s"
+  },
+  {
+   "where": "hidden",
+   "part": "sway bar",
+   "position": "underbody",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:40",
+   "evidence_url": "https://www.youtube.com/watch?v=Q_0ASpCm7Q0&t=577s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear axle",
+   "position": "rear",
+   "damage": "broken in half",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:33",
+   "evidence_url": "https://www.youtube.com/watch?v=Q_0ASpCm7Q0&t=570s"
+  },
+  {
+   "where": "hidden",
+   "part": "frame",
+   "position": "underbody",
+   "damage": "small kink",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "9:26",
+   "evidence_url": "https://www.youtube.com/watch?v=Q_0ASpCm7Q0&t=563s"
+  },
+  {
+   "where": "hidden",
+   "part": "exhaust",
+   "position": "underbody",
+   "damage": "almost torn off",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:42",
+   "evidence_url": "https://www.youtube.com/watch?v=Q_0ASpCm7Q0&t=579s"
+  },
+  {
+   "where": "hidden",
+   "part": "oil pan",
+   "position": "engine",
+   "damage": "hairline crack",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "15:14",
+   "evidence_url": "https://www.youtube.com/watch?v=i0jKdlQS-kY&t=911s"
+  },
+  {
+   "where": "hidden",
+   "part": "wiring harness",
+   "position": "rear",
+   "damage": "torn wires",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "4:44",
+   "evidence_url": "https://www.youtube.com/watch?v=2lFMEetqJco&t=281s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Engine",
+  "intercooler",
+  "radiator",
+  "belts",
+  "upper control arm",
+  "front frame rail",
+  "one door",
+  "dashboard",
+  "back seat"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The oil pan crack showed up late, while the truck was already being put back together.",
+ "channel": "Niko Brothers",
+ "videos": [
+  {
+   "part": 1,
+   "title": "WE BOUGHT A ROLLED 2022 FORD BRONCO: HUGE PROJECT!",
+   "url": "https://www.youtube.com/watch?v=Q_0ASpCm7Q0",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "WRECKED 2022 FORD BRONCO LIFT KIT & HIDDEN DAMAGE",
+   "url": "https://www.youtube.com/watch?v=i0jKdlQS-kY",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "WRECKED 2022 FORD BRONCO SUSPENSION TROUBLES",
+   "url": "https://www.youtube.com/watch?v=2lFMEetqJco",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "WRECKED 2022 FORD BRONCO WILL THE ENGINE START?",
+   "url": "https://www.youtube.com/watch?v=5EB_sIrE168",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "REBUILDING WRECKED 2022 FORD BRONCO WIDE BODY KIT & BIGGER TIRES",
+   "url": "https://www.youtube.com/watch?v=J6hr3wB7_ko",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "REBUILDING WRECKED FORD BRONCO NEW LIGHTING UPGRADES",
+   "url": "https://www.youtube.com/watch?v=uE9bMIJMo6U",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "REBUILDING WRECKED FORD BRONCO Fiberglass and Body Work",
+   "url": "https://www.youtube.com/watch?v=kG4OF-zmmyM",
+   "captions": true
+  },
+  {
+   "part": 8,
+   "title": "REBUILDING A WRECKED 2022 BRONCO MAKING IT RUN & DRIVE",
+   "url": "https://www.youtube.com/watch?v=vQZ3whUt0A0",
+   "captions": true
+  },
+  {
+   "part": 9,
+   "title": "REBUILDING A WRECKED 2022 BRONCO TIME TO PAINT THE PARTS",
+   "url": "https://www.youtube.com/watch?v=pVQuJeUOzVQ",
+   "captions": true
+  },
+  {
+   "part": 10,
+   "title": "REBUILDING A WRECKED 2022 BRONCO FRAME WORK and PAINT",
+   "url": "https://www.youtube.com/watch?v=eo4LIElpf_M",
+   "captions": true
+  },
+  {
+   "part": 11,
+   "title": "REBUILDING WRECKED FORD BRONCO ROCK LIGHTS & SECONDARY COLOR",
+   "url": "https://www.youtube.com/watch?v=sUQwO272bjA",
+   "captions": true
+  },
+  {
+   "part": 12,
+   "title": "Installing the Airbags & Completing the Interior on the Salvage Bronco",
+   "url": "https://www.youtube.com/watch?v=IwyAj5Bxj9Q",
+   "captions": true
+  },
+  {
+   "part": 13,
+   "title": "Rebuilding The Wrecked Ford Bronco Finishing Touches",
+   "url": "https://www.youtube.com/watch?v=Vne2HSzJC9c",
+   "captions": true
+  },
+  {
+   "part": 14,
+   "title": "REBUILDING A ROLLED 2022 FORD BRONCO IN 21 MINS OR LESS",
+   "url": "https://www.youtube.com/watch?v=MJX1RbuBcuI",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

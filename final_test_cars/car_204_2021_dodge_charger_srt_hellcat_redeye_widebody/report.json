@@ -1,0 +1,84 @@
+{
+ "car_id": "car_204",
+ "set": "training",
+ "car_type": "sports/performance",
+ "severity": "light",
+ "severity_basis": "0 parts replaced",
+ "loss_group": "collision/other",
+ "vehicle": "2021 Dodge Charger SRT Hellcat Redeye Widebody",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "2C3CDXL90MH526087",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "55753206",
+  "sale_date": "2026-07-06",
+  "location": "FL - JACKSONVILLE NORTH",
+  "title_type": "FL CT",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=2C3CDXL90MH526087",
+  "why": "part 1 only: orange Charger SRT Hellcat Redeye, 9,944 mi (video reads 9,945), Copart Jacksonville North, clean title as said, photo matches; part 2 is a different blue Hellcat. Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/55753206",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart (Jacksonville North, Florida)",
+ "listed_damage": "normal wear (dealer seller, clean title)",
+ "loss_type": "unknown",
+ "impact_zones": [
+  "none"
+ ],
+ "airbags": "unknown",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "9,945",
+ "coverage": "first_look",
+ "read": "damage passages",
+ "summary": "Yard walk-around of an orange Charger Hellcat Redeye sold by a dealer on a clean title. No damage was found: it started with no engine lights and the only issue noted was a low washer fluid tank. It sold for $53,000.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "body",
+   "position": "whole car",
+   "damage": "no visible damage",
+   "action": "none",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:41",
+   "evidence_url": "https://www.youtube.com/watch?v=9hP6-XDswtU&t=98s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "washer fluid",
+   "position": "engine bay",
+   "damage": "low",
+   "action": "none",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:34",
+   "evidence_url": "https://www.youtube.com/watch?v=9hP6-XDswtU&t=151s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Body",
+  "interior",
+  "engine (no lights, sounds normal)"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "Only part 1 is this car. Part 2 of this group shows a different, blue Hellcat.",
+ "channel": "Niko Brothers",
+ "videos": [
+  {
+   "part": 1,
+   "title": "2021 Hellcat Red Eye in Mint Condition at Copart What's Wrong With It??",
+   "url": "https://www.youtube.com/watch?v=9hP6-XDswtU",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

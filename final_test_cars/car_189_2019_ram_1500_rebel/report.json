@@ -1,0 +1,225 @@
+{
+ "car_id": "car_189",
+ "set": "training",
+ "car_type": "pickup",
+ "severity": "moderate",
+ "severity_basis": "7 parts replaced, structural",
+ "loss_group": "collision/other",
+ "vehicle": "2019 Ram 1500 Rebel",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "1C6SRFETXKN843284",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "43885219",
+  "sale_date": "2019-09-06",
+  "location": "VA - Richmond",
+  "title_type": "Certificate of title",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1C6SRFETXKN843284",
+  "why": "Only 2019 Ram with about 438 miles (number shown in the thumbnail); white Rebel with a front hit.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/43885219",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision, front and rear",
+ "impact_zones": [
+  "front",
+  "rear"
+ ],
+ "airbags": "not deployed; seat belts and buckle locked",
+ "runs_and_drives_on_arrival": "battery dead",
+ "mileage": "400",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Hit at both ends with 400 miles on it. The front needed hood, bumper and headlight parts, with the frame ends crumpled. At the rear the frame sections were buckled, so they were cut off and replaced from a parts frame. The bed floor and side were damaged too.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper",
+   "position": "front",
+   "damage": "crushed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "5:04",
+   "evidence_url": "https://www.youtube.com/watch?v=58lBHqIxF_Y&t=301s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "2:48",
+   "evidence_url": "https://www.youtube.com/watch?v=58lBHqIxF_Y&t=165s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear bumper",
+   "position": "rear",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:14",
+   "evidence_url": "https://www.youtube.com/watch?v=jK68epjK5wI&t=251s"
+  },
+  {
+   "where": "external_visible",
+   "part": "bed side and floor",
+   "position": "rear",
+   "damage": "dented",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "2:16",
+   "evidence_url": "https://www.youtube.com/watch?v=ElKtsp8E898&t=133s"
+  },
+  {
+   "where": "external_visible",
+   "part": "cab corners",
+   "position": "rear",
+   "damage": "dented by the bed",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "6:16",
+   "evidence_url": "https://www.youtube.com/watch?v=58lBHqIxF_Y&t=373s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "seat belts and buckle",
+   "position": "front",
+   "damage": "locked",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "9:48",
+   "evidence_url": "https://www.youtube.com/watch?v=vCHWBPKm7iw&t=585s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "front frame end",
+   "position": "front, one side",
+   "damage": "crumpled",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:32",
+   "evidence_url": "https://www.youtube.com/watch?v=jK68epjK5wI&t=629s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear frame sections",
+   "position": "rear, both sides",
+   "damage": "buckled",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "0:34",
+   "evidence_url": "https://www.youtube.com/watch?v=vCHWBPKm7iw&t=31s"
+  },
+  {
+   "where": "hidden",
+   "part": "tow hitch",
+   "position": "rear",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "2:49",
+   "evidence_url": "https://www.youtube.com/watch?v=vCHWBPKm7iw&t=166s"
+  },
+  {
+   "where": "hidden",
+   "part": "heat shields",
+   "position": "underbody",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "4:36",
+   "evidence_url": "https://www.youtube.com/watch?v=vCHWBPKm7iw&t=273s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator",
+   "position": "front",
+   "damage": "pushed in",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "3:52",
+   "evidence_url": "https://www.youtube.com/watch?v=58lBHqIxF_Y&t=229s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Engine",
+  "airbags",
+  "interior",
+  "middle of the frame"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The crumpled frame end trapped the bumper bolts; it had to be pulled before the bumper could come off.",
+ "channel": "Niko Brothers",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Rebuilding a Wrecked 2019 Dodge Rebel from Copart",
+   "url": "https://www.youtube.com/watch?v=jK68epjK5wI",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Rebuilding Frame Damage  Wrecked 2019 Dodge Rebel from Copart",
+   "url": "https://www.youtube.com/watch?v=58lBHqIxF_Y",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "Rebuilding Repairing Frame Damage  Wrecked 2019 Dodge Rebel from Copart",
+   "url": "https://www.youtube.com/watch?v=vCHWBPKm7iw",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "Front End 100% Complete Rebel Wrecked Build Ram 2019 from copart",
+   "url": "https://www.youtube.com/watch?v=UyFOe-Z4t78",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "Final Repair Salvage 2019 Ram Rebel Copart Project",
+   "url": "https://www.youtube.com/watch?v=ElKtsp8E898",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "10 MIN BUILD WRECKED RAM REBEL from copart",
+   "url": "https://www.youtube.com/watch?v=ZtdP0GcQQZQ",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

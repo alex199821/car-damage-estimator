@@ -1,0 +1,163 @@
+{
+ "car_id": "car_356",
+ "set": "test",
+ "car_type": "sports/performance",
+ "severity": "moderate",
+ "severity_basis": "6 parts replaced, structural",
+ "loss_group": "collision/other",
+ "vehicle": "2022 Chevrolet Corvette C8",
+ "model_year": 2022,
+ "market": "US",
+ "vin": "1G1YA3D43N5111031",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "39623474",
+  "sale_date": "2024-04-24",
+  "location": "NV - Las Vegas West",
+  "title_type": "Nevada salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1G1YA3D43N5111031",
+  "why": "Only 2022 Corvette at a Las Vegas yard in the months before the video; same light gray-white coupe with the rear corner torn open.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/39623474",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart, Las Vegas",
+ "listed_damage": null,
+ "loss_type": "sideswipe",
+ "impact_zones": [
+  "rear",
+  "one side"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes, starts and drives",
+ "mileage": null,
+ "coverage": "partial",
+ "read": "damage passages",
+ "summary": "Sideswiped at the rear corner. Bumper, tail light and quarter panel were clearly damaged. The buyer had hoped the rocker panel was fine, but it was hit too. A lower control arm, a cooling fan and the exhaust were damaged behind the panels.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "rear bumper",
+   "position": "rear, one side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:58",
+   "evidence_url": "https://www.youtube.com/watch?v=4MG7jLi9ffU&t=115s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tail light",
+   "position": "rear, one side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:58",
+   "evidence_url": "https://www.youtube.com/watch?v=4MG7jLi9ffU&t=115s"
+  },
+  {
+   "where": "external_visible",
+   "part": "quarter panel",
+   "position": "rear, one side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:58",
+   "evidence_url": "https://www.youtube.com/watch?v=4MG7jLi9ffU&t=115s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rocker panel",
+   "position": "one side",
+   "damage": "damaged at the rear end",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:15",
+   "evidence_url": "https://www.youtube.com/watch?v=4MG7jLi9ffU&t=192s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper and lip",
+   "position": "front",
+   "damage": "pushed by a forklift",
+   "action": "repair",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:55",
+   "evidence_url": "https://www.youtube.com/watch?v=4MG7jLi9ffU&t=52s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "exhaust",
+   "position": "rear",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:20",
+   "evidence_url": "https://www.youtube.com/watch?v=4MG7jLi9ffU&t=137s"
+  },
+  {
+   "where": "hidden",
+   "part": "cooling fan",
+   "position": "rear, one side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:34",
+   "evidence_url": "https://www.youtube.com/watch?v=4MG7jLi9ffU&t=211s"
+  },
+  {
+   "where": "hidden",
+   "part": "lower control arm",
+   "position": "rear, one side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:34",
+   "evidence_url": "https://www.youtube.com/watch?v=4MG7jLi9ffU&t=271s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Other side",
+  "interior",
+  "engine",
+  "frame"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The rocker panel is discontinued and the control arm was on back order. Only the first stage of the repair is covered.",
+ "channel": "SimplyBuiltOne",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Rebuilding a 2022 Corvette c8 From Copart (Part 1)",
+   "url": "https://www.youtube.com/watch?v=4MG7jLi9ffU",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Rebuilding A Wrecked 2022 Corvette C8 (Part 2) Done!",
+   "url": "https://www.youtube.com/watch?v=Fe6BUZ8Cx6c",
+   "captions": false
+  }
+ ]
+}

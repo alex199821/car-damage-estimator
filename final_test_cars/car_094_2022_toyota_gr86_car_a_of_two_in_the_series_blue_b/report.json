@@ -1,0 +1,240 @@
+{
+ "car_id": "car_094",
+ "set": "training",
+ "car_type": "sports/performance",
+ "severity": "moderate",
+ "severity_basis": "6 parts replaced, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2022 Toyota GR86 (car A of two in the series: blue base model, front hit)",
+ "model_year": 2022,
+ "market": "US",
+ "vin": "JF1ZNBC19N8750276",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "43566992",
+  "sale_date": "2022-06-28",
+  "location": null,
+  "title_type": "CO PS",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=JF1ZNBC19N8750276",
+  "why": "car A of the pair: blue 2022 GR86 base model (VIN shows base trim, as the video says), front hit in the listing photo; 2,661 miles (video: 2,663); bought at Copart together with car_094b, which sold 4 days earlier",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/43566992",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front"
+ ],
+ "airbags": "driver and driver knee airbags deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "2,663",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "The first of two GR86s rebuilt in the same video series (the second, a gray Premium with a rear hit, is car_094b). A straight front hit: bumper, crash bar, radiators and hood corner.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:22",
+   "evidence_url": "https://www.youtube.com/watch?v=VtQfUHZCspE&t=139s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front corner",
+   "damage": "small dent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 13,
+   "timestamp": "8:32",
+   "evidence_url": "https://www.youtube.com/watch?v=oW74eQ1vOzg&t=509s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel",
+   "position": "one",
+   "damage": "small dent",
+   "action": "unknown",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:26",
+   "evidence_url": "https://www.youtube.com/watch?v=VtQfUHZCspE&t=203s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel liner",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 13,
+   "timestamp": "8:24",
+   "evidence_url": "https://www.youtube.com/watch?v=oW74eQ1vOzg&t=501s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "driver and knee airbags",
+   "position": "driver",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:05",
+   "evidence_url": "https://www.youtube.com/watch?v=VtQfUHZCspE&t=362s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "front",
+   "damage": "fired",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:52",
+   "evidence_url": "https://www.youtube.com/watch?v=VtQfUHZCspE&t=409s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "crash bar",
+   "position": "front",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:25",
+   "evidence_url": "https://www.youtube.com/watch?v=VtQfUHZCspE&t=142s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator, condenser and fans",
+   "position": "front",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "7:59",
+   "evidence_url": "https://www.youtube.com/watch?v=J6A4KcXNofo&t=476s"
+  },
+  {
+   "where": "hidden",
+   "part": "steering angle sensor",
+   "position": "steering",
+   "damage": "fault, warning lights",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 11,
+   "timestamp": "1:41",
+   "evidence_url": "https://www.youtube.com/watch?v=cPPVOnCoxVU&t=98s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Headlights",
+  "rear"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The radiator was bent but still held coolant.",
+ "channel": "Crez818",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought TWO 2022 WRECKED Toyota GR86’s From Copart And I Am Going To Rebuild Them!",
+   "url": "https://www.youtube.com/watch?v=VtQfUHZCspE",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "REBUILDING TWO WRECKED 2022 TOYOTA GR86! (Copart Rebuild) *CAN WE SAVE THEM?!* TOTALED 2022 GR86/BRZ",
+   "url": "https://www.youtube.com/watch?v=-Mm4tK5lyXs",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "REBUILDING A WRECKED 2022 TOYOTA GR86! (CRASHED GR86 COPART REBUILD! * NEW PARTS ARRIVED!*",
+   "url": "https://www.youtube.com/watch?v=aSXrJij_LG8",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "REBUILDING A CRASHED 2022 TOYOTA GR86! *MORE PARTS ARRIVED! *(Copart Rebuild!)",
+   "url": "https://www.youtube.com/watch?v=sHCchFp74vc",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "REBUILDING A WRECKED 2022 TOYOTA GR86! *HIDDEN DAMAGE FOUND!?* (Copart Rebuild!)",
+   "url": "https://www.youtube.com/watch?v=J6A4KcXNofo",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "TEARING DOWN MY WRECKED 2022 TOYOTA GR86! (Copart Rebuild on my crashed 2022 GR86!)",
+   "url": "https://www.youtube.com/watch?v=0QG53cP0Sdg",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "REBUILDING A WRECKED 2022 TOYOTA GR86! *PARTS ARRIVE FROM DEALER!* (Copart Rebuild!)",
+   "url": "https://www.youtube.com/watch?v=dVEblzZAvWg",
+   "captions": true
+  },
+  {
+   "part": 8,
+   "title": "REBUILDING THE CHEAPEST TOYOTA GR86 IN THE WORLD! (Copart Rebuild!)",
+   "url": "https://www.youtube.com/watch?v=kYGbtg6w3aM",
+   "captions": true
+  },
+  {
+   "part": 9,
+   "title": "REBUILDING MY WRECKED 2022 TOYOTA GR86! (FRONT END COMPLETE!)",
+   "url": "https://www.youtube.com/watch?v=P-vyU4LKWSA",
+   "captions": true
+  },
+  {
+   "part": 10,
+   "title": "TOYOTA GR86 WRECKED REBUILD! (COPART REBUILD!) *INTERIOR COMPLETE!*",
+   "url": "https://www.youtube.com/watch?v=qE43sXMb8D8",
+   "captions": true
+  },
+  {
+   "part": 11,
+   "title": "REBUILDING A CRASHED 2022 GR86! (GR86 GOES FOR PAINT!) *Copart sports car rebuild*",
+   "url": "https://www.youtube.com/watch?v=cPPVOnCoxVU",
+   "captions": true
+  },
+  {
+   "part": 12,
+   "title": "REBUILDING TWO 2022 TOYOTA GR86! (FINALLY COMPLETE!) *Copart Rebuild!",
+   "url": "https://www.youtube.com/watch?v=I4CRqPRxOMg",
+   "captions": true
+  },
+  {
+   "part": 13,
+   "title": "HOW MUCH DID I PAY FOR BOTH OF MY CRASHED GR86’s ?! *CHEAP*  (Copart Salvage Rebuild Price Reveal!)",
+   "url": "https://www.youtube.com/watch?v=oW74eQ1vOzg",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

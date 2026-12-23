@@ -1,0 +1,280 @@
+{
+ "car_id": "car_162",
+ "set": "training",
+ "car_type": "pickup",
+ "severity": "heavy",
+ "severity_basis": "12 parts replaced, structural, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2021 Ford F-150 Platinum",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "1FTFW1E82MFA38586",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "30484402",
+  "sale_date": "2021-08-09",
+  "location": "East Bay (second listing: Dream Rides)",
+  "title_type": "CA salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1FTFW1E82MFA38586",
+  "why": "retail value 75,816 on the listing is the exact figure read out in the video; gray, 3.5 V6 4x4, mileage range 1,600-1,700 (video 1,648)",
+  "other_listings": "same lot also offered 2021-08-05",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front right",
+  "right side of the cab",
+  "roof edge",
+  "bed"
+ ],
+ "airbags": "both curtain and both front seat airbags deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "1,648",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Hit along the right side and the upper cab. Hood, fender, windshield, rear window, bumper and the roof side section were replaced, and the rear door and bed side straightened. At the end the electric steering rack and then the steering wheel had stored internal faults.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "2:12",
+   "evidence_url": "https://www.youtube.com/watch?v=Lp5YVXFf05c&t=129s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front right",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "2:12",
+   "evidence_url": "https://www.youtube.com/watch?v=Lp5YVXFf05c&t=129s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "6:09",
+   "evidence_url": "https://www.youtube.com/watch?v=KA1KtAFYshg&t=366s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:57",
+   "evidence_url": "https://www.youtube.com/watch?v=FYCKYElnpKs&t=54s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear window",
+   "position": "rear",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:09",
+   "evidence_url": "https://www.youtube.com/watch?v=FYCKYElnpKs&t=66s"
+  },
+  {
+   "where": "external_visible",
+   "part": "roof side section",
+   "position": "right, above the doors",
+   "damage": "crushed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:10",
+   "evidence_url": "https://www.youtube.com/watch?v=FYCKYElnpKs&t=487s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear door",
+   "position": "right",
+   "damage": "pushed in",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "9:26",
+   "evidence_url": "https://www.youtube.com/watch?v=Lp5YVXFf05c&t=563s"
+  },
+  {
+   "where": "external_visible",
+   "part": "bed side",
+   "position": "right",
+   "damage": "wavy along the whole side",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "16:27",
+   "evidence_url": "https://www.youtube.com/watch?v=Lp5YVXFf05c&t=984s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tail light",
+   "position": "rear, one side",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "1:56",
+   "evidence_url": "https://www.youtube.com/watch?v=KA1KtAFYshg&t=113s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel",
+   "position": "front right",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:08",
+   "evidence_url": "https://www.youtube.com/watch?v=FYCKYElnpKs&t=245s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "curtain airbags",
+   "position": "both sides",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:23",
+   "evidence_url": "https://www.youtube.com/watch?v=FYCKYElnpKs&t=80s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat side airbags",
+   "position": "front, both sides",
+   "damage": "deployed, covers torn",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:27",
+   "evidence_url": "https://www.youtube.com/watch?v=FYCKYElnpKs&t=84s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belt",
+   "position": "driver",
+   "damage": "fired",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "18:32",
+   "evidence_url": "https://www.youtube.com/watch?v=Lp5YVXFf05c&t=1109s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "airbag control module",
+   "position": "cabin",
+   "damage": "crash codes stored",
+   "action": "reset",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "8:05",
+   "evidence_url": "https://www.youtube.com/watch?v=KA1KtAFYshg&t=482s"
+  },
+  {
+   "where": "hidden",
+   "part": "electric steering rack",
+   "position": "front",
+   "damage": "internal fault after the wheel hit",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "11:01",
+   "evidence_url": "https://www.youtube.com/watch?v=KA1KtAFYshg&t=658s"
+  },
+  {
+   "where": "hidden",
+   "part": "steering wheel module",
+   "position": "steering wheel",
+   "damage": "internal fault",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "15:23",
+   "evidence_url": "https://www.youtube.com/watch?v=ji2iZOyA7uQ&t=920s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Left side",
+  "engine",
+  "front door"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The electronic faults were found after everything else was fixed. A new steering wheel costs about 4,000 USD from the dealer.",
+ "channel": "LNC Motorsport",
+ "videos": [
+  {
+   "part": 1,
+   "title": "WE BOUGHT A WRECKED 2021 FORD F150 PLATINUM FROM IAAI INSURANCE AUCTION.",
+   "url": "https://www.youtube.com/watch?v=FYCKYElnpKs",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "REBUILDING A WRECKED 2021 FORD F150 PLATINUM FROM IAAI INSURANCE AUCTION. (PART 2)",
+   "url": "https://www.youtube.com/watch?v=Lp5YVXFf05c",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "REBUILDING A WRECKED 2021 FORD F150 PLATINUM FROM IAAI INSURANCE AUCTION. (PART 3)",
+   "url": "https://www.youtube.com/watch?v=KA1KtAFYshg",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "REBUILDING A WRECKED 2021 FORD F150 PLATINUM FROM IAAI INSURANCE AUCTION. (PART 4)",
+   "url": "https://www.youtube.com/watch?v=ji2iZOyA7uQ",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "REBUILDING CRASHED NEW 2021 FORD F150 PLATINUM IN 16 MINUTES",
+   "url": "https://www.youtube.com/watch?v=QVJIZWj3FgA",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

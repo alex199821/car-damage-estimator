@@ -1,0 +1,166 @@
+{
+ "car_id": "car_086",
+ "set": "training",
+ "car_type": "pickup",
+ "severity": "moderate",
+ "severity_basis": "7 parts replaced, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2019 Ford F-150",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "1FTEX1CB7KKF28811",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "61680555",
+  "sale_date": "2025-07-21",
+  "location": "AZ - Phoenix",
+  "title_type": "AZ SC",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1FTEX1CB7KKF28811",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/1-61680555/2019-Ford-F-150-1FTEX1CB7KKF28811",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/61680555",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front",
+  "one side"
+ ],
+ "airbags": "driver airbag deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Simple front corner hit. Fender, door, headlight, bumper brackets and wheel liner were replaced, plus the steering wheel airbag and airbag module. The frame and radiator support were straight.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front, one side",
+   "damage": "crushed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:24",
+   "evidence_url": "https://www.youtube.com/watch?v=DcXao6X3Rrs&t=381s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front door",
+   "position": "one side",
+   "damage": "creased aluminum",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:20",
+   "evidence_url": "https://www.youtube.com/watch?v=DcXao6X3Rrs&t=17s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlights",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "5:24",
+   "evidence_url": "https://www.youtube.com/watch?v=nkupEQOKYWs&t=321s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper and brackets",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "5:24",
+   "evidence_url": "https://www.youtube.com/watch?v=nkupEQOKYWs&t=321s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel liner",
+   "position": "front, one side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:31",
+   "evidence_url": "https://www.youtube.com/watch?v=DcXao6X3Rrs&t=28s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "driver airbag",
+   "position": "steering wheel",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:25",
+   "evidence_url": "https://www.youtube.com/watch?v=DcXao6X3Rrs&t=322s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "airbag control module",
+   "position": "cabin",
+   "damage": "crash codes stored",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "21:31",
+   "evidence_url": "https://www.youtube.com/watch?v=nkupEQOKYWs&t=1288s"
+  },
+  {
+   "where": "hidden",
+   "part": "headlight mounting bracket",
+   "position": "front, one side",
+   "damage": "bent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "5:58",
+   "evidence_url": "https://www.youtube.com/watch?v=nkupEQOKYWs&t=355s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Frame rails",
+  "radiator support",
+  "washer tank",
+  "grille",
+  "seat belts"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": null,
+ "channel": "BlackLine Customs AZ",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Rebuilding a Salvage 2019 Ford F-150 From Copart",
+   "url": "https://www.youtube.com/watch?v=DcXao6X3Rrs",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "2019 Ford F150 Copart Rebuild! Part 2 ",
+   "url": "https://www.youtube.com/watch?v=nkupEQOKYWs",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

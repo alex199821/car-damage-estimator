@@ -1,0 +1,251 @@
+{
+ "car_id": "car_088",
+ "set": "training",
+ "car_type": "pickup",
+ "severity": "heavy",
+ "severity_basis": "11 parts replaced, structural, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2023 GMC Sierra 2500HD Denali Duramax",
+ "model_year": 2023,
+ "market": "US",
+ "vin": "1GT49REY6PF133721",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "67285682",
+  "sale_date": "2023-01-09",
+  "location": null,
+  "title_type": "North Carolina salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1GT49REY6PF133721",
+  "why": "Only 2023 Sierra 2500HD with 900 to 1,800 miles (video: 1,700); black Denali; sold 9 days before the first video.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/67285682",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision (curb or similar)",
+ "impact_zones": [
+  "front wheel",
+  "underbody"
+ ],
+ "airbags": "driver airbag deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "1,700",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "The body had no dents at all, but the frame was bent after a front wheel hit. The whole frame was swapped. The steering box, tie rods and ball joints were bent, and later a cracked radiator and a turbo hose were found.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "wheel",
+   "position": "front, one side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "21:03",
+   "evidence_url": "https://www.youtube.com/watch?v=g-SqmiSqMd8&t=1260s"
+  },
+  {
+   "where": "external_visible",
+   "part": "inner fender liner",
+   "position": "front, one side",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "13:53",
+   "evidence_url": "https://www.youtube.com/watch?v=VT4flDSVHpA&t=830s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper and grille",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "14:21",
+   "evidence_url": "https://www.youtube.com/watch?v=VT4flDSVHpA&t=858s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "driver airbag",
+   "position": "steering wheel",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "6:22",
+   "evidence_url": "https://www.youtube.com/watch?v=VT4flDSVHpA&t=379s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "front",
+   "damage": "locked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "13:39",
+   "evidence_url": "https://www.youtube.com/watch?v=VT4flDSVHpA&t=816s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "steering wheel switch",
+   "position": "steering wheel",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "13:43",
+   "evidence_url": "https://www.youtube.com/watch?v=VT4flDSVHpA&t=820s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "frame",
+   "position": "front",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "0:28",
+   "evidence_url": "https://www.youtube.com/watch?v=g-SqmiSqMd8&t=25s"
+  },
+  {
+   "where": "hidden",
+   "part": "steering box",
+   "position": "front",
+   "damage": "shaft bent, housing broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "21:12",
+   "evidence_url": "https://www.youtube.com/watch?v=g-SqmiSqMd8&t=1269s"
+  },
+  {
+   "where": "hidden",
+   "part": "tie rods and center link",
+   "position": "front",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "21:15",
+   "evidence_url": "https://www.youtube.com/watch?v=g-SqmiSqMd8&t=1272s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator",
+   "position": "front",
+   "damage": "cracked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "4:41",
+   "evidence_url": "https://www.youtube.com/watch?v=VT4flDSVHpA&t=278s"
+  },
+  {
+   "where": "hidden",
+   "part": "turbo hose",
+   "position": "engine bay",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "14:19",
+   "evidence_url": "https://www.youtube.com/watch?v=VT4flDSVHpA&t=856s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "All body panels",
+  "interior",
+  "engine"
+ ],
+ "costs": {
+  "insurer_repair_estimate": 16000.0,
+  "new_frame": 3115.0
+ },
+ "costs_currency": "USD",
+ "notes": "The best example in this set of damage that photos cannot show. The insurer's estimate was 16,000 USD.",
+ "channel": "Brad DeBerti",
+ "videos": [
+  {
+   "part": 1,
+   "title": "My Dad Bought A Wrecked 2023 GMC Duramax Denali At A Copart Auction! Part 1",
+   "url": "https://www.youtube.com/watch?v=8JQx7AacyeY",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "My Dad Bought A Wrecked 2023 GMC Duramax Denali At A Copart Auction! Part 2",
+   "url": "https://www.youtube.com/watch?v=g-SqmiSqMd8",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "My Dad Bought A Wrecked 2023 GMC Duramax Denali At A Copart Auction! Part 3",
+   "url": "https://www.youtube.com/watch?v=VT4flDSVHpA",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "My Dad Bought A Wrecked 2023 GMC Duramax Denali At A Copart Auction! Part 4",
+   "url": "https://www.youtube.com/watch?v=yPp8F1GeBVw",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "BLACKING OUT EVERYTHING On My Wrecked Rebuilt 2023 GMC Duramax Denali part 5",
+   "url": "https://www.youtube.com/watch?v=n2NQLC-AWBU",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "MURDERMAX My Wrecked Rebuilt 2023 GMC Duramax Denali Build part 7",
+   "url": "https://www.youtube.com/watch?v=q9CqJkxZanA",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "How $10,000 American Force Wheels Are Made | My Wrecked Rebuilt 2023 GMC Duramax Denali Build Part 8",
+   "url": "https://www.youtube.com/watch?v=j_mZT7olhLI",
+   "captions": true
+  },
+  {
+   "part": 8,
+   "title": "My Dad Tortured Me! Rebuilding Wrecked 2023 GMC Duramax Denali Build part 9",
+   "url": "https://www.youtube.com/watch?v=QPTwqFrDgHA",
+   "captions": true
+  },
+  {
+   "part": 9,
+   "title": "$6,000 Mistake Fixing Up My Wrecked Rebuilt 2023 GMC Duramax Denali Build. Part 10",
+   "url": "https://www.youtube.com/watch?v=5G0FQTn1yAQ",
+   "captions": true
+  },
+  {
+   "part": 10,
+   "title": "Selling My Wrecked Rebuilt 2023 GMC Duramax Denali I Bought From The Copart Auction!",
+   "url": "https://www.youtube.com/watch?v=YZT5MuqR1zA",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

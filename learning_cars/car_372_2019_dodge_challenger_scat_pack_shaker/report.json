@@ -1,0 +1,318 @@
+{
+ "car_id": "car_372",
+ "set": "test",
+ "car_type": "sports/performance",
+ "severity": "heavy",
+ "severity_basis": "14 parts replaced, structural, airbags, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2019 Dodge Challenger Scat Pack Shaker",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "2C3CDZFJ8KH537191",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "71330202",
+  "sale_date": "2023-10-30",
+  "location": null,
+  "title_type": "TN CT",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=2C3CDZFJ8KH537191",
+  "why": "purple 2019 Challenger R/T Scat Pack, as in the thumbnail ('Clean Title!'); clean title, as the video says; 39,942 miles (video: 39K); listing photo shows the passenger-side front corner hit; sold 7 days before the first video",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/71330202",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "salvage auction (house not named in the videos)",
+ "listed_damage": "clean title",
+ "loss_type": "slid off the road, collision",
+ "impact_zones": [
+  "front right (passenger side)",
+  "high"
+ ],
+ "airbags": "driver, passenger and one curtain airbag deployed",
+ "runs_and_drives_on_arrival": "no at sale; yes after repair",
+ "mileage": "39,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "The hit was high on the passenger-side corner. Outside only the fender, hood and bumper edge were damaged. The ABS unit, which sits right behind that corner, was broken, and the apron was pushed in while the frame rail stayed straight. The airbags, dashboard, belts and windshield added most of the cost.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front right",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:02",
+   "evidence_url": "https://www.youtube.com/watch?v=iZPKHTNOdvI&t=179s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:02",
+   "evidence_url": "https://www.youtube.com/watch?v=iZPKHTNOdvI&t=179s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front right",
+   "damage": "popped off, bent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "16:00",
+   "evidence_url": "https://www.youtube.com/watch?v=2NMwLMkuOUo&t=957s"
+  },
+  {
+   "where": "external_visible",
+   "part": "door",
+   "position": "one side",
+   "damage": "two small dents",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "5:22",
+   "evidence_url": "https://www.youtube.com/watch?v=tDY4fsXDng4&t=319s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "broken by the airbag",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "12:28",
+   "evidence_url": "https://www.youtube.com/watch?v=QOKGIIkRqRc&t=745s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "driver airbag",
+   "position": "steering wheel",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:14",
+   "evidence_url": "https://www.youtube.com/watch?v=iZPKHTNOdvI&t=71s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "passenger airbag and dashboard",
+   "position": "front",
+   "damage": "deployed, hole in the dashboard",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "12:24",
+   "evidence_url": "https://www.youtube.com/watch?v=QOKGIIkRqRc&t=741s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "curtain airbag",
+   "position": "one side",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 7,
+   "timestamp": "18:30",
+   "evidence_url": "https://www.youtube.com/watch?v=6NyGm2lp2K0&t=1107s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "front",
+   "damage": "fired, one buckle cut off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 6,
+   "timestamp": "12:18",
+   "evidence_url": "https://www.youtube.com/watch?v=1YfjDcxHqFI&t=735s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "airbag control module",
+   "position": "cabin",
+   "damage": "crash data stored",
+   "action": "reset",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "24:34",
+   "evidence_url": "https://www.youtube.com/watch?v=QOKGIIkRqRc&t=1471s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "abs unit",
+   "position": "front right",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "0:42",
+   "evidence_url": "https://www.youtube.com/watch?v=IcsGvC1QFnE&t=39s"
+  },
+  {
+   "where": "hidden",
+   "part": "apron",
+   "position": "front right",
+   "damage": "pushed in",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "14:16",
+   "evidence_url": "https://www.youtube.com/watch?v=iZPKHTNOdvI&t=853s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator support",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "14:36",
+   "evidence_url": "https://www.youtube.com/watch?v=iZPKHTNOdvI&t=873s"
+  },
+  {
+   "where": "hidden",
+   "part": "a/c condenser",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "14:43",
+   "evidence_url": "https://www.youtube.com/watch?v=iZPKHTNOdvI&t=880s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator and fans",
+   "position": "front",
+   "damage": "slightly cracked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "0:43",
+   "evidence_url": "https://www.youtube.com/watch?v=IcsGvC1QFnE&t=40s"
+  },
+  {
+   "where": "hidden",
+   "part": "fuse box cover",
+   "position": "engine bay",
+   "damage": "cracked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "17:05",
+   "evidence_url": "https://www.youtube.com/watch?v=iZPKHTNOdvI&t=1022s"
+  },
+  {
+   "where": "hidden",
+   "part": "engine cover",
+   "position": "engine",
+   "damage": "cracked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "17:07",
+   "evidence_url": "https://www.youtube.com/watch?v=iZPKHTNOdvI&t=1024s"
+  },
+  {
+   "where": "hidden",
+   "part": "bumper reinforcement",
+   "position": "front",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "16:04",
+   "evidence_url": "https://www.youtube.com/watch?v=2NMwLMkuOUo&t=961s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Frame rail",
+  "shock tower",
+  "front crash bar",
+  "engine",
+  "transmission",
+  "washer tank"
+ ],
+ "costs": {
+  "bid": 7500.0
+ },
+ "costs_currency": "USD",
+ "notes": "Few people bid because the car did not run; the broken ABS unit was behind it.",
+ "channel": "vTuned garage",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought A 2019 Dodge Challenger Off the salvage auction That No One Wanted!",
+   "url": "https://www.youtube.com/watch?v=iZPKHTNOdvI",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "I Fixed The FRAME DAMAGE on My Dodge Challenger For 60 Dollars!",
+   "url": "https://www.youtube.com/watch?v=IcsGvC1QFnE",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "I Rebuilt My WRECKED Clean Title Dodge Challenger But it Won't Drive!",
+   "url": "https://www.youtube.com/watch?v=QOKGIIkRqRc",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "First Test DRIVE Didn't Go to Well In My Rebuilt Dodge challenger!",
+   "url": "https://www.youtube.com/watch?v=2NMwLMkuOUo",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "We Painted The Dodge Challenger It Looks Amazing!",
+   "url": "https://www.youtube.com/watch?v=tDY4fsXDng4",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "My Once Wrecked CLEAN TITLE Dodge Challenger IS REBUILT!",
+   "url": "https://www.youtube.com/watch?v=1YfjDcxHqFI",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "My Dodge Challenger Shaker Is Complete Rebuilt! It was cheap!",
+   "url": "https://www.youtube.com/watch?v=6NyGm2lp2K0",
+   "captions": true
+  }
+ ]
+}

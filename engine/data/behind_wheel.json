@@ -1,0 +1,34 @@
+{
+ "cars": 11,
+ "broken": {
+  "drive shaft": 8,
+  "arm": 6,
+  "spring or shock": 4,
+  "hub part": 2,
+  "steering rod": 3
+ },
+ "cars_used": [
+  "car_003",
+  "car_007",
+  "car_083",
+  "car_085",
+  "car_105",
+  "car_122",
+  "car_126",
+  "car_202",
+  "car_235",
+  "car_273",
+  "car_516"
+ ],
+ "cars_left_out": [
+  "car_118",
+  "car_188",
+  "car_197",
+  "car_249",
+  "car_253",
+  "car_262",
+  "car_274",
+  "car_355",
+  "car_355b"
+ ]
+}

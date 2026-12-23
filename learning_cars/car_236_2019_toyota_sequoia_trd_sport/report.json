@@ -1,0 +1,295 @@
+{
+ "car_id": "car_236",
+ "set": "test",
+ "car_type": "SUV/van",
+ "severity": "heavy",
+ "severity_basis": "13 parts replaced",
+ "loss_group": "collision/other",
+ "vehicle": "2019 Toyota Sequoia TRD Sport",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "5TDBY5G17KS167324",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "66854165",
+  "sale_date": "2025-11-18",
+  "location": "CO - Denver Central",
+  "title_type": "Colorado bill of sale",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=5TDBY5G17KS167324",
+  "why": "Dark gray Sequoia from Colorado with the home-made box on the roof that the video talks about.",
+  "other_listings": "Same lot also offered 2025-09-23, 09-25, 10-28 and 11-11",
+  "copart_lot_url": "https://www.copart.com/lot/66854165",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "abuse and neglect (used as a camper), minor dents",
+ "impact_zones": [
+  "minor dents all around"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes, after a jump start",
+ "mileage": null,
+ "coverage": "full",
+ "read": "full transcript",
+ "summary": "A truck someone lived in, with a home-made water heater on the roof and a broken rear window. No major crash damage, but almost every panel had dents or scratches and the brakes were worn out.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "cracked in two places",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:55",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=232s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear quarter glass",
+   "position": "rear, one side",
+   "damage": "broken out to fit a heater",
+   "action": "replace",
+   "cause": "vandalism",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:50",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=587s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front fender",
+   "position": "right",
+   "damage": "dented",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:23",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=260s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front fender",
+   "position": "left",
+   "damage": "pushed in",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:26",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=503s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front and rear doors",
+   "position": "one side",
+   "damage": "dents through the paint",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:10",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=487s"
+  },
+  {
+   "where": "external_visible",
+   "part": "liftgate",
+   "position": "rear",
+   "damage": "dented above the handle",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:37",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=514s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "paint damage",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:19",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=496s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear bumper cover",
+   "position": "rear",
+   "damage": "one side crushed, old poor bodywork",
+   "action": "replace",
+   "cause": "prior_repair",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:39",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=276s"
+  },
+  {
+   "where": "external_visible",
+   "part": "grille emblem",
+   "position": "front",
+   "damage": "missing, grille looks aftermarket",
+   "action": "unknown",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:29",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=266s"
+  },
+  {
+   "where": "external_visible",
+   "part": "mirror cover",
+   "position": "right",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:15",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=432s"
+  },
+  {
+   "where": "external_visible",
+   "part": "roof rack cap",
+   "position": "roof",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:14",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=431s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "cabin",
+   "position": "whole",
+   "damage": "full of trash and rotting food, strong smell",
+   "action": "clean",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:13",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=190s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "quarter trim panel",
+   "position": "rear",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "7:10",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=427s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "brake pads and rotors",
+   "position": "front and rear",
+   "damage": "worn, pedal nearly to the floor",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:14",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=371s"
+  },
+  {
+   "where": "hidden",
+   "part": "brake calipers",
+   "position": "rear",
+   "damage": "replaced to fix the soft pedal",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:18",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=375s"
+  },
+  {
+   "where": "hidden",
+   "part": "wheel studs",
+   "position": "one on each hub",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:23",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=380s"
+  },
+  {
+   "where": "hidden",
+   "part": "hood latch",
+   "position": "front",
+   "damage": "does not latch correctly",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:59",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=416s"
+  },
+  {
+   "where": "hidden",
+   "part": "parking sensor",
+   "position": "bumper",
+   "damage": "missing or faulty",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:06",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=663s"
+  },
+  {
+   "where": "hidden",
+   "part": "wheel liner",
+   "position": "unknown",
+   "damage": "missing screws, replaced",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:57",
+   "evidence_url": "https://www.youtube.com/watch?v=4j129kTn-Y4&t=714s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Engine starts and sounds good",
+  "no warning lights except tire pressure"
+ ],
+ "costs": {
+  "purchase_with_fees": 15514.0,
+  "transport": 900.0,
+  "body_labor": 2300.0,
+  "paint_materials": 770.0,
+  "mechanical_labor": 600.0,
+  "detailing": 300.0,
+  "total": 22446.0
+ },
+ "costs_currency": "USD",
+ "notes": "Parts cost is garbled in the captions (about 2,060).",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2019 Toyota Sequoia From Copart for $12,000",
+   "url": "https://www.youtube.com/watch?v=4j129kTn-Y4",
+   "captions": true
+  }
+ ]
+}

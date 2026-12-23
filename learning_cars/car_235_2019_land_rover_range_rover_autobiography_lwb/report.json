@@ -1,0 +1,208 @@
+{
+ "car_id": "car_235",
+ "set": "test",
+ "car_type": "SUV/van",
+ "severity": "moderate",
+ "severity_basis": "10 parts replaced, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2019 Land Rover Range Rover Autobiography LWB",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "SALGV5RE4KA563876",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "41977296",
+  "sale_date": "2026-06-02",
+  "location": "AL - BIRMINGHAM",
+  "title_type": "AL ST",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=SALGV5RE4KA563876",
+  "why": "the video says the car was shipped from Alabama and the thumbnail says Copart, about 27,000 (video: 26,770); silver 2019 Range Rover Autobiography, as in the thumbnail; the only 2019 Range Rover sold at a Copart yard in Alabama in the months before the video; 47,481 miles (video gives none)",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/41977296",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front right wheel"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "battery dead, not drivable",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "A hit on the right front wheel. The listing photo showed half the wheel missing. Outside: fender, wheel liner and hood. Underneath: bent control arms, inner tie rod, axle shaft and a leaking brake line.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "wheel",
+   "position": "front right",
+   "damage": "half of it broken away",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:04",
+   "evidence_url": "https://www.youtube.com/watch?v=nxCfF5PM5Ms&t=181s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front right",
+   "damage": "twisted",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:27",
+   "evidence_url": "https://www.youtube.com/watch?v=nxCfF5PM5Ms&t=84s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel liner",
+   "position": "front right",
+   "damage": "torn out",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:25",
+   "evidence_url": "https://www.youtube.com/watch?v=nxCfF5PM5Ms&t=82s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "dented",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:18",
+   "evidence_url": "https://www.youtube.com/watch?v=nxCfF5PM5Ms&t=15s"
+  },
+  {
+   "where": "external_visible",
+   "part": "mirror camera",
+   "position": "right",
+   "damage": "broken out",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "17:41",
+   "evidence_url": "https://www.youtube.com/watch?v=nxCfF5PM5Ms&t=1058s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "lower control arm",
+   "position": "front right",
+   "damage": "bent badly",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:36",
+   "evidence_url": "https://www.youtube.com/watch?v=nxCfF5PM5Ms&t=93s"
+  },
+  {
+   "where": "hidden",
+   "part": "second control arm",
+   "position": "front right",
+   "damage": "bent, found after the first repair",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:33",
+   "evidence_url": "https://www.youtube.com/watch?v=nxCfF5PM5Ms&t=750s"
+  },
+  {
+   "where": "hidden",
+   "part": "inner tie rod",
+   "position": "front right",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:04",
+   "evidence_url": "https://www.youtube.com/watch?v=nxCfF5PM5Ms&t=541s"
+  },
+  {
+   "where": "hidden",
+   "part": "front axle shaft",
+   "position": "front right",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:54",
+   "evidence_url": "https://www.youtube.com/watch?v=nxCfF5PM5Ms&t=591s"
+  },
+  {
+   "where": "hidden",
+   "part": "brake line",
+   "position": "front",
+   "damage": "leaking, pedal went to the floor",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:03",
+   "evidence_url": "https://www.youtube.com/watch?v=nxCfF5PM5Ms&t=780s"
+  },
+  {
+   "where": "hidden",
+   "part": "splash shield",
+   "position": "front underside",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:09",
+   "evidence_url": "https://www.youtube.com/watch?v=nxCfF5PM5Ms&t=666s"
+  },
+  {
+   "where": "hidden",
+   "part": "emergency call battery",
+   "position": "telematics module",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "18:09",
+   "evidence_url": "https://www.youtube.com/watch?v=nxCfF5PM5Ms&t=1086s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Air suspension",
+  "exhaust",
+  "ABS sensors",
+  "rear end",
+  "interior"
+ ],
+ "costs": {
+  "purchase": 27000.0,
+  "total_cost": 35760.0
+ },
+ "costs_currency": "USD",
+ "notes": "The hood damage was not noticed in the auction photos. After the first repair the wheel still sat too far back, because a second arm was bent.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2019 Land Rover RANGE ROVER From Copart For $27,000!",
+   "url": "https://www.youtube.com/watch?v=nxCfF5PM5Ms",
+   "captions": true
+  }
+ ]
+}

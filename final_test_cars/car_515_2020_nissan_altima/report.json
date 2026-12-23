@@ -1,0 +1,155 @@
+{
+ "car_id": "car_515",
+ "set": "training",
+ "car_type": "sedan/hatch",
+ "severity": "moderate",
+ "severity_basis": "6 parts replaced, structural",
+ "loss_group": "collision/other",
+ "vehicle": "2020 Nissan Altima",
+ "model_year": 2020,
+ "market": "US",
+ "vin": "1N4BL4BV6LC143091",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "36618732",
+  "sale_date": "2023-09-14",
+  "location": "Atlanta East",
+  "title_type": "Salvage (GA)",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1N4BL4BV6LC143091",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/0-36618732/2020-Nissan-Altima-1N4BL4BV6LC143091?archived=true",
+  "other_listings": null,
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front wheel",
+  "rear quarter"
+ ],
+ "airbags": "not mentioned",
+ "runs_and_drives_on_arrival": "unknown",
+ "mileage": null,
+ "coverage": "partial",
+ "read": "damage passages",
+ "summary": "Front wheel hit that broke the strut in two and cracked the steering knuckle. The front structure had moved about half an inch, and a small crease in the rear quarter made the trunk rub.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:19",
+   "evidence_url": "https://www.youtube.com/watch?v=upFYoC4EqXU&t=76s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlight",
+   "position": "front, one side",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:20",
+   "evidence_url": "https://www.youtube.com/watch?v=upFYoC4EqXU&t=77s"
+  },
+  {
+   "where": "external_visible",
+   "part": "quarter panel",
+   "position": "rear, one side",
+   "damage": "crease, trunk rubs the tail light",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:55",
+   "evidence_url": "https://www.youtube.com/watch?v=upFYoC4EqXU&t=292s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "strut",
+   "position": "front, one side",
+   "damage": "bent and cracked in two",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:52",
+   "evidence_url": "https://www.youtube.com/watch?v=upFYoC4EqXU&t=49s"
+  },
+  {
+   "where": "hidden",
+   "part": "steering knuckle",
+   "position": "front, one side",
+   "damage": "cracked in half",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:28",
+   "evidence_url": "https://www.youtube.com/watch?v=upFYoC4EqXU&t=145s"
+  },
+  {
+   "where": "hidden",
+   "part": "brake line",
+   "position": "front, one side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:24",
+   "evidence_url": "https://www.youtube.com/watch?v=upFYoC4EqXU&t=81s"
+  },
+  {
+   "where": "hidden",
+   "part": "lower control arm",
+   "position": "front, one side",
+   "damage": "not straight",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "0:57",
+   "evidence_url": "https://www.youtube.com/watch?v=upFYoC4EqXU&t=54s"
+  },
+  {
+   "where": "hidden",
+   "part": "front frame structure",
+   "position": "front",
+   "damage": "about half an inch out",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:33",
+   "evidence_url": "https://www.youtube.com/watch?v=upFYoC4EqXU&t=270s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Axle shaft"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The side is not stated.",
+ "channel": "Wrench Daily",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Rebuilding a Wrecked 2020 Nissan Altima That was TOTALED on IAA Auction",
+   "url": "https://www.youtube.com/watch?v=upFYoC4EqXU",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

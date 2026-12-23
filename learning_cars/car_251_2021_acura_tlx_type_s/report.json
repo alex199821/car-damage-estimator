@@ -1,0 +1,230 @@
+{
+ "car_id": "car_251",
+ "set": "test",
+ "car_type": "sedan/hatch",
+ "severity": "moderate",
+ "severity_basis": "9 parts replaced",
+ "loss_group": "theft",
+ "vehicle": "2021 Acura TLX Type S",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "19UUB7F01MA001820",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "44774268",
+  "sale_date": "2026-05-05",
+  "location": "Dundalk",
+  "title_type": "Non-Repairable",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=19UUB7F01MA001820",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/0-44774268/2021-Acura-TLX-19UUB7F01MA001820",
+  "other_listings": "same lot also offered 2026-04-21",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI",
+ "listed_damage": "does not run (key present)",
+ "loss_type": "theft recovery, side damage",
+ "impact_zones": [
+  "right side"
+ ],
+ "airbags": "not mentioned",
+ "runs_and_drives_on_arrival": "no",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Recovered theft car with dents along the whole right side. The cabin had been stripped for wiring, and the exhaust tips with their valves had been cut off, which meant two new mufflers.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front right",
+   "damage": "three or more dents",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:05",
+   "evidence_url": "https://www.youtube.com/watch?v=MuTZ8lkcoG4&t=62s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rocker trim",
+   "position": "right",
+   "damage": "coming off",
+   "action": "refit",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:16",
+   "evidence_url": "https://www.youtube.com/watch?v=MuTZ8lkcoG4&t=73s"
+  },
+  {
+   "where": "external_visible",
+   "part": "right side paint",
+   "position": "right",
+   "damage": "whole side needs paint",
+   "action": "repaint",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:21",
+   "evidence_url": "https://www.youtube.com/watch?v=MuTZ8lkcoG4&t=78s"
+  },
+  {
+   "where": "external_visible",
+   "part": "exhaust tips and mufflers",
+   "position": "rear",
+   "damage": "tips cut off, valves lost",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:26",
+   "evidence_url": "https://www.youtube.com/watch?v=MuTZ8lkcoG4&t=83s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fuel or lock cover and lock cylinder",
+   "position": "outside",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:42",
+   "evidence_url": "https://www.youtube.com/watch?v=MuTZ8lkcoG4&t=99s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rocker panel trim",
+   "position": "left",
+   "damage": "loose, large gap",
+   "action": "refit",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "18:32",
+   "evidence_url": "https://www.youtube.com/watch?v=MuTZ8lkcoG4&t=1109s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "headliner",
+   "position": "roof",
+   "damage": "pulled down and creased",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:29",
+   "evidence_url": "https://www.youtube.com/watch?v=MuTZ8lkcoG4&t=146s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "start button",
+   "position": "dashboard",
+   "damage": "hanging out, plugs torn",
+   "action": "repair",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:11",
+   "evidence_url": "https://www.youtube.com/watch?v=MuTZ8lkcoG4&t=128s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "spare tire, foam block and tools",
+   "position": "trunk",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "18:24",
+   "evidence_url": "https://www.youtube.com/watch?v=MuTZ8lkcoG4&t=1101s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "exhaust valve wiring",
+   "position": "rear",
+   "damage": "plugs cut",
+   "action": "repair",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:32",
+   "evidence_url": "https://www.youtube.com/watch?v=MuTZ8lkcoG4&t=809s"
+  },
+  {
+   "where": "hidden",
+   "part": "door latch",
+   "position": "front left",
+   "damage": "broken, would not open from inside",
+   "action": "replace",
+   "cause": "mechanical_failure",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "14:26",
+   "evidence_url": "https://www.youtube.com/watch?v=MuTZ8lkcoG4&t=863s"
+  },
+  {
+   "where": "hidden",
+   "part": "telematics module",
+   "position": "cabin",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "12:01",
+   "evidence_url": "https://www.youtube.com/watch?v=MuTZ8lkcoG4&t=718s"
+  },
+  {
+   "where": "hidden",
+   "part": "front brake pads and rotors",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:22",
+   "evidence_url": "https://www.youtube.com/watch?v=MuTZ8lkcoG4&t=619s"
+  },
+  {
+   "where": "hidden",
+   "part": "tire pressure sensors",
+   "position": "wheels",
+   "damage": "dead batteries",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "17:05",
+   "evidence_url": "https://www.youtube.com/watch?v=MuTZ8lkcoG4&t=1022s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Front bumper",
+  "right front tire",
+  "front of the right door"
+ ],
+ "costs": {
+  "purchase": 16000.0
+ },
+ "costs_currency": "USD",
+ "notes": "Several fault codes (brake, power steering, traction control) needed dealer visits.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2021 Acura TLX Type-S From IAAI For Just $16,000!",
+   "url": "https://www.youtube.com/watch?v=MuTZ8lkcoG4",
+   "captions": true
+  }
+ ]
+}

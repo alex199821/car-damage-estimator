@@ -1,0 +1,189 @@
+{
+ "car_id": "car_240",
+ "set": "training",
+ "car_type": "sedan/hatch",
+ "severity": "moderate",
+ "severity_basis": "3 parts replaced, structural",
+ "loss_group": "theft",
+ "vehicle": "2020 Infiniti Q50 Red Sport",
+ "model_year": 2020,
+ "market": "US",
+ "vin": "JN1EV7AR5LM254123",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "47519244",
+  "sale_date": "2024-12-31",
+  "location": "CT - Hartford",
+  "title_type": "NY PO",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=JN1EV7AR5LM254123",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/1-47519244/2020-Infiniti-Q50-JN1EV7AR5LM254123",
+  "other_listings": "same lot also offered 2024-07-30, 2024-12-17, 2024-12-24",
+  "copart_lot_url": "https://www.copart.com/lot/47519244",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": "side damage",
+ "loss_type": "theft recovery with minor side damage",
+ "impact_zones": [
+  "right rear"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "63,000",
+ "coverage": "full",
+ "read": "full transcript",
+ "summary": "Stolen and recovered car with dents in the right rear door and wheel opening. No hidden collision damage was found; the hidden items are theft-related: mufflers cut out, bald tires and a mismatched control module.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "rear door",
+   "position": "right",
+   "damage": "creases and several dents",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:17",
+   "evidence_url": "https://www.youtube.com/watch?v=SPXo3MSLHmk&t=134s"
+  },
+  {
+   "where": "external_visible",
+   "part": "quarter panel",
+   "position": "right",
+   "damage": "dented at the wheel opening and lower corner",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:14",
+   "evidence_url": "https://www.youtube.com/watch?v=SPXo3MSLHmk&t=431s"
+  },
+  {
+   "where": "external_visible",
+   "part": "grille",
+   "position": "front",
+   "damage": "color-shift wrap peeling off",
+   "action": "repaint",
+   "cause": "modification",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:36",
+   "evidence_url": "https://www.youtube.com/watch?v=SPXo3MSLHmk&t=93s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel",
+   "position": "one, right side",
+   "damage": "badly scraped aftermarket wheel",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:04",
+   "evidence_url": "https://www.youtube.com/watch?v=SPXo3MSLHmk&t=121s"
+  },
+  {
+   "where": "external_visible",
+   "part": "badges",
+   "position": "rear",
+   "damage": "removed",
+   "action": "unknown",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:07",
+   "evidence_url": "https://www.youtube.com/watch?v=SPXo3MSLHmk&t=184s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tires",
+   "position": "all but one",
+   "damage": "bald",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:52",
+   "evidence_url": "https://www.youtube.com/watch?v=SPXo3MSLHmk&t=169s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wiper blades",
+   "position": "front",
+   "damage": "replaced, wear not described",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:02",
+   "evidence_url": "https://www.youtube.com/watch?v=SPXo3MSLHmk&t=599s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "mufflers and resonators",
+   "position": "exhaust",
+   "damage": "cut out, replaced with straight pipes",
+   "action": "none",
+   "cause": "modification",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:14",
+   "evidence_url": "https://www.youtube.com/watch?v=SPXo3MSLHmk&t=311s"
+  },
+  {
+   "where": "hidden",
+   "part": "steering wheel heater",
+   "position": "steering wheel",
+   "damage": "button does nothing: control module from another car was fitted",
+   "action": "none",
+   "cause": "theft",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "10:49",
+   "evidence_url": "https://www.youtube.com/watch?v=SPXo3MSLHmk&t=646s"
+  },
+  {
+   "where": "hidden",
+   "part": "air filters",
+   "position": "engine and cabin",
+   "damage": "badly clogged",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:44",
+   "evidence_url": "https://www.youtube.com/watch?v=SPXo3MSLHmk&t=281s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Left side",
+  "windshield",
+  "brakes",
+  "suspension",
+  "no warning lights"
+ ],
+ "costs": {
+  "purchase_with_fees": 5009.0,
+  "transport": 850.0,
+  "labor": 1800.0,
+  "parts": 2831.0,
+  "detailing": 570.0,
+  "total": 11060.0
+ },
+ "costs_currency": "USD",
+ "notes": null,
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a RAINBOW EDITION 2020 Infiniti Q50 From Copart to Rebuild",
+   "url": "https://www.youtube.com/watch?v=SPXo3MSLHmk",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

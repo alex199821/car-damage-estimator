@@ -1,0 +1,309 @@
+{
+ "car_id": "car_081",
+ "set": "training",
+ "car_type": "sports/performance",
+ "severity": "heavy",
+ "severity_basis": "8 parts replaced, structural, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2019 Mercedes-AMG C63",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "WDDWJ8GB1KF894576",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "39200240",
+  "sale_date": "2020-07-22",
+  "location": null,
+  "title_type": "California salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=WDDWJ8GB1KF894576",
+  "why": "Same blue C63 coupe with the front bumper off as in the video thumbnail; mileage range fits the 7,000 miles in the video; sold 11 days before the first video.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/39200240",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "side collision, sold partly taken apart",
+ "impact_zones": [
+  "one side",
+  "rear quarter"
+ ],
+ "airbags": "curtain and seat airbags deployed on one side",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "7,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Hit along one side: door, rocker, quarter panel, tail light and a rear wheel. A curtain and a seat airbag deployed. Both bumpers, a headlight and door panels had been taken off before the sale. A section of the quarter panel was cut out and welded in.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "quarter panel",
+   "position": "rear, one side",
+   "damage": "pushed in",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:01",
+   "evidence_url": "https://www.youtube.com/watch?v=PbKPDDjd0BI&t=358s"
+  },
+  {
+   "where": "external_visible",
+   "part": "door",
+   "position": "one side",
+   "damage": "crushed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:01",
+   "evidence_url": "https://www.youtube.com/watch?v=PbKPDDjd0BI&t=658s"
+  },
+  {
+   "where": "external_visible",
+   "part": "side skirt and rocker",
+   "position": "one side",
+   "damage": "missing, rocker dented",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:58",
+   "evidence_url": "https://www.youtube.com/watch?v=PbKPDDjd0BI&t=655s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tail light",
+   "position": "rear, one side",
+   "damage": "destroyed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:30",
+   "evidence_url": "https://www.youtube.com/watch?v=PbKPDDjd0BI&t=567s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel",
+   "position": "one side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "15:48",
+   "evidence_url": "https://www.youtube.com/watch?v=PbKPDDjd0BI&t=945s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlight",
+   "position": "front, one side",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "3:11",
+   "evidence_url": "https://www.youtube.com/watch?v=PbKPDDjd0BI&t=188s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "taken off, scratched",
+   "action": "repair",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:09",
+   "evidence_url": "https://www.youtube.com/watch?v=PbKPDDjd0BI&t=186s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear bumper cover",
+   "position": "rear",
+   "damage": "taken off",
+   "action": "refit",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:12",
+   "evidence_url": "https://www.youtube.com/watch?v=PbKPDDjd0BI&t=189s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "curtain airbag",
+   "position": "one side",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "21:15",
+   "evidence_url": "https://www.youtube.com/watch?v=PbKPDDjd0BI&t=1272s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat side airbag",
+   "position": "one side",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "21:18",
+   "evidence_url": "https://www.youtube.com/watch?v=PbKPDDjd0BI&t=1275s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belt",
+   "position": "one side",
+   "damage": "locked",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "8:42",
+   "evidence_url": "https://www.youtube.com/watch?v=pD3iVVgoknA&t=519s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "door panels and rear seat",
+   "position": "cabin",
+   "damage": "taken out",
+   "action": "refit",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:30",
+   "evidence_url": "https://www.youtube.com/watch?v=PbKPDDjd0BI&t=327s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "tie rod",
+   "position": "one side",
+   "damage": "car pulls slightly",
+   "action": "unknown",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 8,
+   "timestamp": "20:49",
+   "evidence_url": "https://www.youtube.com/watch?v=b2FTKaMRDJ8&t=1246s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Front fenders",
+  "windshield",
+  "steering wheel and dashboard airbags",
+  "no underbody damage"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The side is not named in the passages read.",
+ "channel": "BackYardBoyz",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Just Bought A Badly Wrecked 2019 Mercedes C63 AMG From Copart And Got EXTREMELY LUCKY...Again!!",
+   "url": "https://www.youtube.com/watch?v=PbKPDDjd0BI",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Rebuilding a WRECKED 2019 Mercedes C63AMG From COPART! (Part 2) Golf R Gets PRIMER! 1000$ GIVEAWAY!!",
+   "url": "https://www.youtube.com/watch?v=wSBACZH__ZE",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "Rebuilding a WRECKED 2019 Mercedes C63AMG From COPART! (Part 3) PARTS ARE IN!! DAMAGED???",
+   "url": "https://www.youtube.com/watch?v=pD3iVVgoknA",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "Rebuilding a WRECKED 2019 Mercedes C63AMG From COPART! (Part 4) More Damage Than I Thought!!",
+   "url": "https://www.youtube.com/watch?v=tjdwFWpnBq0",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "Rebuilding a WRECKED 2019 Mercedes C63AMG From COPART! (Part 5) I CANT BELIEVE ITS FIXED!!",
+   "url": "https://www.youtube.com/watch?v=nTJJ9rCPLFU",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "Rebuilding a WRECKED 2019 Mercedes C63AMG From COPART! (Part 6) INTERIOR GETS A COMPLETE MAKEOVER!",
+   "url": "https://www.youtube.com/watch?v=8GCvLQV_9ac",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "Rebuilding a WRECKED 2019 Mercedes C63AMG From COPART! (Part 7) THE MUD WORK OFFICIALLY STARTS!!",
+   "url": "https://www.youtube.com/watch?v=tZznZiW2Oco",
+   "captions": true
+  },
+  {
+   "part": 8,
+   "title": "Rebuilding a WRECKED 2019 Mercedes C63AMG From COPART! (Part 8) WEISTEC STAGE 2 INSTALL+FIRST DRIVE!",
+   "url": "https://www.youtube.com/watch?v=b2FTKaMRDJ8",
+   "captions": true
+  },
+  {
+   "part": 9,
+   "title": "Rebuilding a WRECKED 2019 Mercedes C63 AMG From COPART! (Part 9) INSTALLING THE ARMYTRIX EXHAUST!!",
+   "url": "https://www.youtube.com/watch?v=rxKulvNZVBQ",
+   "captions": true
+  },
+  {
+   "part": 10,
+   "title": "Rebuilding a WRECKED 2019 Mercedes C63 AMG From COPART (Part 10) FINALLY PREPPING THE CAR FOR PAINT!",
+   "url": "https://www.youtube.com/watch?v=6N6tfYxdAag",
+   "captions": true
+  },
+  {
+   "part": 11,
+   "title": "Rebuilding a WRECKED 2019 Mercedes C63 AMG From COPART (Part 11) IT’S NOW READY FOR THE PAINT-SHOP!!",
+   "url": "https://www.youtube.com/watch?v=d-KqkeV8u8k",
+   "captions": true
+  },
+  {
+   "part": 12,
+   "title": "Rebuilding a WRECKED 2019 Mercedes C63 AMG From COPART (Part 12) THE PAINT JOB TURNED OUT SLICK!!",
+   "url": "https://www.youtube.com/watch?v=9vRM0oKA4kQ",
+   "captions": true
+  },
+  {
+   "part": 13,
+   "title": "Rebuilding a WRECKED 2019 Mercedes C63 AMG From COPART (Part 13) ITS FINALLY IN ONE PIECE!!",
+   "url": "https://www.youtube.com/watch?v=h-S30LrzQbg",
+   "captions": true
+  },
+  {
+   "part": 14,
+   "title": "Rebuilding a WRECKED 2019 Mercedes C63 AMG From COPART (Part 14) |BRUTAL ARMYTRIX ON A STANCED C63!|",
+   "url": "https://www.youtube.com/watch?v=5yy49FyHwmQ",
+   "captions": true
+  },
+  {
+   "part": 15,
+   "title": "Rebuilding a WRECKED 2019 Mercedes C63 AMG From COPART (Part 15) PAINT CORRECTING FOR SHOW SEASON!",
+   "url": "https://www.youtube.com/watch?v=7xT33w_4o-4",
+   "captions": true
+  },
+  {
+   "part": 16,
+   "title": "Rebuilding A 2019 Mercedes C63 AMG In 15 Minutes! (CRAZY TRANSFORMATION)",
+   "url": "https://www.youtube.com/watch?v=tR5Ez3e_Ftw",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

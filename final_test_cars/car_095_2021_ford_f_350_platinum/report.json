@@ -1,0 +1,230 @@
+{
+ "car_id": "car_095",
+ "set": "training",
+ "car_type": "pickup",
+ "severity": "heavy",
+ "severity_basis": "9 parts replaced, structural, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2021 Ford F-350 Platinum",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "1FT8W3DT2MED76599",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "71418631",
+  "sale_date": "2022-05-05",
+  "location": null,
+  "title_type": "Colorado salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1FT8W3DT2MED76599",
+  "why": "White dually with the same stripped front end as in the thumbnail.",
+  "other_listings": "Same lot also offered 2022-04-28",
+  "copart_lot_url": "https://www.copart.com/lot/71418631",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front"
+ ],
+ "airbags": "dashboard, steering wheel and both curtain airbags deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "7,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Front hit; most parts came loose in the truck. The condenser had a hole and a small front radiator leaked while the main one was fine. At first no frame damage was seen, but the frame shop found the rails twisted slightly.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper",
+   "position": "front",
+   "damage": "bent, lower part missing",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "2:59",
+   "evidence_url": "https://www.youtube.com/watch?v=ryQE-Wf_Rhk&t=176s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlight",
+   "position": "front, one side",
+   "damage": "destroyed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "2:24",
+   "evidence_url": "https://www.youtube.com/watch?v=INskq4BYSl8&t=141s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fenders",
+   "position": "front, both sides",
+   "damage": "small dents",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:00",
+   "evidence_url": "https://www.youtube.com/watch?v=OxVeJSR7_aA&t=177s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "broken by the dashboard airbag",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "1:29",
+   "evidence_url": "https://www.youtube.com/watch?v=ryQE-Wf_Rhk&t=86s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "dashboard airbag and top panel",
+   "position": "front right",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "8:16",
+   "evidence_url": "https://www.youtube.com/watch?v=ryQE-Wf_Rhk&t=493s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "driver airbag",
+   "position": "steering wheel",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:45",
+   "evidence_url": "https://www.youtube.com/watch?v=OxVeJSR7_aA&t=402s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "curtain airbags",
+   "position": "both sides",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:37",
+   "evidence_url": "https://www.youtube.com/watch?v=OxVeJSR7_aA&t=394s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "headliner",
+   "position": "roof",
+   "damage": "creased by the airbags",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "9:58",
+   "evidence_url": "https://www.youtube.com/watch?v=ryQE-Wf_Rhk&t=595s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "radiator support",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:37",
+   "evidence_url": "https://www.youtube.com/watch?v=OxVeJSR7_aA&t=94s"
+  },
+  {
+   "where": "hidden",
+   "part": "a/c condenser",
+   "position": "front",
+   "damage": "hole, bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "2:35",
+   "evidence_url": "https://www.youtube.com/watch?v=ryQE-Wf_Rhk&t=152s"
+  },
+  {
+   "where": "hidden",
+   "part": "small front radiator",
+   "position": "front",
+   "damage": "bent, small leak",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "2:53",
+   "evidence_url": "https://www.youtube.com/watch?v=ryQE-Wf_Rhk&t=170s"
+  },
+  {
+   "where": "hidden",
+   "part": "frame rails",
+   "position": "front",
+   "damage": "slightly twisted",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "2:33",
+   "evidence_url": "https://www.youtube.com/watch?v=4e6LYOzTnpg&t=150s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Main radiator",
+  "fenders (small dents)",
+  "grille",
+  "interior"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "First verdict was \"no frame damage\". That was wrong.",
+ "channel": "Custom Auto Builds",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Rebuilding a 2021 F-350 Platinum (part 1)￼",
+   "url": "https://www.youtube.com/watch?v=OxVeJSR7_aA",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Rebuilding a 2021 F-350 Platinum (part 2)",
+   "url": "https://www.youtube.com/watch?v=ryQE-Wf_Rhk",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "￼Rebuilding a 2021 F-350 Platinum (part 3)￼",
+   "url": "https://www.youtube.com/watch?v=4e6LYOzTnpg",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "￼￼Rebuilding a 2021 F-350 Platinum￼ (part 4)￼",
+   "url": "https://www.youtube.com/watch?v=INskq4BYSl8",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "REBUILDING A WRECKED 2021 F350 PLATINUM IN 10 MINUTES",
+   "url": "https://www.youtube.com/watch?v=ZJrRGErf6pA",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

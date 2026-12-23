@@ -1,0 +1,489 @@
+{
+ "car_id": "car_105",
+ "set": "test",
+ "car_type": "sports/performance",
+ "severity": "heavy",
+ "severity_basis": "18 parts replaced, structural, airbags, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2021 Honda Civic Type R",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "SHHFK8G71MU202082",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "32248706",
+  "sale_date": "2022-03-23",
+  "location": "Seattle",
+  "title_type": "Bill of sale (WA)",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=SHHFK8G71MU202082",
+  "why": "VIN chosen by the owner from the candidates, with the bid.cars listing they checked (IAAI lot 32248706). Black 2021 Type R Touring with a heavy front hit; 11,595 miles (video: about 10,000); sold 2022-03-23, months before the first video (2022-10-16), which fits the builder saying he bought it months earlier. The other candidates were SHHFK8G75MU202652 (Orlando) and SHHFK8G72MU200728 (Philadelphia)",
+  "other_listings": "same lot also offered 2022-03-16",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAA",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front",
+  "right side",
+  "right pillar and quarter"
+ ],
+ "airbags": "steering wheel, dashboard, one curtain and one seat airbag deployed",
+ "runs_and_drives_on_arrival": "yes, after the oil pan was repaired",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Very hard front and side hit. The turbo split, the oil pan had a hole, the A/C compressor cracked and engine and gearbox mounts broke. The front plate was twisted but the main rails were good. The pillar and quarter panel needed heavy body work.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "hood, bumper and fenders",
+   "position": "front",
+   "damage": "destroyed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:09",
+   "evidence_url": "https://www.youtube.com/watch?v=c6Lwn33QgUw&t=786s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlights",
+   "position": "front",
+   "damage": "destroyed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "3:26",
+   "evidence_url": "https://www.youtube.com/watch?v=4vjdLUh1J8I&t=203s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front door",
+   "position": "one side",
+   "damage": "stuck closed, bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:31",
+   "evidence_url": "https://www.youtube.com/watch?v=c6Lwn33QgUw&t=88s"
+  },
+  {
+   "where": "external_visible",
+   "part": "quarter panel",
+   "position": "rear, one side",
+   "damage": "massive dent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "3:57",
+   "evidence_url": "https://www.youtube.com/watch?v=-9YQpgwW-jE&t=234s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield pillar",
+   "position": "one side",
+   "damage": "severely bent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "4:01",
+   "evidence_url": "https://www.youtube.com/watch?v=-9YQpgwW-jE&t=238s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "driver airbag",
+   "position": "steering wheel",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:33",
+   "evidence_url": "https://www.youtube.com/watch?v=c6Lwn33QgUw&t=90s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "dashboard airbag",
+   "position": "front right",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 15,
+   "timestamp": "11:22",
+   "evidence_url": "https://www.youtube.com/watch?v=vKkA0dPEGAI&t=679s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "curtain airbag",
+   "position": "one side",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "5:59",
+   "evidence_url": "https://www.youtube.com/watch?v=4vjdLUh1J8I&t=356s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "headliner",
+   "position": "roof",
+   "damage": "torn",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:39",
+   "evidence_url": "https://www.youtube.com/watch?v=c6Lwn33QgUw&t=96s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat side airbag",
+   "position": "one front seat",
+   "damage": "deployed, seat panel cracked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "14:21",
+   "evidence_url": "https://www.youtube.com/watch?v=4vjdLUh1J8I&t=858s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "front, both sides",
+   "damage": "locked",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "1:39",
+   "evidence_url": "https://www.youtube.com/watch?v=-9YQpgwW-jE&t=96s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "turbocharger",
+   "position": "engine",
+   "damage": "split, shaft stuck",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:03",
+   "evidence_url": "https://www.youtube.com/watch?v=c6Lwn33QgUw&t=540s"
+  },
+  {
+   "where": "hidden",
+   "part": "exhaust downpipe",
+   "position": "engine",
+   "damage": "destroyed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:22",
+   "evidence_url": "https://www.youtube.com/watch?v=c6Lwn33QgUw&t=799s"
+  },
+  {
+   "where": "hidden",
+   "part": "oil pan",
+   "position": "engine",
+   "damage": "hole",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:24",
+   "evidence_url": "https://www.youtube.com/watch?v=c6Lwn33QgUw&t=801s"
+  },
+  {
+   "where": "hidden",
+   "part": "a/c compressor",
+   "position": "engine",
+   "damage": "cracked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:20",
+   "evidence_url": "https://www.youtube.com/watch?v=c6Lwn33QgUw&t=557s"
+  },
+  {
+   "where": "hidden",
+   "part": "engine and gearbox mounts",
+   "position": "engine bay",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "1:01",
+   "evidence_url": "https://www.youtube.com/watch?v=3h2r35CQW_o&t=58s"
+  },
+  {
+   "where": "hidden",
+   "part": "front radiator support plate",
+   "position": "front",
+   "damage": "twisted",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:54",
+   "evidence_url": "https://www.youtube.com/watch?v=c6Lwn33QgUw&t=711s"
+  },
+  {
+   "where": "hidden",
+   "part": "front subframe",
+   "position": "front",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 2,
+   "timestamp": "12:03",
+   "evidence_url": "https://www.youtube.com/watch?v=3h2r35CQW_o&t=720s"
+  },
+  {
+   "where": "hidden",
+   "part": "front axle shaft",
+   "position": "front, one side",
+   "damage": "pulled apart",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 17,
+   "timestamp": "8:49",
+   "evidence_url": "https://www.youtube.com/watch?v=1VYOJPAZZZU&t=526s"
+  },
+  {
+   "where": "hidden",
+   "part": "strut",
+   "position": "front right",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "2:18",
+   "evidence_url": "https://www.youtube.com/watch?v=4vjdLUh1J8I&t=135s"
+  },
+  {
+   "where": "hidden",
+   "part": "transmission",
+   "position": "front",
+   "damage": "slightly damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 7,
+   "timestamp": "5:17",
+   "evidence_url": "https://www.youtube.com/watch?v=B6HN3QQDcOA&t=314s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear subframe and arms",
+   "position": "rear",
+   "damage": "damaged, found late",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 27,
+   "timestamp": "7:26",
+   "evidence_url": "https://www.youtube.com/watch?v=JIlZf-P7ajk&t=443s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Main frame rails",
+  "strut towers",
+  "engine internals",
+  "wiring (except small plugs)"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "Damage at the rear (subframe and arms) was found late in the build.",
+ "channel": "Devin Niemela",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 1 (It's BAD)",
+   "url": "https://www.youtube.com/watch?v=c6Lwn33QgUw",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 2 (The 1st Start?!)",
+   "url": "https://www.youtube.com/watch?v=3h2r35CQW_o",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 3 (The Bent Frame)",
+   "url": "https://www.youtube.com/watch?v=8ANOzt3U6Ac",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 4 (Got Broken In...)",
+   "url": "https://www.youtube.com/watch?v=4vjdLUh1J8I",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 5 (Massive Body Repair)",
+   "url": "https://www.youtube.com/watch?v=-9YQpgwW-jE",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 6 (Going For Perfection!)",
+   "url": "https://www.youtube.com/watch?v=XVLS6LdLcjI",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 7 (New Transmission)",
+   "url": "https://www.youtube.com/watch?v=B6HN3QQDcOA",
+   "captions": true
+  },
+  {
+   "part": 8,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 8 (The Color!)",
+   "url": "https://www.youtube.com/watch?v=WrUhOPfRqbA",
+   "captions": true
+  },
+  {
+   "part": 9,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 9 (PAINT DAY!)",
+   "url": "https://www.youtube.com/watch?v=szBJe4wWbvI",
+   "captions": true
+  },
+  {
+   "part": 10,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 10 (Assembly & Carbon!)",
+   "url": "https://www.youtube.com/watch?v=_k3JdAHscrI",
+   "captions": true
+  },
+  {
+   "part": 11,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 11 (Repairing Saved Thousands$$!)",
+   "url": "https://www.youtube.com/watch?v=iznH-YXQd3A",
+   "captions": true
+  },
+  {
+   "part": 12,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 12 (Engine/Transmission Install)",
+   "url": "https://www.youtube.com/watch?v=WPXAN5MOylc",
+   "captions": true
+  },
+  {
+   "part": 13,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 13 (It Doesn't Run...)",
+   "url": "https://www.youtube.com/watch?v=LY0wb9GEcYQ",
+   "captions": true
+  },
+  {
+   "part": 14,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 14 (We FIXED IT!)",
+   "url": "https://www.youtube.com/watch?v=Jy8KY8nG2Nw",
+   "captions": true
+  },
+  {
+   "part": 15,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 15 (Full Interior/Airbag Repair)",
+   "url": "https://www.youtube.com/watch?v=vKkA0dPEGAI",
+   "captions": true
+  },
+  {
+   "part": 16,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 16 (Repairing Expensive Seat & Interior is 100% Complete)",
+   "url": "https://www.youtube.com/watch?v=x46ZkTu_KhY",
+   "captions": true
+  },
+  {
+   "part": 17,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 17 (A Massive Disappointment)",
+   "url": "https://www.youtube.com/watch?v=1VYOJPAZZZU",
+   "captions": true
+  },
+  {
+   "part": 18,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 18 (The 1st Drive...Ends Badly)",
+   "url": "https://www.youtube.com/watch?v=XTLYQcur6xY",
+   "captions": true
+  },
+  {
+   "part": 19,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 19 (ALL of the problems.)",
+   "url": "https://www.youtube.com/watch?v=9OvcYZF5sgo",
+   "captions": true
+  },
+  {
+   "part": 20,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 20 (Found MORE Damage...)",
+   "url": "https://www.youtube.com/watch?v=Zo0PhQT9cfY",
+   "captions": true
+  },
+  {
+   "part": 21,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 21 (Our ENGINE is bad)",
+   "url": "https://www.youtube.com/watch?v=MMp4kaOqld4",
+   "captions": true
+  },
+  {
+   "part": 22,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 22 (Rebuilding the K20C1 Engine!)",
+   "url": "https://www.youtube.com/watch?v=d7aSEjTymXg",
+   "captions": true
+  },
+  {
+   "part": 23,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 23 (THE FIRST DRIVE)",
+   "url": "https://www.youtube.com/watch?v=uC0soR3MIa4",
+   "captions": true
+  },
+  {
+   "part": 24,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 24 (The FINAL Assembly)",
+   "url": "https://www.youtube.com/watch?v=R9fvv0Cr1rU",
+   "captions": true
+  },
+  {
+   "part": 25,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 25 (I Got Stranded and Chasing Codes!)",
+   "url": "https://www.youtube.com/watch?v=DxzKc0iuW_o",
+   "captions": true
+  },
+  {
+   "part": 26,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 26 (Finishing Pieces & Repairing Bad Paint Job)",
+   "url": "https://www.youtube.com/watch?v=dImmfhCO4II",
+   "captions": true
+  },
+  {
+   "part": 27,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 27 (TOTAL REPAIR COST!)",
+   "url": "https://www.youtube.com/watch?v=JIlZf-P7ajk",
+   "captions": true
+  },
+  {
+   "part": 28,
+   "title": "Totaled 2021 Civic Type R Rebuild | Ep. 28 (Coilover Install!)",
+   "url": "https://www.youtube.com/watch?v=h-yIt4jDugQ",
+   "captions": true
+  }
+ ]
+}

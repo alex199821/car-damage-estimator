@@ -1,0 +1,120 @@
+{
+ "car_id": "car_229",
+ "set": "training",
+ "car_type": "SUV/van",
+ "severity": "heavy",
+ "severity_basis": "3 parts replaced, structural, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2026 Toyota RAV4 XSE Hybrid AWD",
+ "model_year": 2026,
+ "market": "US",
+ "vin": "JTM6CRAV2TD310048",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "67115546",
+  "sale_date": "2026-08-31",
+  "location": "SC - SPARTANBURG",
+  "title_type": "PA SC",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=JTM6CRAV2TD310048",
+  "why": "black XSE hybrid, 566 mi (title: 566 miles), Copart Spartanburg as in the video, photo matches. Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/67115546",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart (Spartanburg, South Carolina)",
+ "listed_damage": "rear and side",
+ "loss_type": "collision",
+ "impact_zones": [
+  "rear",
+  "one side (quarter panel)"
+ ],
+ "airbags": "one seat airbag deployed",
+ "runs_and_drives_on_arrival": "no power at the yard",
+ "mileage": "566",
+ "coverage": "first_look",
+ "read": "damage passages",
+ "summary": "Yard walk-around of a nearly new RAV4 with the rear quarter panel smashed in and structural damage into the rear section. The whole rear section with the liftgate area needs replacing and the panel ahead of it may be dented too. One seat airbag deployed.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "rear quarter panel",
+   "position": "rear, one side",
+   "damage": "smashed in, structural",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:32",
+   "evidence_url": "https://www.youtube.com/watch?v=V51AmoEVLK4&t=269s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear section and liftgate area",
+   "position": "rear",
+   "damage": "needs cutting out and replacing",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:55",
+   "evidence_url": "https://www.youtube.com/watch?v=V51AmoEVLK4&t=292s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear door or dog leg",
+   "position": "rear, one side",
+   "damage": "small dent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "4:43",
+   "evidence_url": "https://www.youtube.com/watch?v=V51AmoEVLK4&t=280s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel",
+   "position": "one corner",
+   "damage": "curb rash",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:24",
+   "evidence_url": "https://www.youtube.com/watch?v=V51AmoEVLK4&t=261s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "seat airbag",
+   "position": "seat",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:43",
+   "evidence_url": "https://www.youtube.com/watch?v=V51AmoEVLK4&t=340s"
+  }
+ ],
+ "hidden_damage": [],
+ "confirmed_undamaged": [
+  "Front end and headlights",
+  "tires"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": null,
+ "channel": "Niko Brothers",
+ "videos": [
+  {
+   "part": 1,
+   "title": "This Wrecked 2026 Toyota RAV4 Hybrid Has Only 566 Miles!",
+   "url": "https://www.youtube.com/watch?v=V51AmoEVLK4",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

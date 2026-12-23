@@ -1,0 +1,220 @@
+{
+ "car_id": "car_233",
+ "set": "training",
+ "car_type": "sedan/hatch",
+ "severity": "moderate",
+ "severity_basis": "11 parts replaced",
+ "loss_group": "fire",
+ "vehicle": "2019 Lexus ES 350",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "58ABZ1B11KU032708",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "44372262",
+  "sale_date": "2026-03-05",
+  "location": "Atlanta East",
+  "title_type": "Non-Repairable",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=58ABZ1B11KU032708",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/0-44372262/2019-Lexus-ES-58ABZ1B11KU032708?archived=true",
+  "other_listings": null,
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI",
+ "listed_damage": null,
+ "loss_type": "fire (building or structure around the car)",
+ "impact_zones": [
+  "whole exterior",
+  "mostly front"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "The car stood inside a structure that burned. Almost every plastic part outside melted, from the grille and headlights to the mirrors, moldings and tail lights, while the cabin and engine were untouched.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "grille",
+   "position": "front",
+   "damage": "melted",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:25",
+   "evidence_url": "https://www.youtube.com/watch?v=5zZRTe3kiDo&t=82s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlights",
+   "position": "front",
+   "damage": "melted",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:13",
+   "evidence_url": "https://www.youtube.com/watch?v=5zZRTe3kiDo&t=70s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "heat damaged",
+   "action": "repair",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:17",
+   "evidence_url": "https://www.youtube.com/watch?v=5zZRTe3kiDo&t=74s"
+  },
+  {
+   "where": "external_visible",
+   "part": "mirrors",
+   "position": "both sides",
+   "damage": "melted",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:36",
+   "evidence_url": "https://www.youtube.com/watch?v=5zZRTe3kiDo&t=93s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield moldings",
+   "position": "front",
+   "damage": "melted",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:09",
+   "evidence_url": "https://www.youtube.com/watch?v=5zZRTe3kiDo&t=66s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "hazy from the heat",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:31",
+   "evidence_url": "https://www.youtube.com/watch?v=5zZRTe3kiDo&t=448s"
+  },
+  {
+   "where": "external_visible",
+   "part": "door pillar covers",
+   "position": "both sides",
+   "damage": "melted",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:40",
+   "evidence_url": "https://www.youtube.com/watch?v=5zZRTe3kiDo&t=97s"
+  },
+  {
+   "where": "external_visible",
+   "part": "roof molding",
+   "position": "roof",
+   "damage": "melted",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:01",
+   "evidence_url": "https://www.youtube.com/watch?v=5zZRTe3kiDo&t=58s"
+  },
+  {
+   "where": "external_visible",
+   "part": "roof antenna",
+   "position": "roof",
+   "damage": "melted",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:42",
+   "evidence_url": "https://www.youtube.com/watch?v=5zZRTe3kiDo&t=99s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear door glass",
+   "position": "rear, both sides",
+   "damage": "hazy from the heat",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:40",
+   "evidence_url": "https://www.youtube.com/watch?v=5zZRTe3kiDo&t=457s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tail lights",
+   "position": "rear",
+   "damage": "burn spots",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:52",
+   "evidence_url": "https://www.youtube.com/watch?v=5zZRTe3kiDo&t=109s"
+  },
+  {
+   "where": "external_visible",
+   "part": "trunk trim and emblem",
+   "position": "rear",
+   "damage": "melted",
+   "action": "replace",
+   "cause": "fire",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:00",
+   "evidence_url": "https://www.youtube.com/watch?v=5zZRTe3kiDo&t=117s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "door lock",
+   "position": "front right",
+   "damage": "does not unlock",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:36",
+   "evidence_url": "https://www.youtube.com/watch?v=5zZRTe3kiDo&t=513s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Interior",
+  "engine",
+  "no warning lights",
+  "Lexus emblem on the grille"
+ ],
+ "costs": {
+  "total_cost": 21555.0
+ },
+ "costs_currency": "USD",
+ "notes": null,
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2019 Lexus ES 350 From IAAI For Just $15,000!",
+   "url": "https://www.youtube.com/watch?v=5zZRTe3kiDo",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

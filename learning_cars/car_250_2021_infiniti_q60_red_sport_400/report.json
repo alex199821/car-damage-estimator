@@ -1,0 +1,177 @@
+{
+ "car_id": "car_250",
+ "set": "test",
+ "car_type": "sports/performance",
+ "severity": "light",
+ "severity_basis": "5 parts replaced",
+ "loss_group": "theft",
+ "vehicle": "2021 Infiniti Q60 Red Sport 400",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "JN1FV7LKXMM530513",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "43723087",
+  "sale_date": "2026-01-12",
+  "location": "Fremont",
+  "title_type": "Salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=JN1FV7LKXMM530513",
+  "why": "light blue Red Sport, 36,498 mi (video 36,000), West Coast IAA, photo matches. Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI (West Coast)",
+ "listed_damage": "recovered theft, biohazard",
+ "loss_type": "theft",
+ "impact_zones": [
+  "roof (sunroof glass)"
+ ],
+ "airbags": "unknown",
+ "runs_and_drives_on_arrival": "no on arrival (keys not programmed); yes after keys were programmed",
+ "mileage": "36,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Recovered theft. The thieves shattered the sunroof glass and ripped out the console; rain then came in and left mold on the seat belts, which is why it was sold as a biohazard car with unprogrammed keys. A full sunroof assembly was installed, the cabin was dried and sanitized, and the worn, mismatched tires were replaced. A mirror cover and a wheel center cap were missing.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "sunroof glass",
+   "position": "roof",
+   "damage": "shattered",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:47",
+   "evidence_url": "https://www.youtube.com/watch?v=cBlP-0LlQVs&t=104s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tires",
+   "position": "front right and rear",
+   "damage": "mismatched and bald",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:07",
+   "evidence_url": "https://www.youtube.com/watch?v=cBlP-0LlQVs&t=184s"
+  },
+  {
+   "where": "external_visible",
+   "part": "mirror cover",
+   "position": "one side",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:09",
+   "evidence_url": "https://www.youtube.com/watch?v=cBlP-0LlQVs&t=486s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel center cap",
+   "position": "front",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:11",
+   "evidence_url": "https://www.youtube.com/watch?v=cBlP-0LlQVs&t=488s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "center console",
+   "position": "center",
+   "damage": "ripped out, wires torn",
+   "action": "repair",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:15",
+   "evidence_url": "https://www.youtube.com/watch?v=cBlP-0LlQVs&t=72s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "cabin",
+   "damage": "mold from rain coming in",
+   "action": "clean",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:44",
+   "evidence_url": "https://www.youtube.com/watch?v=cBlP-0LlQVs&t=221s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "carpet",
+   "position": "floor",
+   "damage": "possibly wet underneath",
+   "action": "clean",
+   "cause": "theft",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "5:26",
+   "evidence_url": "https://www.youtube.com/watch?v=cBlP-0LlQVs&t=323s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "sunroof assembly",
+   "position": "roof",
+   "damage": "replaced complete",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:40",
+   "evidence_url": "https://www.youtube.com/watch?v=cBlP-0LlQVs&t=397s"
+  },
+  {
+   "where": "hidden",
+   "part": "keys",
+   "position": "car",
+   "damage": "not programmed to the car",
+   "action": "repair",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:01",
+   "evidence_url": "https://www.youtube.com/watch?v=cBlP-0LlQVs&t=118s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Body",
+  "front bumper",
+  "forward camera and rain sensor",
+  "no messages after repair"
+ ],
+ "costs": {
+  "purchase": 13100.0,
+  "transport": 1400.0,
+  "tires": 550.0,
+  "parts": 1100.0,
+  "labor": 750.0,
+  "detail": 225.0,
+  "total": 16575.0
+ },
+ "costs_currency": "USD",
+ "notes": null,
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2021 Infiniti Q60 RED SPORT For Just $13,000 From IAA!",
+   "url": "https://www.youtube.com/watch?v=cBlP-0LlQVs",
+   "captions": true
+  }
+ ]
+}

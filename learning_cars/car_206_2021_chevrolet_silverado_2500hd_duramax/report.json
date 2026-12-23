@@ -1,0 +1,534 @@
+{
+ "car_id": "car_206",
+ "set": "test",
+ "car_type": "pickup",
+ "severity": "heavy",
+ "severity_basis": "14 parts replaced, structural, airbags, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2021 Chevrolet Silverado 2500HD Duramax",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "1GC1YNEY4MF183687",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "70924051",
+  "sale_date": "2022-01-06",
+  "location": null,
+  "title_type": "West Virginia salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1GC1YNEY4MF183687",
+  "why": "Black 2021 Silverado 2500HD with the same crushed front end and hood folded over the engine as in the thumbnail; 7,500 to 8,999 miles (video: 8,000); sold 13 days before the first video. Checked by the owner: correct.",
+  "other_listings": "Copart lot 57717671, 2021-12-23",
+  "copart_lot_url": "https://www.copart.com/lot/70924051",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision, damage all around",
+ "impact_zones": [
+  "front",
+  "roof",
+  "rear"
+ ],
+ "airbags": "driver airbag deployed; curtain airbags not deployed",
+ "runs_and_drives_on_arrival": "unknown",
+ "mileage": "8,000",
+ "coverage": "partial",
+ "read": "damage passages",
+ "summary": "Damaged everywhere except one door. The bumper came off to show bent frame ends, and the radiator, intercooler, condenser and transmission cooler were all bad. The front engine cover was cracked and the front suspension torn. The rear frame, axle and fuel tank were good.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "roof",
+   "position": "roof",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:16",
+   "evidence_url": "https://www.youtube.com/watch?v=38ZG36SMink&t=673s"
+  },
+  {
+   "where": "external_visible",
+   "part": "bed",
+   "position": "rear",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:12",
+   "evidence_url": "https://www.youtube.com/watch?v=38ZG36SMink&t=669s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tailgate",
+   "position": "rear",
+   "damage": "jammed shut",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:41",
+   "evidence_url": "https://www.youtube.com/watch?v=38ZG36SMink&t=818s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel",
+   "position": "front, one side",
+   "damage": "slightly bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "13:59",
+   "evidence_url": "https://www.youtube.com/watch?v=38ZG36SMink&t=836s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "driver airbag",
+   "position": "steering wheel",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:23",
+   "evidence_url": "https://www.youtube.com/watch?v=38ZG36SMink&t=740s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "front",
+   "damage": "fired",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:18",
+   "evidence_url": "https://www.youtube.com/watch?v=38ZG36SMink&t=735s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "upper ball joint and arm",
+   "position": "front, one side",
+   "damage": "pulled out",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "14:13",
+   "evidence_url": "https://www.youtube.com/watch?v=38ZG36SMink&t=850s"
+  },
+  {
+   "where": "hidden",
+   "part": "frame ends",
+   "position": "front",
+   "damage": "slightly bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "3:54",
+   "evidence_url": "https://www.youtube.com/watch?v=G59I8G1iMpc&t=231s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "6:32",
+   "evidence_url": "https://www.youtube.com/watch?v=G59I8G1iMpc&t=389s"
+  },
+  {
+   "where": "hidden",
+   "part": "intercooler",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "6:32",
+   "evidence_url": "https://www.youtube.com/watch?v=G59I8G1iMpc&t=389s"
+  },
+  {
+   "where": "hidden",
+   "part": "a/c condenser",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "6:32",
+   "evidence_url": "https://www.youtube.com/watch?v=G59I8G1iMpc&t=389s"
+  },
+  {
+   "where": "hidden",
+   "part": "transmission cooler",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "6:32",
+   "evidence_url": "https://www.youtube.com/watch?v=G59I8G1iMpc&t=389s"
+  },
+  {
+   "where": "hidden",
+   "part": "engine front cover",
+   "position": "engine",
+   "damage": "long crack",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 21,
+   "timestamp": "4:18",
+   "evidence_url": "https://www.youtube.com/watch?v=31MQf875hsk&t=255s"
+  },
+  {
+   "where": "hidden",
+   "part": "bracket behind the front cover",
+   "position": "engine",
+   "damage": "cracked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 21,
+   "timestamp": "7:01",
+   "evidence_url": "https://www.youtube.com/watch?v=31MQf875hsk&t=418s"
+  },
+  {
+   "where": "hidden",
+   "part": "front wiring harness",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "15:37",
+   "evidence_url": "https://www.youtube.com/watch?v=G59I8G1iMpc&t=934s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "One door",
+  "dashboard",
+  "seats",
+  "rear axle",
+  "rear half of the frame",
+  "fuel tank",
+  "transmission"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The builders bought a burnt 2021 Silverado 2500 as a parts truck and used its cab. Fire damage in the videos belongs to that truck and is not listed here.",
+ "channel": "Niko Brothers",
+ "videos": [
+  {
+   "part": 1,
+   "title": "REBUILDING A 2021 CHEVROLET SILVERADO DURAMAX 2500 EPIC BUILD",
+   "url": "https://www.youtube.com/watch?v=38ZG36SMink",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "REBUILDING A 2021 SILVERADO DURAMAX SUSPENSION REPAIR AND UNLOADING PART 2",
+   "url": "https://www.youtube.com/watch?v=mHxmJ0kICbs",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "REBUILDING A 2021 SILVERADO DURAMAX FRONT END TEARDOWN",
+   "url": "https://www.youtube.com/watch?v=G59I8G1iMpc",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "Buying a BURNED 2021 SILVERADO 2500 Part Truck ? Did we over Pay? Part 1",
+   "url": "https://www.youtube.com/watch?v=QbZq9M4sf0E",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "REBUILDING A 2021 SILVERADO DURAMAX BED REMOVAL IS THE FRAME REUSABLE?",
+   "url": "https://www.youtube.com/watch?v=lhMArpU5IVw",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "BURNT 2021 SILVERADO 2500 WE DO A FULL TEARDOWN PART 2",
+   "url": "https://www.youtube.com/watch?v=2RASoaegB5Q",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "BURNT 2021 SILVERADO 2500 CAB/BED REMOVAL INTERIOR CLEAN UP PART 3",
+   "url": "https://www.youtube.com/watch?v=VrIex2SSUmA",
+   "captions": true
+  },
+  {
+   "part": 8,
+   "title": "BURNT 2021 SILVERADO 2500 ENGINE REMOVAL SALVAGE REBUILD PART 4",
+   "url": "https://www.youtube.com/watch?v=c6jwSvo_fdI",
+   "captions": true
+  },
+  {
+   "part": 9,
+   "title": "BURNT 2021 SILVERADO 2500 SANDBLASTING PREP THE FRAME AND DOORS PART 5",
+   "url": "https://www.youtube.com/watch?v=4aKpKl3hIvg",
+   "captions": true
+  },
+  {
+   "part": 10,
+   "title": "BURNT 2021 SILVERADO 2500 SANDBLASTING EVERYTHING Part 6",
+   "url": "https://www.youtube.com/watch?v=1yt_yQ_cUf0",
+   "captions": true
+  },
+  {
+   "part": 11,
+   "title": "BURNT 2021 SILVERADO 2500 PAINTING SEALER Part 7",
+   "url": "https://www.youtube.com/watch?v=yUh5JZP-G5w",
+   "captions": true
+  },
+  {
+   "part": 12,
+   "title": "BURNT 2021 SILVERADO 2500 PAINTING THE FRAME LIFTING OLD CAB Part 8",
+   "url": "https://www.youtube.com/watch?v=VexQJ1QtBGM",
+   "captions": true
+  },
+  {
+   "part": 13,
+   "title": "REBUILDING A 2021 SILVERADO DURAMAX ENGINE REMOVAL Part 9",
+   "url": "https://www.youtube.com/watch?v=yfG00nnC42c",
+   "captions": true
+  },
+  {
+   "part": 14,
+   "title": "BURNT 2021 SILVERADO 2500 INSTALLING THE ROOF SKIN Part 10",
+   "url": "https://www.youtube.com/watch?v=ZEbr4eYM3uQ",
+   "captions": true
+  },
+  {
+   "part": 15,
+   "title": "BURNT 2021 SILVERADO 2500 BODY WORK AND PRIMER Part 11",
+   "url": "https://www.youtube.com/watch?v=tN0xhJL6FgQ",
+   "captions": true
+  },
+  {
+   "part": 16,
+   "title": "BURNT 2021 SILVERADO 2500 FRONT/REAR DIFFERENTIAL REMOVAL Part 12",
+   "url": "https://www.youtube.com/watch?v=EzV-TRcMevs",
+   "captions": true
+  },
+  {
+   "part": 17,
+   "title": "BURNT 2021 SILVERADO 2500 GAPS SET AND MORE BODY WORK PART 13",
+   "url": "https://www.youtube.com/watch?v=Kw2r49GkhDA",
+   "captions": true
+  },
+  {
+   "part": 18,
+   "title": "BURNT 2021 SILVERADO 2500 POWERTRAIN INSTALLATION Part 14",
+   "url": "https://www.youtube.com/watch?v=MI8IJiajj6k",
+   "captions": true
+  },
+  {
+   "part": 19,
+   "title": "Burnt Silverado Painting Different Colors + Giveaway Day 15",
+   "url": "https://www.youtube.com/watch?v=wI-DYwthaOM",
+   "captions": true
+  },
+  {
+   "part": 20,
+   "title": "2021 SILVERADO DURAMAX ENGINE WIRE HARNESS INSTALL Part 16",
+   "url": "https://www.youtube.com/watch?v=1US_wFhdFA8",
+   "captions": true
+  },
+  {
+   "part": 21,
+   "title": "2021 SILVERADO DURAMAX CRACKED ENGINE AND NEW PARTS Part 17",
+   "url": "https://www.youtube.com/watch?v=31MQf875hsk",
+   "captions": true
+  },
+  {
+   "part": 22,
+   "title": "BURNT 2021 SILVERADO 2500 PREPPING TO FINALLY PAINT Part 18",
+   "url": "https://www.youtube.com/watch?v=zSI2-Fz1qrQ",
+   "captions": true
+  },
+  {
+   "part": 23,
+   "title": "BURNT 2021 SILVERADO 2500 PAINTING THE CAB + GIVEAWAY WINNERS ANNOUNCED Part 19",
+   "url": "https://www.youtube.com/watch?v=Dri0-jOvVQ4",
+   "captions": true
+  },
+  {
+   "part": 24,
+   "title": "BURNT 2021 SILVERADO 2500 PAINTING THE ROOF AND DOOR JAMS Part 20",
+   "url": "https://www.youtube.com/watch?v=kTbIETPsTCw",
+   "captions": true
+  },
+  {
+   "part": 25,
+   "title": "2021 SILVERADO 2500 Cab Tear Down  Part 21",
+   "url": "https://www.youtube.com/watch?v=CNdiy2yRYGc",
+   "captions": true
+  },
+  {
+   "part": 26,
+   "title": "2021 SILVERAD0 DURAMAX DASH REMOVED CAB STRIPPED Part 22",
+   "url": "https://www.youtube.com/watch?v=XxxbhVHs7WE",
+   "captions": true
+  },
+  {
+   "part": 27,
+   "title": "2021 SILVERAD0 DURAMAX CUSTOM CAB INSULATION INSTALLED Part 23",
+   "url": "https://www.youtube.com/watch?v=Uh0_KG5G3TU",
+   "captions": true
+  },
+  {
+   "part": 28,
+   "title": "BURNT 2021 SILVERADO 2500 DASHBOARD INSTALL Part 24",
+   "url": "https://www.youtube.com/watch?v=7DQZc17i2q0",
+   "captions": true
+  },
+  {
+   "part": 29,
+   "title": "BURNT 2021 SILVERADO 2500 INTERIOR WORK AND SEAT COVERS Part 25",
+   "url": "https://www.youtube.com/watch?v=s2Y67519YZ8",
+   "captions": true
+  },
+  {
+   "part": 30,
+   "title": "BURNT 2021 SILVERADO 2500 LEATHER SEATS PAINTING CAB LIGHTS Part 26",
+   "url": "https://www.youtube.com/watch?v=UMJOeAWIVCM",
+   "captions": true
+  },
+  {
+   "part": 31,
+   "title": "BURNT 2021 SILVERADO 2500 DOORS AND WIRING INSTALLED Part 27",
+   "url": "https://www.youtube.com/watch?v=PSriJoTHe8Q",
+   "captions": true
+  },
+  {
+   "part": 32,
+   "title": "BURNT 2021 SILVERADO 2500 RC LIFT PAINTED AND BODY WORK Part 28",
+   "url": "https://www.youtube.com/watch?v=0xn7DNzwf74",
+   "captions": true
+  },
+  {
+   "part": 33,
+   "title": "BURNT 2021 SILVERADO 2500 BACK GLASS INSTALL AND DOORS Part 29",
+   "url": "https://www.youtube.com/watch?v=wvB_O3tRKqU",
+   "captions": true
+  },
+  {
+   "part": 34,
+   "title": "2021 SILVERADO PAINTING THE BED, BUMPERS AND TAILGATE PART 30",
+   "url": "https://www.youtube.com/watch?v=udG2-RyGtqk",
+   "captions": true
+  },
+  {
+   "part": 35,
+   "title": "BURNT 2021 SILVERADO 2500 HOOD/DOORS PAINTED Part 31",
+   "url": "https://www.youtube.com/watch?v=xtRRKbAk9ts",
+   "captions": true
+  },
+  {
+   "part": 36,
+   "title": "2021 SILVERADO DURAMAX REAR RC LIFT/DIESEL TANK INSTALLED Part 32",
+   "url": "https://www.youtube.com/watch?v=_QxRUds11xg",
+   "captions": true
+  },
+  {
+   "part": 37,
+   "title": "Installing 7inch Rough Country Lift Kit 2021 Chevy Duramax Part 33",
+   "url": "https://www.youtube.com/watch?v=sshHPeYyj8k",
+   "captions": true
+  },
+  {
+   "part": 38,
+   "title": "2021 SILVERADO DURAMAX NEW WHEELS AND SPRAY ON BEDLINER Part 34",
+   "url": "https://www.youtube.com/watch?v=evi5DAWuqho",
+   "captions": true
+  },
+  {
+   "part": 39,
+   "title": "2021 SILVERADO DURAMAX :Main Cab Details And Trim Work Part 35",
+   "url": "https://www.youtube.com/watch?v=oAoD95csI50",
+   "captions": true
+  },
+  {
+   "part": 40,
+   "title": "2021 SILVERADO DURAMAX 2500 CAB/AMP STEPS INSTALLED Part 36",
+   "url": "https://www.youtube.com/watch?v=MPWutCF0xOc",
+   "captions": true
+  },
+  {
+   "part": 41,
+   "title": "2021 DURAMAX SILVERADO 2500 WIRE HARNESS INSTALL Part 37",
+   "url": "https://www.youtube.com/watch?v=7rYY9KE68nw",
+   "captions": true
+  },
+  {
+   "part": 42,
+   "title": "2021 DURAMAX SILVERADO 2500 HEADLINER/SEATBELT INSTALL Part 38",
+   "url": "https://www.youtube.com/watch?v=WuYmv1E1-rM",
+   "captions": true
+  },
+  {
+   "part": 43,
+   "title": "2021 DURAMAX SILVERADO 2500 BED/GOOSE NECK MOUNT INSTALLED Part 39",
+   "url": "https://www.youtube.com/watch?v=IWPM1j_TR_s",
+   "captions": true
+  },
+  {
+   "part": 44,
+   "title": "2021 DURAMAX SILVERADO 2500 WE FINALLY START IT! Part 40",
+   "url": "https://www.youtube.com/watch?v=NBFvd2LvKFU",
+   "captions": true
+  },
+  {
+   "part": 45,
+   "title": "2021 DURAMAX SILVERADO 2500 DRIVESHAFT INSTALLED Part 41",
+   "url": "https://www.youtube.com/watch?v=Fbbg3vevncs",
+   "captions": true
+  },
+  {
+   "part": 46,
+   "title": "2021 DURAMAX SILVERADO 2500 FRONT END AND RADIATOR INSTALL Part 42",
+   "url": "https://www.youtube.com/watch?v=Kl0QE1TYX44",
+   "captions": true
+  },
+  {
+   "part": 47,
+   "title": "2021 DURAMAX SILVERADO 2500 BENT FRAME CAN WE FIX IT? Part 43",
+   "url": "https://www.youtube.com/watch?v=Y_jYaB_v7_M",
+   "captions": true
+  },
+  {
+   "part": 48,
+   "title": "2021 DURAMAX SILVERADO 2500 FIRST *OFFICIAL* TEST DRIVE",
+   "url": "https://www.youtube.com/watch?v=E9f4N1Qhkec",
+   "captions": true
+  },
+  {
+   "part": 49,
+   "title": "REBUILDING A 2021 SILVERADO 2500 DURAMAX IN 34 MINS OR LESS",
+   "url": "https://www.youtube.com/watch?v=5VR846ZNPT0",
+   "captions": true
+  }
+ ]
+}

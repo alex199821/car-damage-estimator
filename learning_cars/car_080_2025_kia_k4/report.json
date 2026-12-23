@@ -1,0 +1,115 @@
+{
+ "car_id": "car_080",
+ "set": "test",
+ "car_type": "sedan/hatch",
+ "severity": "light",
+ "severity_basis": "4 parts replaced",
+ "loss_group": "collision/other",
+ "vehicle": "2025 Kia K4",
+ "model_year": 2025,
+ "market": "US",
+ "vin": "3KPFU4DE7SE069516",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "43082267",
+  "sale_date": "2025-10-20",
+  "location": "Charlotte",
+  "title_type": "Salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=3KPFU4DE7SE069516",
+  "why": "only red one of 9 cars with 3,000-3,050 miles (video about 3,025); same front damage; sold 3 days before the video. First video title says Copart, the third says IAA. Checked by the owner: correct.",
+  "other_listings": "same lot also offered 2025-10-15",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front"
+ ],
+ "airbags": "not mentioned",
+ "runs_and_drives_on_arrival": "unknown",
+ "mileage": "3,025",
+ "coverage": "partial",
+ "read": "damage passages",
+ "summary": "Light front hit on an almost new car. The hood, bumper and headlights needed replacing and the hood hinges were bent. The video stresses that new-model parts cost a lot: 1,700-1,900 USD for a bumper and 500-700 USD per light.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "0:12",
+   "evidence_url": "https://www.youtube.com/watch?v=1H0pEbnmgAE&t=9s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:03",
+   "evidence_url": "https://www.youtube.com/watch?v=bhpcyWUc94I&t=60s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlights",
+   "position": "front",
+   "damage": "at least one broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:26",
+   "evidence_url": "https://www.youtube.com/watch?v=bhpcyWUc94I&t=143s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "hood hinges",
+   "position": "front, both sides",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "13:47",
+   "evidence_url": "https://www.youtube.com/watch?v=1H0pEbnmgAE&t=824s"
+  }
+ ],
+ "confirmed_undamaged": [],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The owner cracked the windshield while removing the hood. The bumper and lights are not shown being replaced.",
+ "channel": "Backyard Rebuilds",
+ "videos": [
+  {
+   "part": 1,
+   "title": "We Won the 2025 Kia K4 at Copart! Let’s Check It Out! 🚗🔥",
+   "url": "https://www.youtube.com/watch?v=bhpcyWUc94I",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Took the Hood Off… and I Think I Cracked the Windshield! 😬",
+   "url": "https://www.youtube.com/watch?v=P48si0p19dI",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "Replacing the Hood in the SNOW ❄️ | 2025 IAA Kia K4",
+   "url": "https://www.youtube.com/watch?v=1H0pEbnmgAE",
+   "captions": true
+  }
+ ]
+}

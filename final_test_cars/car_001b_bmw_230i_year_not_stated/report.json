@@ -1,0 +1,132 @@
+{
+ "car_id": "car_001b",
+ "set": "training",
+ "car_type": "sedan/hatch",
+ "severity": "moderate",
+ "severity_basis": "4 parts replaced, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "BMW 230i (year not stated)",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "WBA2J1C59JVD09070",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "43701553",
+  "sale_date": "2026-02-25",
+  "location": "Raleigh",
+  "title_type": "Salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=WBA2J1C59JVD09070",
+  "why": "the video goes back to IAA to collect a second 230i for parts and reads 59,000 miles at pickup; it calls this car 'the white one' (the flooded car_001 is 'the gray one', which matches its gray IAAI listing); white 2018 230i coupe, 59,920 miles, heavy front hit in the listing photo; Raleigh NC is near the channel's area (car_001 came from the NC flood); the only white 230i with about 59,000 miles sold at IAAI in the months before",
+  "other_listings": "listed 2026-02-18 and 2026-02-25",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": null,
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front"
+ ],
+ "airbags": "not mentioned",
+ "runs_and_drives_on_arrival": "no",
+ "mileage": "59,000",
+ "coverage": "partial",
+ "read": "full transcript",
+ "summary": "A second BMW 230i, hit in the front, bought to rebuild using parts from the flooded car_001. Behind the front end the valve cover and intake manifold were broken, wiring was torn and the inner fender carrying the VIN was bent. It was finished and driven about 5,500 miles.",
+ "external_damage": [],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "transmission mount",
+   "position": "underneath",
+   "damage": "broken, body-side bolts stretched",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "8:00",
+   "evidence_url": "https://www.youtube.com/watch?v=yFxlInDNb1c&t=477s"
+  },
+  {
+   "where": "hidden",
+   "part": "sensors",
+   "position": "front",
+   "damage": "several knocked off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "9:43",
+   "evidence_url": "https://www.youtube.com/watch?v=yFxlInDNb1c&t=580s"
+  },
+  {
+   "where": "hidden",
+   "part": "inner fender structure",
+   "position": "front, vin side",
+   "damage": "badly bent where the VIN is stamped, so it cannot be cut out",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "10:48",
+   "evidence_url": "https://www.youtube.com/watch?v=yFxlInDNb1c&t=645s"
+  },
+  {
+   "where": "hidden",
+   "part": "valve cover",
+   "position": "engine",
+   "damage": "punctured",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "11:47",
+   "evidence_url": "https://www.youtube.com/watch?v=yFxlInDNb1c&t=704s"
+  },
+  {
+   "where": "hidden",
+   "part": "intake manifold",
+   "position": "engine",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "12:56",
+   "evidence_url": "https://www.youtube.com/watch?v=yFxlInDNb1c&t=773s"
+  },
+  {
+   "where": "hidden",
+   "part": "wiring",
+   "position": "front",
+   "damage": "several wires torn",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "11:52",
+   "evidence_url": "https://www.youtube.com/watch?v=yFxlInDNb1c&t=709s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Interior",
+  "ignition and screen",
+  "engine turns freely",
+  "valves looked straight"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "Russian-language video. The outer panels that were damaged are not listed by name, and the body and paint work is shown without speech.",
+ "channel": "190MPH",
+ "videos": [
+  {
+   "part": 3,
+   "title": "BMW 230i — ФИНАЛ», или как второе — яркий комикс с огромным «ИЗ УТОПЛЕННИКА В ИДЕАЛ",
+   "url": "https://www.youtube.com/watch?v=yFxlInDNb1c",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

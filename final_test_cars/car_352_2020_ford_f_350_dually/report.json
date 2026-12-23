@@ -1,0 +1,332 @@
+{
+ "car_id": "car_352",
+ "set": "training",
+ "car_type": "pickup",
+ "severity": "heavy",
+ "severity_basis": "19 parts replaced, structural, airbags, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2020 Ford F-350 dually",
+ "model_year": 2020,
+ "market": "US",
+ "vin": "1FT8W3DT9LEE96737",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "39121345",
+  "sale_date": "2024-05-14",
+  "location": "Spokane",
+  "title_type": "Bill of sale (WA)",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1FT8W3DT9LEE96737",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/0-39121345/2020-Ford-F-350-1FT8W3DT9LEE96737",
+  "other_listings": "same lot also offered 2024-05-07",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAA",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front",
+  "one side"
+ ],
+ "airbags": "steering wheel airbag deployed",
+ "runs_and_drives_on_arrival": "no",
+ "mileage": "59,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Heavy front hit with one front wheel torn off. The frame, front cradle, front axle and half shaft were bent and replaced. The engine had moved, broken a mount, punched a hole in its own front cover and cracked the oil pan. The brake module was torn off.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front, one side",
+   "damage": "destroyed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:49",
+   "evidence_url": "https://www.youtube.com/watch?v=OwMbTSP8iu0&t=346s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front wheel",
+   "position": "front, one side",
+   "damage": "torn off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:46",
+   "evidence_url": "https://www.youtube.com/watch?v=OwMbTSP8iu0&t=343s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "1:14",
+   "evidence_url": "https://www.youtube.com/watch?v=n0KJkaIFszc&t=71s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front door",
+   "position": "one side",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "1:14",
+   "evidence_url": "https://www.youtube.com/watch?v=n0KJkaIFszc&t=71s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "15:07",
+   "evidence_url": "https://www.youtube.com/watch?v=o2qGS5f-woQ&t=904s"
+  },
+  {
+   "where": "external_visible",
+   "part": "grille and headlights",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 6,
+   "timestamp": "7:05",
+   "evidence_url": "https://www.youtube.com/watch?v=4a2t7zCsuNc&t=422s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "14:41",
+   "evidence_url": "https://www.youtube.com/watch?v=q4syCYYnd_8&t=878s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear window",
+   "position": "rear",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:04",
+   "evidence_url": "https://www.youtube.com/watch?v=OwMbTSP8iu0&t=361s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "steering wheel airbag",
+   "position": "steering wheel",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:18",
+   "evidence_url": "https://www.youtube.com/watch?v=OwMbTSP8iu0&t=615s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "front",
+   "damage": "fired",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 6,
+   "timestamp": "15:58",
+   "evidence_url": "https://www.youtube.com/watch?v=4a2t7zCsuNc&t=955s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "steering column sensor",
+   "position": "steering column",
+   "damage": "collapsed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 7,
+   "timestamp": "11:33",
+   "evidence_url": "https://www.youtube.com/watch?v=fsgDzNzoX5Y&t=690s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "frame",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "6:37",
+   "evidence_url": "https://www.youtube.com/watch?v=o2qGS5f-woQ&t=394s"
+  },
+  {
+   "where": "hidden",
+   "part": "front cradle",
+   "position": "front",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "6:45",
+   "evidence_url": "https://www.youtube.com/watch?v=o2qGS5f-woQ&t=402s"
+  },
+  {
+   "where": "hidden",
+   "part": "motor mount",
+   "position": "engine",
+   "damage": "bolts broken off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "1:17",
+   "evidence_url": "https://www.youtube.com/watch?v=o2qGS5f-woQ&t=74s"
+  },
+  {
+   "where": "hidden",
+   "part": "engine front cover",
+   "position": "engine",
+   "damage": "hole punched through",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "9:24",
+   "evidence_url": "https://www.youtube.com/watch?v=o2qGS5f-woQ&t=561s"
+  },
+  {
+   "where": "hidden",
+   "part": "oil pan",
+   "position": "engine",
+   "damage": "cracks and a hole",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 6,
+   "timestamp": "9:17",
+   "evidence_url": "https://www.youtube.com/watch?v=4a2t7zCsuNc&t=554s"
+  },
+  {
+   "where": "hidden",
+   "part": "front half shaft",
+   "position": "front, one side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "3:47",
+   "evidence_url": "https://www.youtube.com/watch?v=n0KJkaIFszc&t=224s"
+  },
+  {
+   "where": "hidden",
+   "part": "front axle",
+   "position": "front",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "4:03",
+   "evidence_url": "https://www.youtube.com/watch?v=n0KJkaIFszc&t=240s"
+  },
+  {
+   "where": "hidden",
+   "part": "abs module",
+   "position": "engine bay",
+   "damage": "torn off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "3:44",
+   "evidence_url": "https://www.youtube.com/watch?v=q4syCYYnd_8&t=221s"
+  },
+  {
+   "where": "hidden",
+   "part": "wiring harness",
+   "position": "front",
+   "damage": "pinched, wires broken",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "4:46",
+   "evidence_url": "https://www.youtube.com/watch?v=q4syCYYnd_8&t=283s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Cab structure",
+  "engine housing",
+  "rear end"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The hole in the front cover, the cracked oil pan and the broken brake module were found one by one while moving parts to the new frame. Part 3 of the series shows a different F-350 and is not used here.",
+ "channel": "SalvageBoiz",
+ "videos": [
+  {
+   "part": 1,
+   "title": "2020 FORD F350 DUALLY AUCTION REBUILD PART 1",
+   "url": "https://www.youtube.com/watch?v=OwMbTSP8iu0",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Rebuilding A Wrecked 2020 Ford F350 Dually Part 2!!!",
+   "url": "https://www.youtube.com/watch?v=o2qGS5f-woQ",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "Rebuilding A 2020 Ford F350 From Copart Part 3!!!",
+   "url": "https://www.youtube.com/watch?v=n0KJkaIFszc",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "Rebuilding a auction Ford F350 (part 4)",
+   "url": "https://www.youtube.com/watch?v=q4syCYYnd_8",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "Ford F350 IAA REBUILD (part 5)",
+   "url": "https://www.youtube.com/watch?v=4a2t7zCsuNc",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "IAA Rebuild COMPLETE Ford F350 (part 6)",
+   "url": "https://www.youtube.com/watch?v=fsgDzNzoX5Y",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

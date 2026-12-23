@@ -1,0 +1,153 @@
+{
+ "car_id": "car_126",
+ "set": "test",
+ "car_type": "SUV/van",
+ "severity": "moderate",
+ "severity_basis": "7 parts replaced",
+ "loss_group": "collision/other",
+ "vehicle": "2019 Jeep Wrangler JLU",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "1C4HJXEGXKW604704",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "55497081",
+  "sale_date": null,
+  "location": null,
+  "title_type": null,
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1C4HJXEGXKW604704",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/1-55497081/2019-Jeep-Wrangler-1C4HJXEGXKW604704. The lookup site has no record of this lot, so the date, yard and title are not filled in.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/55497081",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front corner"
+ ],
+ "airbags": "unknown",
+ "runs_and_drives_on_arrival": "yes, but the wheel leaned and it was hard to drive",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Front wheel hit hard enough to push the tire back into the frame. Outside it needed a fender and bumper; underneath, the steering knuckle, ball joints and several suspension parts were bent.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "outer fender",
+   "position": "front, one side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:09",
+   "evidence_url": "https://www.youtube.com/watch?v=WCyWmoYTDW4&t=66s"
+  },
+  {
+   "where": "external_visible",
+   "part": "inner fender",
+   "position": "front, one side",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:14",
+   "evidence_url": "https://www.youtube.com/watch?v=WCyWmoYTDW4&t=371s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:21",
+   "evidence_url": "https://www.youtube.com/watch?v=WCyWmoYTDW4&t=618s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "steering knuckle",
+   "position": "front, one side",
+   "damage": "torn up",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:56",
+   "evidence_url": "https://www.youtube.com/watch?v=WCyWmoYTDW4&t=653s"
+  },
+  {
+   "where": "hidden",
+   "part": "ball joints",
+   "position": "front, one side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:07",
+   "evidence_url": "https://www.youtube.com/watch?v=WCyWmoYTDW4&t=604s"
+  },
+  {
+   "where": "hidden",
+   "part": "upper ball joint seat",
+   "position": "front, one side",
+   "damage": "hole enlarged by the hit",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:15",
+   "evidence_url": "https://www.youtube.com/watch?v=WCyWmoYTDW4&t=612s"
+  },
+  {
+   "where": "hidden",
+   "part": "front suspension parts",
+   "position": "front, one side",
+   "damage": "several replaced, not named",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:48",
+   "evidence_url": "https://www.youtube.com/watch?v=WCyWmoYTDW4&t=585s"
+  },
+  {
+   "where": "hidden",
+   "part": "small bracket behind the fender",
+   "position": "front, one side",
+   "damage": "slightly bent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:21",
+   "evidence_url": "https://www.youtube.com/watch?v=WCyWmoYTDW4&t=378s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Front axle tube looked straight"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The body panel swap is by the owner; the suspension was done by a mechanic and the replaced parts are pointed at, not all named.",
+ "channel": "Joe Burns and Classic Cars",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Salvage Copart 2019 Jeep JLU Wrangler Restored",
+   "url": "https://www.youtube.com/watch?v=WCyWmoYTDW4",
+   "captions": true
+  }
+ ]
+}

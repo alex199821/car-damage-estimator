@@ -1,0 +1,168 @@
+{
+ "car_id": "car_355b",
+ "set": "test",
+ "car_type": "sedan/hatch",
+ "severity": "moderate",
+ "severity_basis": "6 parts replaced, structural",
+ "loss_group": "collision/other",
+ "vehicle": "2021 Tesla Model 3 Performance",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "5YJ3E1EC9MF076248",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "32524197",
+  "sale_date": "2022-06-06",
+  "location": "San Diego",
+  "title_type": "Salvage certificate",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=5YJ3E1EC9MF076248",
+  "why": "White Performance with a right front hit; 4,900 to 5,700 miles, as in the video.",
+  "other_listings": null,
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI",
+ "listed_damage": null,
+ "loss_type": "collision (dashcam: hit a blown tire on the road and was struck on the side)",
+ "impact_zones": [
+  "front passenger side"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "5,000",
+ "coverage": "first_look",
+ "read": "full transcript",
+ "summary": "A different Tesla from the one in parts 1 to 3. Side damage to two doors, the fender and the rocker; the trunk lid had been swapped for one from another car before the sale. The repair is not shown.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front fender",
+   "position": "right",
+   "damage": "missing, removed at the body shop before the sale",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "2:01",
+   "evidence_url": "https://www.youtube.com/watch?v=egjdQjd7Pag&t=118s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front and rear doors",
+   "position": "right",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "1:59",
+   "evidence_url": "https://www.youtube.com/watch?v=egjdQjd7Pag&t=116s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rocker panel",
+   "position": "right",
+   "damage": "damaged",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "2:11",
+   "evidence_url": "https://www.youtube.com/watch?v=egjdQjd7Pag&t=128s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "small crack",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "2:45",
+   "evidence_url": "https://www.youtube.com/watch?v=egjdQjd7Pag&t=162s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front lip",
+   "position": "front",
+   "damage": "damaged by the tire on the road",
+   "action": "unknown",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "13:59",
+   "evidence_url": "https://www.youtube.com/watch?v=egjdQjd7Pag&t=836s"
+  },
+  {
+   "where": "external_visible",
+   "part": "trunk lid",
+   "position": "rear",
+   "damage": "swapped for a wrong-year lid that does not fit, spoiler and badge gone",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "1:34",
+   "evidence_url": "https://www.youtube.com/watch?v=egjdQjd7Pag&t=91s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "door panel",
+   "position": "right",
+   "damage": "pushed out from underneath",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "5:20",
+   "evidence_url": "https://www.youtube.com/watch?v=egjdQjd7Pag&t=317s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "window regulator",
+   "position": "door on the undamaged side",
+   "damage": "cut in half before the sale",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "1:04",
+   "evidence_url": "https://www.youtube.com/watch?v=egjdQjd7Pag&t=61s"
+  },
+  {
+   "where": "hidden",
+   "part": "door latch actuator",
+   "position": "door on the undamaged side",
+   "damage": "noisy, not working properly",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "1:09",
+   "evidence_url": "https://www.youtube.com/watch?v=egjdQjd7Pag&t=66s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Headlight",
+  "suspension",
+  "interior apart from the door panel"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": null,
+ "channel": "SimplyBuiltOne",
+ "videos": [
+  {
+   "part": 4,
+   "title": "Rebuilding A Wrecked 2021 Tesla Model 3 Performance From IAAI (Footage found of Accident)",
+   "url": "https://www.youtube.com/watch?v=egjdQjd7Pag",
+   "captions": true
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "car_id": "car_154",
+ "set": "training",
+ "car_type": "sports/performance",
+ "severity": "moderate",
+ "severity_basis": "8 parts replaced, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2020 Porsche 911 Carrera S",
+ "model_year": 2020,
+ "market": "US",
+ "vin": "WP0AB2A91LS228041",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "32721501",
+  "sale_date": "2022-08-10",
+  "location": "North Hollywood",
+  "title_type": "Salvage certificate (CA)",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=WP0AB2A91LS228041",
+  "why": "the video goes to the IAAI North Hollywood yard to get it; dark blue car (listed as black) with a front-right hit; 10,759 miles (video: 10,000)",
+  "other_listings": null,
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "auction (house not named in the passages)",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front right"
+ ],
+ "airbags": "driver airbag deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "10,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Front hit. Hood, bumper, fender, hood hinges and the right side radiator were replaced, and the aluminum front body panel was pulled straight on a frame machine. Both seat belts locked. Little other damage.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "3:57",
+   "evidence_url": "https://www.youtube.com/watch?v=ZwhkJGKeEsY&t=234s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "5:04",
+   "evidence_url": "https://www.youtube.com/watch?v=ZwhkJGKeEsY&t=301s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front right",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "3:57",
+   "evidence_url": "https://www.youtube.com/watch?v=ZwhkJGKeEsY&t=234s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "cracked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "9:30",
+   "evidence_url": "https://www.youtube.com/watch?v=GVV8qSQ0Yto&t=567s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "driver airbag",
+   "position": "steering wheel",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:22",
+   "evidence_url": "https://www.youtube.com/watch?v=cgw068wuGoA&t=79s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "front, both sides",
+   "damage": "locked",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "1:29",
+   "evidence_url": "https://www.youtube.com/watch?v=ZwhkJGKeEsY&t=86s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "radiator",
+   "position": "front right",
+   "damage": "leaking",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:07",
+   "evidence_url": "https://www.youtube.com/watch?v=cgw068wuGoA&t=664s"
+  },
+  {
+   "where": "hidden",
+   "part": "front crash bar",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "3:59",
+   "evidence_url": "https://www.youtube.com/watch?v=ZwhkJGKeEsY&t=236s"
+  },
+  {
+   "where": "hidden",
+   "part": "front body panel",
+   "position": "front",
+   "damage": "pushed in",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "4:40",
+   "evidence_url": "https://www.youtube.com/watch?v=ZwhkJGKeEsY&t=277s"
+  },
+  {
+   "where": "hidden",
+   "part": "hood hinges",
+   "position": "front, both sides",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "12:52",
+   "evidence_url": "https://www.youtube.com/watch?v=ZwhkJGKeEsY&t=769s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Headlights",
+  "left radiator",
+  "dashboard airbag",
+  "seats",
+  "wheels"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "An insurer had already paid out 137,000 USD for the car.",
+ "channel": "LNC Motorsport",
+ "videos": [
+  {
+   "part": 1,
+   "title": "We Bought A Extremely Dirty 2020 Porsche Carrera S, First Wash In Years, Front End Damage Part #1",
+   "url": "https://www.youtube.com/watch?v=cgw068wuGoA",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Rebuilding A Wrecked 992 Porsche Carrera S Part #2",
+   "url": "https://www.youtube.com/watch?v=ZwhkJGKeEsY",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "Rebuilding A Wrecked 992 Porsche Carrera S Part #3",
+   "url": "https://www.youtube.com/watch?v=GVV8qSQ0Yto",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "REBUILDING A CHEAP CRASHED 2020 PORSCHE CARRERA S￼ IN 12 MINUTES",
+   "url": "https://www.youtube.com/watch?v=6oP8bY9DlU0",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

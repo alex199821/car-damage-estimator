@@ -1,0 +1,265 @@
+{
+ "car_id": "car_246",
+ "set": "training",
+ "car_type": "sports/performance",
+ "severity": "heavy",
+ "severity_basis": "8 parts replaced, structural",
+ "loss_group": "theft",
+ "vehicle": "2021 BMW M550i xDrive",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "WBA13BK01MCG56622",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "42333431",
+  "sale_date": "2026-03-23",
+  "location": "Dream Rides",
+  "title_type": "Non-Repairable",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=WBA13BK01MCG56622",
+  "why": "VIN given by the owner, with the bid.cars listing they checked (IAAI lot 42333431). Blue 2021 M550i xDrive, which fits the dark blue rebuilt car; 22,897 miles; sold 2026-03-23, about 3 months before the first video (2026-07-04). Not one of the two Long Island cars found earlier (WBA13BK09MCF03910, WBA13BK01MCF31295). The listing title is Non-Repairable",
+  "other_listings": "same lot also offered 2026-03-16",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI",
+ "listed_damage": "run and drive (it did not)",
+ "loss_type": "theft recovery",
+ "impact_zones": [
+  "all around"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "no",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Stolen and recovered car with dents and holes all around, a hood of the wrong color and a broken windshield. It would not start because a wire under the rear seat had shorted. Water had come in through the trunk seal.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:12",
+   "evidence_url": "https://www.youtube.com/watch?v=Y3BwhHxGwIM&t=69s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front door",
+   "position": "left",
+   "damage": "large dent, holes",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:25",
+   "evidence_url": "https://www.youtube.com/watch?v=Y3BwhHxGwIM&t=502s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear door",
+   "position": "right",
+   "damage": "hole that looks like a bullet hole",
+   "action": "repair",
+   "cause": "vandalism",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "10:04",
+   "evidence_url": "https://www.youtube.com/watch?v=Y3BwhHxGwIM&t=601s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front right",
+   "damage": "dent and paint chip",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:07",
+   "evidence_url": "https://www.youtube.com/watch?v=Y3BwhHxGwIM&t=604s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "deep scratches",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:14",
+   "evidence_url": "https://www.youtube.com/watch?v=Y3BwhHxGwIM&t=611s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "different color, from another car",
+   "action": "repaint",
+   "cause": "prior_repair",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:19",
+   "evidence_url": "https://www.youtube.com/watch?v=Y3BwhHxGwIM&t=616s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rocker panel",
+   "position": "one side",
+   "damage": "damaged",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:20",
+   "evidence_url": "https://www.youtube.com/watch?v=Y3BwhHxGwIM&t=797s"
+  },
+  {
+   "where": "external_visible",
+   "part": "grille",
+   "position": "front",
+   "damage": "missing or broken",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:38",
+   "evidence_url": "https://www.youtube.com/watch?v=Y3BwhHxGwIM&t=815s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "center display",
+   "position": "dashboard",
+   "damage": "not working",
+   "action": "repair",
+   "cause": "flood",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "8:48",
+   "evidence_url": "https://www.youtube.com/watch?v=Y3BwhHxGwIM&t=525s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "power wiring",
+   "position": "under the rear seat",
+   "damage": "shorted, fuel pump gets no power",
+   "action": "repair",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:16",
+   "evidence_url": "https://www.youtube.com/watch?v=Y3BwhHxGwIM&t=553s"
+  },
+  {
+   "where": "hidden",
+   "part": "trunk seal",
+   "position": "rear",
+   "damage": "not seated, water inside",
+   "action": "refit",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:22",
+   "evidence_url": "https://www.youtube.com/watch?v=Y3BwhHxGwIM&t=319s"
+  },
+  {
+   "where": "hidden",
+   "part": "front camera",
+   "position": "behind the grille",
+   "damage": "broken off and dragged",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "23:55",
+   "evidence_url": "https://www.youtube.com/watch?v=Y3BwhHxGwIM&t=1432s"
+  },
+  {
+   "where": "hidden",
+   "part": "front lower control arms",
+   "position": "front, both sides",
+   "damage": "bent, probably by a forklift",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "15:29",
+   "evidence_url": "https://www.youtube.com/watch?v=Y3BwhHxGwIM&t=926s"
+  },
+  {
+   "where": "hidden",
+   "part": "front brake pads and rotors",
+   "position": "front",
+   "damage": "worn out",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "15:43",
+   "evidence_url": "https://www.youtube.com/watch?v=Y3BwhHxGwIM&t=940s"
+  },
+  {
+   "where": "hidden",
+   "part": "splash shield",
+   "position": "front underside",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "15:50",
+   "evidence_url": "https://www.youtube.com/watch?v=Y3BwhHxGwIM&t=947s"
+  },
+  {
+   "where": "hidden",
+   "part": "telematics module",
+   "position": "body",
+   "damage": "torn out by the thieves",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "31:30",
+   "evidence_url": "https://www.youtube.com/watch?v=Y3BwhHxGwIM&t=1887s"
+  },
+  {
+   "where": "hidden",
+   "part": "parking sensors",
+   "position": "rear",
+   "damage": "error when reversing",
+   "action": "unknown",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:56",
+   "evidence_url": "https://www.youtube.com/watch?v=Y3BwhHxGwIM&t=473s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Engine and transmission engage forward and reverse"
+ ],
+ "costs": {
+  "purchase": 18000.0
+ },
+ "costs_currency": "USD",
+ "notes": "The front camera was hanging behind the grille and was dragged on the road.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2021 BMW M550i XDRIVE From IAAI For Just $18,000!",
+   "url": "https://www.youtube.com/watch?v=Y3BwhHxGwIM",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

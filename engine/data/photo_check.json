@@ -1,0 +1,77 @@
+{
+  "about": "Damage the AI named that report.json does not list, checked by eye against the auction photos on 2026-12-22 (Claude, from reduced photo sheets). real: visible in the photos, or the report has it under another name. wrong: the photos show it is no damage. Everything not listed here cannot be settled from the photos. report.json stays as it is.",
+  "car_003": {
+    "real": [
+      "seats"
+    ]
+  },
+  "car_007": {
+    "real": [
+      "front crash bar",
+      "seats"
+    ]
+  },
+  "car_118": {
+    "real": [
+      "rear body panel"
+    ],
+    "wrong": [
+      "doors"
+    ]
+  },
+  "car_176": {
+    "real": [
+      "hood",
+      "headlights",
+      "trim"
+    ]
+  },
+  "car_188": {
+    "real": [
+      "liners and shields",
+      "seats"
+    ]
+  },
+  "car_197": {
+    "real": [
+      "liners and shields"
+    ]
+  },
+  "car_253": {
+    "real": [
+      "driver aids",
+      "rear bumper",
+      "trim"
+    ]
+  },
+  "car_262": {
+    "real": [
+      "right rear trailing arm"
+    ]
+  },
+  "car_273": {
+    "wrong": [
+      "doors"
+    ]
+  },
+  "car_274": {
+    "real": [
+      "frame",
+      "headliner",
+      "liners and shields",
+      "mirrors",
+      "seats",
+      "wiring"
+    ],
+    "wrong": [
+      "instrument cluster"
+    ]
+  },
+  "car_355": {
+    "real": [
+      "liners and shields",
+      "rear body panel",
+      "wiring"
+    ]
+  }
+}

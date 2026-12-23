@@ -1,0 +1,266 @@
+{
+ "car_id": "car_283",
+ "set": "test",
+ "car_type": "pickup",
+ "severity": "heavy",
+ "severity_basis": "12 parts replaced",
+ "loss_group": "collision/other",
+ "vehicle": "2019 Ford F-150 XL",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "1FTMF1CB9KKD86833",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "38729161",
+  "sale_date": "2024-04-22",
+  "location": "Chattanooga",
+  "title_type": "Tennessee salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1FTMF1CB9KKD86833",
+  "why": "Black regular-cab XL with a front hit; about 111,000 miles; sold 9 days before the first video.",
+  "other_listings": null,
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front left"
+ ],
+ "airbags": "not mentioned",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "111,000",
+ "coverage": "full",
+ "read": "full transcript",
+ "summary": "Front-end hit that pushed the radiator pack toward the engine, plus a hit-and-run on the way home that damaged the driver's door and bed side after the auction. The main frame rails were straight; one bolted and welded front section had to be cut off and replaced.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "buckled",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "9:48",
+   "evidence_url": "https://www.youtube.com/watch?v=FUX7ZmUTDuk&t=585s"
+  },
+  {
+   "where": "external_visible",
+   "part": "grille",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:34",
+   "evidence_url": "https://www.youtube.com/watch?v=ThFKi70_ztk&t=271s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlight mounting pieces",
+   "position": "left",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "0:16",
+   "evidence_url": "https://www.youtube.com/watch?v=FUX7ZmUTDuk&t=13s"
+  },
+  {
+   "where": "external_visible",
+   "part": "door",
+   "position": "right",
+   "damage": "dent",
+   "action": "none",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:43",
+   "evidence_url": "https://www.youtube.com/watch?v=ThFKi70_ztk&t=40s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front door",
+   "position": "left",
+   "damage": "kinked along the edge by a hit-and-run after the auction",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "0:31",
+   "evidence_url": "https://www.youtube.com/watch?v=eu_fi-cATYw&t=28s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear side panel",
+   "position": "left",
+   "damage": "dented by the same hit-and-run",
+   "action": "repair",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:55",
+   "evidence_url": "https://www.youtube.com/watch?v=ThFKi70_ztk&t=592s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "cabin",
+   "position": "whole",
+   "damage": "very dirty, full of junk",
+   "action": "clean",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:53",
+   "evidence_url": "https://www.youtube.com/watch?v=ThFKi70_ztk&t=50s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "a/c condenser",
+   "position": "front",
+   "damage": "punctured",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:50",
+   "evidence_url": "https://www.youtube.com/watch?v=ThFKi70_ztk&t=287s"
+  },
+  {
+   "where": "hidden",
+   "part": "cooler lines",
+   "position": "front",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:20",
+   "evidence_url": "https://www.youtube.com/watch?v=ThFKi70_ztk&t=377s"
+  },
+  {
+   "where": "hidden",
+   "part": "cooling fan",
+   "position": "front, one of two",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:52",
+   "evidence_url": "https://www.youtube.com/watch?v=ThFKi70_ztk&t=469s"
+  },
+  {
+   "where": "hidden",
+   "part": "front structure where the fender mounts",
+   "position": "front left",
+   "damage": "kinked section",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:29",
+   "evidence_url": "https://www.youtube.com/watch?v=ThFKi70_ztk&t=326s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator support",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "0:20",
+   "evidence_url": "https://www.youtube.com/watch?v=Q2zeUB5EtlI&t=17s"
+  },
+  {
+   "where": "hidden",
+   "part": "air shutter assembly",
+   "position": "front",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "0:13",
+   "evidence_url": "https://www.youtube.com/watch?v=eu_fi-cATYw&t=10s"
+  },
+  {
+   "where": "hidden",
+   "part": "air filter housing",
+   "position": "engine bay",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 3,
+   "timestamp": "0:14",
+   "evidence_url": "https://www.youtube.com/watch?v=Q2zeUB5EtlI&t=11s"
+  },
+  {
+   "where": "hidden",
+   "part": "air filter",
+   "position": "engine bay",
+   "damage": "bird's nest inside",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:40",
+   "evidence_url": "https://www.youtube.com/watch?v=ThFKi70_ztk&t=337s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Main frame rails",
+  "front bumper (scratch only)",
+  "motor mounts",
+  "engine",
+  "no warning lights"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "Part 2 has no captions. The door and rear side damage happened after the auction, so it will not show in the auction photos.",
+ "channel": "Romanovich Auto Surgeon",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Rebuilding a 2019 F-150 From IAA Auction Part 1",
+   "url": "https://www.youtube.com/watch?v=ThFKi70_ztk",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Rebuilding a 2019 F-150 From IAA Auction Part 2",
+   "url": "https://www.youtube.com/watch?v=igW4TNT1uF0",
+   "captions": false
+  },
+  {
+   "part": 3,
+   "title": "Rebuilding a 2019 F-150 From IAA Auction Part 3",
+   "url": "https://www.youtube.com/watch?v=Q2zeUB5EtlI",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "Rebuilding a 2019 F-150 From IAA Auction Part 4",
+   "url": "https://www.youtube.com/watch?v=eu_fi-cATYw",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "Rebuilding a 2019 F-150 From IAA Auction Part 5",
+   "url": "https://www.youtube.com/watch?v=FUX7ZmUTDuk",
+   "captions": true
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "car_id": "car_239",
+ "set": "training",
+ "car_type": "sports/performance",
+ "severity": "moderate",
+ "severity_basis": "7 parts replaced, structural",
+ "loss_group": "flood",
+ "vehicle": "2020 Dodge Charger Scat Pack",
+ "model_year": 2020,
+ "market": "US",
+ "vin": "2C3CDXGJ2LH216199",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "55785805",
+  "sale_date": "2025-07-30",
+  "location": "LA - New Orleans",
+  "title_type": "Louisiana certificate of destruction",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=2C3CDXGJ2LH216199",
+  "why": "Same orange Scat Pack widebody as in the thumbnail; the only 2020 Charger from Louisiana with 12,000 to 17,500 miles (video: 13,000 to 16,000).",
+  "other_listings": "Copart lot 57183670, 2021-03-29 (an earlier wreck)",
+  "copart_lot_url": "https://www.copart.com/lot/55785805",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": "run and drive; water damage",
+ "loss_type": "flood",
+ "impact_zones": [
+  "water up to the floor"
+ ],
+ "airbags": "not deployed; seat belt buckles fired",
+ "runs_and_drives_on_arrival": "no, starter failed",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Light flood: water reached the floor hump and seat rails, not the dashboard. The damage was electrical: starter, seat motors, seat belt buckles and airbag module. Paint work also uncovered an earlier badly filled roof and a cracked bumper.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "large crack",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:29",
+   "evidence_url": "https://www.youtube.com/watch?v=kcKI2OGyNFo&t=446s"
+  },
+  {
+   "where": "external_visible",
+   "part": "roof",
+   "position": "roof",
+   "damage": "old body filler under a wrap",
+   "action": "repair",
+   "cause": "prior_repair",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:25",
+   "evidence_url": "https://www.youtube.com/watch?v=kcKI2OGyNFo&t=562s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear tires",
+   "position": "rear",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:39",
+   "evidence_url": "https://www.youtube.com/watch?v=kcKI2OGyNFo&t=216s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "seat rails and motors",
+   "position": "front",
+   "damage": "rusted, seats would not move",
+   "action": "replace",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:50",
+   "evidence_url": "https://www.youtube.com/watch?v=kcKI2OGyNFo&t=287s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belt buckle",
+   "position": "front right",
+   "damage": "fired",
+   "action": "replace",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:46",
+   "evidence_url": "https://www.youtube.com/watch?v=kcKI2OGyNFo&t=823s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belt buckle",
+   "position": "front left",
+   "damage": "fired",
+   "action": "replace",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "16:38",
+   "evidence_url": "https://www.youtube.com/watch?v=kcKI2OGyNFo&t=995s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "starter",
+   "position": "engine",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:10",
+   "evidence_url": "https://www.youtube.com/watch?v=kcKI2OGyNFo&t=187s"
+  },
+  {
+   "where": "hidden",
+   "part": "airbag control module",
+   "position": "under the dashboard",
+   "damage": "internal fault",
+   "action": "replace",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:35",
+   "evidence_url": "https://www.youtube.com/watch?v=kcKI2OGyNFo&t=392s"
+  },
+  {
+   "where": "hidden",
+   "part": "washer pump",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:01",
+   "evidence_url": "https://www.youtube.com/watch?v=kcKI2OGyNFo&t=358s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Under the dashboard",
+  "engine",
+  "wiring under the seat"
+ ],
+ "costs": {
+  "purchase": 17000.0
+ },
+ "costs_currency": "USD",
+ "notes": "The roof had been filled and then covered with a wrap before the auction.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2020 Dodge Charger SCATPACK From Copart for $17,000!",
+   "url": "https://www.youtube.com/watch?v=kcKI2OGyNFo",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

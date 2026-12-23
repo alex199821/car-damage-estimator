@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+# Auction photos and listings belong to the auctions: never publish
+data/*
+!data/cars/
+data/cars/*
+!data/cars/_template
+# Our own small result files, no photos or listings in them: the code reads them
+!data/behind_wheel.json
+!data/damage_patterns.json
+!data/damage_patterns_44_cars.json
+!data/photo_check.json
+!data/removed_report_parts.json

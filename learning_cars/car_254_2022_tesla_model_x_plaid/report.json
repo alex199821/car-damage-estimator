@@ -1,0 +1,230 @@
+{
+ "car_id": "car_254",
+ "set": "test",
+ "car_type": "SUV/van",
+ "severity": "moderate",
+ "severity_basis": "10 parts replaced",
+ "loss_group": "hail",
+ "vehicle": "2022 Tesla Model X Plaid",
+ "model_year": 2022,
+ "market": "US",
+ "vin": "7SAXCBE67NF332253",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "54498356",
+  "sale_date": "2026-07-21",
+  "location": "IL - Chicago North",
+  "title_type": "IL SC",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=7SAXCBE67NF332253",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/1-54498356/2022-Tesla-MODEL-X-7SAXCBE67NF332253",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/54498356",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": "rear end collision, salvage title",
+ "loss_type": "hail; low front hit",
+ "impact_zones": [
+  "hood",
+  "front underside"
+ ],
+ "airbags": "not mentioned",
+ "runs_and_drives_on_arrival": "no, battery dead and low coolant",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Listed as a rear collision, but the damage was hail on the hood plus a low front hit. The radiator support was broken on both sides, letting the radiator hang down. Parts taken off the rear were missing, including six parking sensors and their wiring.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "hail dents all over",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:53",
+   "evidence_url": "https://www.youtube.com/watch?v=HpbyMm_RLnA&t=110s",
+   "note": "hail"
+  },
+  {
+   "where": "external_visible",
+   "part": "fenders",
+   "position": "front, both sides",
+   "damage": "hail dents",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "38:06",
+   "evidence_url": "https://www.youtube.com/watch?v=HpbyMm_RLnA&t=2283s",
+   "note": "hail"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "dent",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "40:44",
+   "evidence_url": "https://www.youtube.com/watch?v=HpbyMm_RLnA&t=2441s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel opening trims",
+   "position": "both sides",
+   "damage": "taken off",
+   "action": "refit",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:34",
+   "evidence_url": "https://www.youtube.com/watch?v=HpbyMm_RLnA&t=91s"
+  },
+  {
+   "where": "external_visible",
+   "part": "falcon doors",
+   "position": "rear, both sides",
+   "damage": "paint marks from hitting the roof",
+   "action": "repaint",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "39:26",
+   "evidence_url": "https://www.youtube.com/watch?v=HpbyMm_RLnA&t=2363s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear trim, reflectors and panel",
+   "position": "rear",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "23:36",
+   "evidence_url": "https://www.youtube.com/watch?v=HpbyMm_RLnA&t=1413s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "radiator support",
+   "position": "front",
+   "damage": "broken on both sides",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "14:57",
+   "evidence_url": "https://www.youtube.com/watch?v=HpbyMm_RLnA&t=894s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator",
+   "position": "front",
+   "damage": "hanging, coolant lost",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "22:06",
+   "evidence_url": "https://www.youtube.com/watch?v=HpbyMm_RLnA&t=1323s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator fan and shroud",
+   "position": "front",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "15:04",
+   "evidence_url": "https://www.youtube.com/watch?v=HpbyMm_RLnA&t=901s"
+  },
+  {
+   "where": "hidden",
+   "part": "air pump bracket",
+   "position": "front",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "15:30",
+   "evidence_url": "https://www.youtube.com/watch?v=HpbyMm_RLnA&t=927s"
+  },
+  {
+   "where": "hidden",
+   "part": "front undertray",
+   "position": "front underside",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "22:28",
+   "evidence_url": "https://www.youtube.com/watch?v=HpbyMm_RLnA&t=1345s"
+  },
+  {
+   "where": "hidden",
+   "part": "parking sensors and wiring",
+   "position": "rear",
+   "damage": "six sensors and harness missing",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "23:17",
+   "evidence_url": "https://www.youtube.com/watch?v=HpbyMm_RLnA&t=1394s"
+  },
+  {
+   "where": "hidden",
+   "part": "brake line",
+   "position": "front left",
+   "damage": "hole",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "26:46",
+   "evidence_url": "https://www.youtube.com/watch?v=HpbyMm_RLnA&t=1603s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear camera",
+   "position": "rear",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "44:02",
+   "evidence_url": "https://www.youtube.com/watch?v=HpbyMm_RLnA&t=2639s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Rear beam and inner structure"
+ ],
+ "costs": {
+  "purchase": 25000.0
+ },
+ "costs_currency": "USD",
+ "notes": "A clear case of a wrong damage type in the listing. The rear parts had been taken off by someone before the sale.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2022 Tesla Model X PLAID From Copart For Just $25,000!",
+   "url": "https://www.youtube.com/watch?v=HpbyMm_RLnA",
+   "captions": true
+  }
+ ]
+}

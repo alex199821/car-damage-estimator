@@ -1,0 +1,172 @@
+{
+ "car_id": "car_241",
+ "set": "test",
+ "car_type": "sedan/hatch",
+ "severity": "moderate",
+ "severity_basis": "6 parts replaced",
+ "loss_group": "theft",
+ "vehicle": "2020 Infiniti Q50 Pure",
+ "model_year": 2020,
+ "market": "US",
+ "vin": "JN1EV7AR3LM254928",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "61452425",
+  "sale_date": "2025-07-17",
+  "location": "OH - Cleveland West",
+  "title_type": "OH ST",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=JN1EV7AR3LM254928",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/1-61452425/2020-Infiniti-Q50-JN1EV7AR3LM254928",
+  "other_listings": "Copart lot 98331435, 2026-01-16",
+  "copart_lot_url": "https://www.copart.com/lot/61452425",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": "no keys",
+ "loss_type": "theft, underbody hit",
+ "impact_zones": [
+  "underbody",
+  "sunroof"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "engine has a coolant and exhaust leak inside",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Broken sunroof and windshield and a missing mirror were visible. Underneath, something had bent the sway bar and torn the bottom off the oil pan. The engine then showed exhaust gas in the coolant.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "sunroof",
+   "position": "roof",
+   "damage": "smashed",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:05",
+   "evidence_url": "https://www.youtube.com/watch?v=1FjZz83b04w&t=2s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:29",
+   "evidence_url": "https://www.youtube.com/watch?v=1FjZz83b04w&t=86s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel liner",
+   "position": "front, one side",
+   "damage": "taken off, found in the back seat",
+   "action": "refit",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:50",
+   "evidence_url": "https://www.youtube.com/watch?v=1FjZz83b04w&t=107s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "inside mirror and rain sensor",
+   "position": "windshield",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:31",
+   "evidence_url": "https://www.youtube.com/watch?v=1FjZz83b04w&t=88s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "cabin",
+   "position": "whole",
+   "damage": "full of trash, no keys",
+   "action": "clean",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:06",
+   "evidence_url": "https://www.youtube.com/watch?v=1FjZz83b04w&t=63s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "lower oil pan",
+   "position": "engine",
+   "damage": "bottom torn off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:16",
+   "evidence_url": "https://www.youtube.com/watch?v=1FjZz83b04w&t=193s"
+  },
+  {
+   "where": "hidden",
+   "part": "front sway bar",
+   "position": "front",
+   "damage": "bent and rotated into the oil pan",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:51",
+   "evidence_url": "https://www.youtube.com/watch?v=1FjZz83b04w&t=288s"
+  },
+  {
+   "where": "hidden",
+   "part": "engine",
+   "position": "engine bay",
+   "damage": "exhaust gas in the coolant, head gasket suspected",
+   "action": "unknown",
+   "cause": "mechanical_failure",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:32",
+   "evidence_url": "https://www.youtube.com/watch?v=1FjZz83b04w&t=389s"
+  },
+  {
+   "where": "hidden",
+   "part": "brakes",
+   "position": "front and rear",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:21",
+   "evidence_url": "https://www.youtube.com/watch?v=1FjZz83b04w&t=558s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Front bumper",
+  "upper oil pan"
+ ],
+ "costs": {
+  "purchase_with_fees": 2679.0,
+  "labor": 950.0,
+  "parts": 1950.0
+ },
+ "costs_currency": "USD",
+ "notes": "The dealer decided a repaired engine was not worth it; the video does not say clearly how the engine problem was settled.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2020 Q50 PURE From Copart For $2,700!",
+   "url": "https://www.youtube.com/watch?v=1FjZz83b04w",
+   "captions": true
+  }
+ ]
+}

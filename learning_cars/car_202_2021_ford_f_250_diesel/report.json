@@ -1,0 +1,302 @@
+{
+ "car_id": "car_202",
+ "set": "test",
+ "car_type": "pickup",
+ "severity": "heavy",
+ "severity_basis": "14 parts replaced, structural, airbags, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2021 Ford F-250 diesel",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "1FT7W2BT5MEE16389",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "37006253",
+  "sale_date": "2023-02-14",
+  "location": null,
+  "title_type": "GA ST",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1FT7W2BT5MEE16389",
+  "why": "the video picks it up at Copart in Georgia; red 2021 F-250 with the 6.7 diesel, as in the thumbnail; 16,858 miles (video: 16,000); listing photo shows the front undamaged (the hit was at the rear); sold 4 days before the first video, which shows the pickup",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/37006253",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": "run and drive (driveshaft was torn off)",
+ "loss_type": "collision",
+ "impact_zones": [
+  "rear",
+  "one side"
+ ],
+ "airbags": "one curtain and one seat airbag deployed",
+ "runs_and_drives_on_arrival": "engine yes, not drivable by the rear axle",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Side and rear hit that tore the rear axle out of place. The bed, rear bumper, one rear door and a tail light were destroyed. Underneath, the axle, springs, driveshaft, brake hoses and the rear frame section were replaced.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "bed",
+   "position": "rear",
+   "damage": "crushed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "4:10",
+   "evidence_url": "https://www.youtube.com/watch?v=wqjK6RCsFz0&t=247s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear bumper",
+   "position": "rear",
+   "damage": "crushed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "0:57",
+   "evidence_url": "https://www.youtube.com/watch?v=wqjK6RCsFz0&t=54s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tail light",
+   "position": "rear, one side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:04",
+   "evidence_url": "https://www.youtube.com/watch?v=LSPk87J9Yyg&t=121s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear door",
+   "position": "one side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "3:37",
+   "evidence_url": "https://www.youtube.com/watch?v=0JaLPdmFkmg&t=214s"
+  },
+  {
+   "where": "external_visible",
+   "part": "side step",
+   "position": "one side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:13",
+   "evidence_url": "https://www.youtube.com/watch?v=LSPk87J9Yyg&t=130s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheels and tires",
+   "position": "rear",
+   "damage": "bent rim, flat",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "9:33",
+   "evidence_url": "https://www.youtube.com/watch?v=0JaLPdmFkmg&t=570s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear window",
+   "position": "rear",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "14:10",
+   "evidence_url": "https://www.youtube.com/watch?v=K6WGByk-ddE&t=847s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "curtain airbag",
+   "position": "one side",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:22",
+   "evidence_url": "https://www.youtube.com/watch?v=LSPk87J9Yyg&t=679s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat side airbag",
+   "position": "one front seat",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:22",
+   "evidence_url": "https://www.youtube.com/watch?v=LSPk87J9Yyg&t=679s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belt",
+   "position": "front",
+   "damage": "fired",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "0:15",
+   "evidence_url": "https://www.youtube.com/watch?v=K6WGByk-ddE&t=12s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "rear axle",
+   "position": "rear",
+   "damage": "torn out of place",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "16:03",
+   "evidence_url": "https://www.youtube.com/watch?v=0JaLPdmFkmg&t=960s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear leaf springs",
+   "position": "rear",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "16:04",
+   "evidence_url": "https://www.youtube.com/watch?v=0JaLPdmFkmg&t=961s"
+  },
+  {
+   "where": "hidden",
+   "part": "driveshaft",
+   "position": "underbody",
+   "damage": "torn off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:41",
+   "evidence_url": "https://www.youtube.com/watch?v=LSPk87J9Yyg&t=98s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear frame section",
+   "position": "rear",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "0:54",
+   "evidence_url": "https://www.youtube.com/watch?v=wqjK6RCsFz0&t=51s"
+  },
+  {
+   "where": "hidden",
+   "part": "brake hoses and abs wiring",
+   "position": "rear",
+   "damage": "torn",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "6:56",
+   "evidence_url": "https://www.youtube.com/watch?v=wqjK6RCsFz0&t=413s"
+  },
+  {
+   "where": "hidden",
+   "part": "airbag control module",
+   "position": "cabin",
+   "damage": "crash codes stored",
+   "action": "reset",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "0:13",
+   "evidence_url": "https://www.youtube.com/watch?v=K6WGByk-ddE&t=10s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Front end",
+  "engine",
+  "radiators",
+  "hood"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "Sold as run and drive although the driveshaft was lying in the bed.",
+ "channel": "Niko Brothers",
+ "videos": [
+  {
+   "part": 1,
+   "title": "WE BOUGHT A WRECKED F250 DIESEL SUPER DUTY FROM COPART",
+   "url": "https://www.youtube.com/watch?v=LSPk87J9Yyg",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "WRECKED SUPER DUTY F250 TEARDOWN HIDDEN DAMAGE FOUND",
+   "url": "https://www.youtube.com/watch?v=0JaLPdmFkmg",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "WRECKED F250 SUPERDUTY PULLING THE FRAME & WELDING WORK",
+   "url": "https://www.youtube.com/watch?v=wqjK6RCsFz0",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "WRECKED F250 SUPERDUTY BODY WORK & NEW DOOR",
+   "url": "https://www.youtube.com/watch?v=G_H-zUbcAYA",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "WRECKED F250 SUPERDUTY PAINTING THE BED TRIAL & ERROR",
+   "url": "https://www.youtube.com/watch?v=K6WGByk-ddE",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "WRECKED F250 SUPERDUTY CAB PAINTED &  BEDLINER SPRAYED",
+   "url": "https://www.youtube.com/watch?v=gyF6zcwq5mY",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "WRECKED F250 SUPERDUTY SWAPPING CLOTH FOR LEATHER SEATS",
+   "url": "https://www.youtube.com/watch?v=PHcbZu9lt0s",
+   "captions": true
+  },
+  {
+   "part": 8,
+   "title": "WRECKED 2021 F250 SUPERDUTY REVEALING THE TOTAL COST FINALE",
+   "url": "https://www.youtube.com/watch?v=wStcf_Zztjg",
+   "captions": true
+  },
+  {
+   "part": 9,
+   "title": "REBUILDING A WRECKED 2021 F250 SUPERDUTY IN 25 MINS",
+   "url": "https://www.youtube.com/watch?v=OlObFBF6sqw",
+   "captions": true
+  }
+ ]
+}

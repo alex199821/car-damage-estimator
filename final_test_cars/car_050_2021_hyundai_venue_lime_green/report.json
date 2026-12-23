@@ -1,0 +1,185 @@
+{
+ "car_id": "car_050",
+ "set": "training",
+ "car_type": "SUV/van",
+ "severity": "moderate",
+ "severity_basis": "9 parts replaced",
+ "loss_group": "collision/other",
+ "vehicle": "2021 Hyundai Venue (lime green)",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "KMHRB8A37MU114578",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "68014214",
+  "sale_date": "2024-09-11",
+  "location": "RENTAL VEHICLE SALE",
+  "title_type": "KY CT",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=KMHRB8A37MU114578",
+  "why": "lime green 2021 Venue, 78,140 mi (video: \"78,000 Mi\"), Copart rental vehicle sale with a clean title, as he says (a Hertz rental with a clean title), same green color as the thumbnail, the only green Venue near 78k sold Jun-Nov 2024. Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/68014214",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart rental vehicle sale (Hertz), clean title",
+ "listed_damage": "undercarriage",
+ "loss_type": "collision (curb or road debris)",
+ "impact_zones": [
+  "one side",
+  "front and rear wheels"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "78,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "A Hertz rental that ran over something large at speed. Hertz sold it with a clean title and no accidents on the Carfax. On that side both wheels and tires were destroyed. The front control arm, inner tie rod and sway bar end link were bent, and the outer tie rod was replaced to be safe. The front strut looked fine on the car but turned out to be bent. The strut tower and subframe are fine. Parts were used and new genuine Hyundai parts. After the repair the steering was straight with no alignment needed; only a brake light bulb was out. It cost about $10,000 bought, plus about $1,000 in parts.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "wheel",
+   "position": "front, damaged side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:57",
+   "evidence_url": "https://www.youtube.com/watch?v=iN-6Xix_RZE&t=54s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel",
+   "position": "rear, damaged side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:32",
+   "evidence_url": "https://www.youtube.com/watch?v=iN-6Xix_RZE&t=209s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tires",
+   "position": "damaged side",
+   "damage": "destroyed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:48",
+   "evidence_url": "https://www.youtube.com/watch?v=iN-6Xix_RZE&t=225s"
+  },
+  {
+   "where": "external_visible",
+   "part": "brake light bulb",
+   "position": "rear",
+   "damage": "burned out",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "28:13",
+   "evidence_url": "https://www.youtube.com/watch?v=iN-6Xix_RZE&t=1690s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "lower control arm",
+   "position": "front, damaged side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:01",
+   "evidence_url": "https://www.youtube.com/watch?v=iN-6Xix_RZE&t=238s"
+  },
+  {
+   "where": "hidden",
+   "part": "inner tie rod",
+   "position": "front, damaged side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "17:46",
+   "evidence_url": "https://www.youtube.com/watch?v=iN-6Xix_RZE&t=1063s"
+  },
+  {
+   "where": "hidden",
+   "part": "outer tie rod",
+   "position": "front, damaged side",
+   "damage": "possibly bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "17:47",
+   "evidence_url": "https://www.youtube.com/watch?v=iN-6Xix_RZE&t=1064s"
+  },
+  {
+   "where": "hidden",
+   "part": "sway bar end link",
+   "position": "front, damaged side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "17:23",
+   "evidence_url": "https://www.youtube.com/watch?v=iN-6Xix_RZE&t=1040s"
+  },
+  {
+   "where": "hidden",
+   "part": "strut",
+   "position": "front, damaged side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "22:05",
+   "evidence_url": "https://www.youtube.com/watch?v=iN-6Xix_RZE&t=1322s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Body",
+  "airbags",
+  "pretensioners",
+  "strut tower",
+  "subframe",
+  "engine"
+ ],
+ "costs": {
+  "purchase_with_fees": 10000.0,
+  "towing": 160.0,
+  "used_control_arm_vs_new": 300.0,
+  "wheels_each": 160.0,
+  "tires_each": 60.0,
+  "strut_assembly": 200.0
+ },
+ "costs_currency": "USD",
+ "notes": null,
+ "channel": "Auto Auction Rebuilds",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Rebuilding this Clean Title Wrecked 2021 Hyundai Venue For my Son (He Didn't Want it!)",
+   "url": "https://www.youtube.com/watch?v=iN-6Xix_RZE",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "My 2021 Hyundai Venue is FOR SALE at Copart Now + Surprise Car Reveal",
+   "url": "https://www.youtube.com/watch?v=qYN2MggoaIY",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

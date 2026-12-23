@@ -1,0 +1,172 @@
+{
+ "car_id": "car_269",
+ "set": "test",
+ "car_type": "sedan/hatch",
+ "severity": "light",
+ "severity_basis": "5 parts replaced",
+ "loss_group": "theft",
+ "vehicle": "2025 Honda Civic Sport",
+ "model_year": 2025,
+ "market": "US",
+ "vin": "2HGFE2F57SH572497",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "94083815",
+  "sale_date": "2026-03-13",
+  "location": "CA - Bakersfield",
+  "title_type": "California non-repairable",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=2HGFE2F57SH572497",
+  "why": "Black Civic Sport at the Bakersfield yard named in the video; 22,000 to 23,999 miles.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/94083815",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "theft recovery",
+ "impact_zones": [
+  "front",
+  "fender",
+  "rear"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "23,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Recovered theft car driven on flat tires. It needed wheels, tires, a windshield, grille and bumper pieces, a tail light and rear bumper work. The bent fender and rocker trim were straightened.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "smashed, VIN tag damaged",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:21",
+   "evidence_url": "https://www.youtube.com/watch?v=mjAI-m5jawI&t=78s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheels",
+   "position": "all or most",
+   "damage": "ruined by driving on flats",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:56",
+   "evidence_url": "https://www.youtube.com/watch?v=mjAI-m5jawI&t=53s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tires",
+   "position": "front and rear left",
+   "damage": "flat or damaged",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:54",
+   "evidence_url": "https://www.youtube.com/watch?v=mjAI-m5jawI&t=51s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front, one side",
+   "damage": "twisted by the loose tire",
+   "action": "repair",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:06",
+   "evidence_url": "https://www.youtube.com/watch?v=mjAI-m5jawI&t=63s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rocker trim",
+   "position": "one side",
+   "damage": "popped out",
+   "action": "refit",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:58",
+   "evidence_url": "https://www.youtube.com/watch?v=mjAI-m5jawI&t=415s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper and grille pieces",
+   "position": "front",
+   "damage": "forklift damage",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "3:39",
+   "evidence_url": "https://www.youtube.com/watch?v=mjAI-m5jawI&t=216s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear bumper cover",
+   "position": "rear",
+   "damage": "pushed in, gouges",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:19",
+   "evidence_url": "https://www.youtube.com/watch?v=mjAI-m5jawI&t=136s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tail light",
+   "position": "rear, one side",
+   "damage": "cracked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:51",
+   "evidence_url": "https://www.youtube.com/watch?v=mjAI-m5jawI&t=348s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "antenna plugs",
+   "position": "behind the radio",
+   "damage": "unplugged",
+   "action": "refit",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:04",
+   "evidence_url": "https://www.youtube.com/watch?v=mjAI-m5jawI&t=481s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Wheel liners",
+  "brakes",
+  "back seat",
+  "headliner"
+ ],
+ "costs": {
+  "total_cost": 15938.0
+ },
+ "costs_currency": "USD",
+ "notes": "The radio did not work because antenna plugs behind it had been pulled out.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2025 Honda Civic Sport From Copart For Just $11,000!",
+   "url": "https://www.youtube.com/watch?v=mjAI-m5jawI",
+   "captions": true
+  }
+ ]
+}

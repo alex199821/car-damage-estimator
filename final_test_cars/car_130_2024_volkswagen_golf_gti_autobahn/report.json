@@ -1,0 +1,242 @@
+{
+ "car_id": "car_130",
+ "set": "training",
+ "car_type": "sports/performance",
+ "severity": "heavy",
+ "severity_basis": "12 parts replaced, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2024 Volkswagen Golf GTI Autobahn",
+ "model_year": 2024,
+ "market": "US",
+ "vin": "WVWVA7CDXRW145065",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "43172077",
+  "sale_date": "2025-12-09",
+  "location": "Phoenix",
+  "title_type": "Salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=WVWVA7CDXRW145065",
+  "why": "the only blue 2024 GTI Autobahn with 18,000-26,000 miles at either auction in the months before the bid video; 21,374 miles (video: about 21,000); low front hit as in the thumbnail; the video says it is their first blue car. Yard not named in the video. Checked by the owner: correct.",
+  "other_listings": "IAAI lot 43172077 listed 2025-11-21 to 2025-12-09",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAA",
+ "listed_damage": "front collision; transmission damage",
+ "loss_type": "collision",
+ "impact_zones": [
+  "front",
+  "low",
+  "front wheels"
+ ],
+ "airbags": "not deployed; seat belts work",
+ "runs_and_drives_on_arrival": "not drivable, transmission damaged",
+ "mileage": "21,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Ran over something hard. The bumper, cooling pack, radiator support and transmission were damaged, and a control arm, steering part and wheel sensor wire broke. A last ABS fault came from a damaged wheel bearing found at the very end.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper",
+   "position": "front",
+   "damage": "every part broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "6:06",
+   "evidence_url": "https://www.youtube.com/watch?v=2g2E5s4s8U4&t=363s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "8:02",
+   "evidence_url": "https://www.youtube.com/watch?v=2g2E5s4s8U4&t=479s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "7:49",
+   "evidence_url": "https://www.youtube.com/watch?v=2g2E5s4s8U4&t=466s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front wheels",
+   "position": "front, both sides",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "3:28",
+   "evidence_url": "https://www.youtube.com/watch?v=SgaY3WQ2tg8&t=205s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "radiator, condenser and intercooler",
+   "position": "front",
+   "damage": "crushed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "6:20",
+   "evidence_url": "https://www.youtube.com/watch?v=2g2E5s4s8U4&t=377s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator support",
+   "position": "front",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "6:31",
+   "evidence_url": "https://www.youtube.com/watch?v=2g2E5s4s8U4&t=388s"
+  },
+  {
+   "where": "hidden",
+   "part": "transmission",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "0:05",
+   "evidence_url": "https://www.youtube.com/watch?v=K1Spw4jX1N4&t=2s"
+  },
+  {
+   "where": "hidden",
+   "part": "parking sensors",
+   "position": "front",
+   "damage": "two damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "13:25",
+   "evidence_url": "https://www.youtube.com/watch?v=2g2E5s4s8U4&t=802s"
+  },
+  {
+   "where": "hidden",
+   "part": "control arm",
+   "position": "front, one side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "23:59",
+   "evidence_url": "https://www.youtube.com/watch?v=2g2E5s4s8U4&t=1436s"
+  },
+  {
+   "where": "hidden",
+   "part": "steering tie rod",
+   "position": "front, one side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "27:59",
+   "evidence_url": "https://www.youtube.com/watch?v=2g2E5s4s8U4&t=1676s"
+  },
+  {
+   "where": "hidden",
+   "part": "strut",
+   "position": "front, one side",
+   "damage": "scraped by the wheel",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "25:17",
+   "evidence_url": "https://www.youtube.com/watch?v=2g2E5s4s8U4&t=1514s"
+  },
+  {
+   "where": "hidden",
+   "part": "abs wheel sensor wire",
+   "position": "front, one side",
+   "damage": "torn",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "24:56",
+   "evidence_url": "https://www.youtube.com/watch?v=2g2E5s4s8U4&t=1493s"
+  },
+  {
+   "where": "hidden",
+   "part": "wheel bearing",
+   "position": "front, one side",
+   "damage": "sensor ring damaged, ABS light",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 7,
+   "timestamp": "56:14",
+   "evidence_url": "https://www.youtube.com/watch?v=9ZERjkYlV1Q&t=3371s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Airbags",
+  "seat belts",
+  "roof"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "Parts 1 and 2 of the series show an older Mk7 GTI from the same owner and are not part of this report.",
+ "channel": "Kach Autos",
+ "videos": [
+  {
+   "part": 3,
+   "title": "I Bid $11,000 on a Wrecked 2024 VW GTI… Was It a Mistake?",
+   "url": "https://www.youtube.com/watch?v=SgaY3WQ2tg8",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "I Bought a Wrecked 2024 VW GTI… The Damage Was Worse Than I Thought",
+   "url": "https://www.youtube.com/watch?v=2g2E5s4s8U4",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "The Wrecked 2024 VW GTI Finally Runs! Transmission Install & Reassembly",
+   "url": "https://www.youtube.com/watch?v=K1Spw4jX1N4",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "I Rebuilt a Crashed 2024 VW GTI… Here’s the Final Result",
+   "url": "https://www.youtube.com/watch?v=IFOtyR2JauQ",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "I Finally Fixed My Wrecked 2024 GTI… Here’s What It REALLY Cost",
+   "url": "https://www.youtube.com/watch?v=9ZERjkYlV1Q",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

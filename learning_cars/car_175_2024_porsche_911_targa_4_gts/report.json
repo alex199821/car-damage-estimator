@@ -1,0 +1,230 @@
+{
+ "car_id": "car_175",
+ "set": "test",
+ "car_type": "sports/performance",
+ "severity": "heavy",
+ "severity_basis": "12 parts replaced, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2024 Porsche 911 Targa 4 GTS",
+ "model_year": 2024,
+ "market": "US",
+ "vin": "WP0BB2A91RS233639",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "62155595",
+  "sale_date": "2025-09-05",
+  "location": "MI - Detroit",
+  "title_type": "MI ST",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=WP0BB2A91RS233639",
+  "why": "exactly 3,085 miles, the number read off the dash in the video; silver Targa with the front crushed and black wheels with red calipers, as in the \"before\" half of the thumbnail; Copart, as the video says. Sold 10 months before the video, which fits a customer car built later",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/62155595",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front"
+ ],
+ "airbags": "driver steering wheel and knee airbags deployed",
+ "runs_and_drives_on_arrival": "no, the pyro fuse had fired",
+ "mileage": "3,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Front hit above the reinforcement. The hood, headlights and fenders were smashed and the coolers behind them damaged. The airbags and the pyro fuse fired, so the dashboard and seat belts had to come out.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:54",
+   "evidence_url": "https://www.youtube.com/watch?v=5O0vWzUtNtg&t=171s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "damaged",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "21:42",
+   "evidence_url": "https://www.youtube.com/watch?v=5O0vWzUtNtg&t=1299s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlights",
+   "position": "front, both sides",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "21:42",
+   "evidence_url": "https://www.youtube.com/watch?v=5O0vWzUtNtg&t=1299s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fenders",
+   "position": "front, both sides",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:11",
+   "evidence_url": "https://www.youtube.com/watch?v=5O0vWzUtNtg&t=368s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood hinges",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:44",
+   "evidence_url": "https://www.youtube.com/watch?v=5O0vWzUtNtg&t=161s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "steering wheel airbag",
+   "position": "driver",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "22:26",
+   "evidence_url": "https://www.youtube.com/watch?v=5O0vWzUtNtg&t=1343s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "knee airbag",
+   "position": "driver",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "22:29",
+   "evidence_url": "https://www.youtube.com/watch?v=5O0vWzUtNtg&t=1346s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "dashboard",
+   "position": "front",
+   "damage": "taken out because of the airbags",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:38",
+   "evidence_url": "https://www.youtube.com/watch?v=5O0vWzUtNtg&t=35s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "front",
+   "damage": "locked",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:07",
+   "evidence_url": "https://www.youtube.com/watch?v=5O0vWzUtNtg&t=64s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "pyro fuse",
+   "position": "under the dashboard",
+   "damage": "fired, car dead",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "22:32",
+   "evidence_url": "https://www.youtube.com/watch?v=5O0vWzUtNtg&t=1349s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator",
+   "position": "front, one side",
+   "damage": "damaged, small leak",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:17",
+   "evidence_url": "https://www.youtube.com/watch?v=5O0vWzUtNtg&t=134s"
+  },
+  {
+   "where": "hidden",
+   "part": "a/c condenser",
+   "position": "front, one side",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:15",
+   "evidence_url": "https://www.youtube.com/watch?v=5O0vWzUtNtg&t=432s"
+  },
+  {
+   "where": "hidden",
+   "part": "cooling pipes",
+   "position": "front",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:02",
+   "evidence_url": "https://www.youtube.com/watch?v=5O0vWzUtNtg&t=359s"
+  },
+  {
+   "where": "hidden",
+   "part": "front bumper reinforcement",
+   "position": "front",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:29",
+   "evidence_url": "https://www.youtube.com/watch?v=5O0vWzUtNtg&t=446s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Radiator frame, no cracks",
+  "front wheel hub turns freely",
+  "sides and rear"
+ ],
+ "costs": {
+  "purchase": 110000.0
+ },
+ "costs_currency": "USD",
+ "notes": null,
+ "channel": "LNC Motorsport",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Rebuilt a Wrecked 2024 Porsche 911 Targa 4 GTS",
+   "url": "https://www.youtube.com/watch?v=5O0vWzUtNtg",
+   "captions": true
+  }
+ ]
+}

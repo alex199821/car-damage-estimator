@@ -1,0 +1,199 @@
+{
+ "car_id": "car_001",
+ "set": "training",
+ "car_type": "sedan/hatch",
+ "severity": "light",
+ "severity_basis": "1 parts replaced",
+ "loss_group": "flood",
+ "vehicle": "2019 BMW 230i",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "WBA2J1C51K7D52548",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "42703100",
+  "sale_date": "2025-09-11",
+  "location": "Greensboro",
+  "title_type": "Salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=WBA2J1C51K7D52548",
+  "why": "the video says the car was flooded in the North Carolina storm of 6-7 July 2025; this is the only 2019 230i sold at an IAAI yard in North Carolina from July to the video (2025-10-01); gray coupe as in the thumbnail. The site shows no mileage, and the price paid (3,210) cannot be checked. Checked by the owner: correct.",
+  "other_listings": "IAAI lot 42703100 listed 2025-09-04 and 2025-09-11",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI",
+ "listed_damage": "flood",
+ "loss_type": "flood",
+ "impact_zones": [],
+ "airbags": "no deployment mentioned",
+ "runs_and_drives_on_arrival": "no",
+ "mileage": null,
+ "coverage": "partial",
+ "read": "full transcript",
+ "summary": "Fully submerged flood car from North Carolina (July 2025). The teardown found standing water and ruined electronic modules in the trunk, moisture in the engine connectors and sand in the engine bay. It was never repaired and became the parts car for a second BMW (see car_001b).",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "headlights",
+   "position": "front, both",
+   "damage": "water inside the lamps, fogged",
+   "action": "unknown",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:40",
+   "evidence_url": "https://www.youtube.com/watch?v=uijYkxg2PrU&t=697s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "cabin",
+   "position": "whole",
+   "damage": "flood smell",
+   "action": "clean",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:48",
+   "evidence_url": "https://www.youtube.com/watch?v=uijYkxg2PrU&t=705s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "carpets, seats and trim",
+   "position": "whole cabin",
+   "damage": "soaked; removed, washed and dried",
+   "action": "clean",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "20:11",
+   "evidence_url": "https://www.youtube.com/watch?v=WUu911KTe3Q&t=1208s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "electrical system",
+   "position": "whole car",
+   "damage": "no power, does not start even with a booster",
+   "action": "unknown",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:41",
+   "evidence_url": "https://www.youtube.com/watch?v=uijYkxg2PrU&t=278s"
+  },
+  {
+   "where": "hidden",
+   "part": "parking brake",
+   "position": "rear",
+   "damage": "rear wheels locked, probably because there is no power",
+   "action": "unknown",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:58",
+   "evidence_url": "https://www.youtube.com/watch?v=uijYkxg2PrU&t=715s"
+  },
+  {
+   "where": "hidden",
+   "part": "steering lock",
+   "position": "front",
+   "damage": "steering locked, probably because there is no power",
+   "action": "unknown",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:02",
+   "evidence_url": "https://www.youtube.com/watch?v=uijYkxg2PrU&t=719s"
+  },
+  {
+   "where": "hidden",
+   "part": "trunk floor area",
+   "position": "rear",
+   "damage": "standing water around the electronics",
+   "action": "clean",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "2:17",
+   "evidence_url": "https://www.youtube.com/watch?v=WUu911KTe3Q&t=134s"
+  },
+  {
+   "where": "hidden",
+   "part": "electronic modules",
+   "position": "trunk",
+   "damage": "several badly water damaged, beyond saving",
+   "action": "replace",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "6:58",
+   "evidence_url": "https://www.youtube.com/watch?v=WUu911KTe3Q&t=415s"
+  },
+  {
+   "where": "hidden",
+   "part": "telematics control module",
+   "position": "trunk",
+   "damage": "rust on the circuit board",
+   "action": "unknown",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "5:08",
+   "evidence_url": "https://www.youtube.com/watch?v=WUu911KTe3Q&t=305s"
+  },
+  {
+   "where": "hidden",
+   "part": "ignition coil connectors",
+   "position": "engine",
+   "damage": "wet inside",
+   "action": "clean",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "17:54",
+   "evidence_url": "https://www.youtube.com/watch?v=WUu911KTe3Q&t=1071s"
+  },
+  {
+   "where": "hidden",
+   "part": "engine bay",
+   "position": "front",
+   "damage": "full of sand",
+   "action": "clean",
+   "cause": "flood",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "23:54",
+   "evidence_url": "https://www.youtube.com/watch?v=WUu911KTe3Q&t=1431s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Catalytic converter still fitted",
+  "rear carpet lost its smell after washing"
+ ],
+ "costs": {
+  "winning_bid": 2375.0,
+  "purchase_with_fees": 3210.0
+ },
+ "costs_currency": "USD",
+ "notes": "Russian-language videos. The engine was never started, so its condition is unknown. Early checks found some connectors dry, but later ones were wet.",
+ "channel": "190MPH",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Купил утопленную BMW 230i 2019 на IAAI | Full Rebuild Project | Цена, доставка и восстановление",
+   "url": "https://www.youtube.com/watch?v=uijYkxg2PrU",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "BMW F22 Water Flooded | Утопленая БМВ часть 2 |  Part 2 | Машина с аукциона IaaI Copart",
+   "url": "https://www.youtube.com/watch?v=WUu911KTe3Q",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

@@ -1,0 +1,144 @@
+{
+ "car_id": "car_207",
+ "set": "test",
+ "car_type": "pickup",
+ "severity": "moderate",
+ "severity_basis": "4 parts replaced, structural",
+ "loss_group": "collision/other",
+ "vehicle": "2021 Chevrolet Silverado 1500 5.3 V8 4x4",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "1GCUYDED9MZ392099",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "42109614",
+  "sale_date": "2024-05-24",
+  "location": "SC - Columbia",
+  "title_type": "SC ST",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1GCUYDED9MZ392099",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/1-42109614/2021-Chevrolet-Silverado-1GCUYDED9MZ392099",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/42109614",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "object fell on the front (cause guessed)",
+ "impact_zones": [
+  "front top",
+  "roof"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Something heavy seems to have landed on the front. Hood, both fenders, headlight and windshield were damaged, and the roof edge had a deep dent that let water pool and kept the windshield from sealing.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "crushed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:20",
+   "evidence_url": "https://www.youtube.com/watch?v=UejhjwBcjWM&t=17s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fenders",
+   "position": "front, both sides",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:37",
+   "evidence_url": "https://www.youtube.com/watch?v=UejhjwBcjWM&t=34s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlight",
+   "position": "front, one side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:36",
+   "evidence_url": "https://www.youtube.com/watch?v=UejhjwBcjWM&t=33s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:22",
+   "evidence_url": "https://www.youtube.com/watch?v=UejhjwBcjWM&t=19s"
+  },
+  {
+   "where": "external_visible",
+   "part": "roof",
+   "position": "front edge",
+   "damage": "deep dent, water pools in it",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:11",
+   "evidence_url": "https://www.youtube.com/watch?v=UejhjwBcjWM&t=248s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield pillars",
+   "position": "front, both sides",
+   "damage": "dents",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:07",
+   "evidence_url": "https://www.youtube.com/watch?v=UejhjwBcjWM&t=244s"
+  },
+  {
+   "where": "external_visible",
+   "part": "cowl panel",
+   "position": "front",
+   "damage": "removed for access, damage not described",
+   "action": "refit",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "5:15",
+   "evidence_url": "https://www.youtube.com/watch?v=UejhjwBcjWM&t=312s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [],
+ "confirmed_undamaged": [
+  "Engine bay",
+  "airbags",
+  "interior",
+  "rear and one side"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": null,
+ "channel": "Niko Brothers",
+ "videos": [
+  {
+   "part": 1,
+   "title": "REBUILDING A WRECKED 2021 SILVERADO IN 18 MINS OR LESS",
+   "url": "https://www.youtube.com/watch?v=UejhjwBcjWM",
+   "captions": true
+  }
+ ]
+}

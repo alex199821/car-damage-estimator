@@ -1,0 +1,338 @@
+{
+ "car_id": "car_085",
+ "set": "test",
+ "car_type": "sports/performance",
+ "severity": "heavy",
+ "severity_basis": "15 parts replaced, structural, airbags, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2023 BMW M240i xDrive",
+ "model_year": 2023,
+ "market": "US",
+ "vin": "3MW43CM04P8C86968",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "35932845",
+  "sale_date": null,
+  "location": null,
+  "title_type": null,
+  "listing_url": "https://autoauctionhistory.com/search/?vin=3MW43CM04P8C86968",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/0-35932845/2023-BMW-2-Series-3MW43CM04P8C86968. The lookup site has no record of this lot, so the date, yard and title are not filled in.",
+  "other_listings": "Copart lot 69223164, 2025-01-08",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAA",
+ "listed_damage": null,
+ "loss_type": "collision, slid along a guard rail",
+ "impact_zones": [
+  "front wheel",
+  "one side",
+  "rear bumper corner"
+ ],
+ "airbags": "driver and both curtain airbags deployed",
+ "runs_and_drives_on_arrival": "yes, with an oil leak",
+ "mileage": "4,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Slid along a guard rail. The auction photos did not show that a front wheel was torn off. Under the car the engine had shifted sideways, which cracked the oil pan and broke the steering rack, engine mounts and coolant tank.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front wheel",
+   "position": "front, one side",
+   "damage": "torn off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:14",
+   "evidence_url": "https://www.youtube.com/watch?v=-Cp3ccYTswo&t=11s"
+  },
+  {
+   "where": "external_visible",
+   "part": "quarter panel",
+   "position": "rear, one side",
+   "damage": "pushed in",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "15:10",
+   "evidence_url": "https://www.youtube.com/watch?v=-Cp3ccYTswo&t=907s"
+  },
+  {
+   "where": "external_visible",
+   "part": "door",
+   "position": "front, one side",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 6,
+   "timestamp": "25:15",
+   "evidence_url": "https://www.youtube.com/watch?v=2gKDZSS6niY&t=1512s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front, one side",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 6,
+   "timestamp": "14:07",
+   "evidence_url": "https://www.youtube.com/watch?v=2gKDZSS6niY&t=844s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "small dent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "14:27",
+   "evidence_url": "https://www.youtube.com/watch?v=-Cp3ccYTswo&t=864s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear bumper cover",
+   "position": "rear, one side",
+   "damage": "damaged on one side",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:45",
+   "evidence_url": "https://www.youtube.com/watch?v=-Cp3ccYTswo&t=702s"
+  },
+  {
+   "where": "external_visible",
+   "part": "mirror and camera",
+   "position": "one side",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "15:14",
+   "evidence_url": "https://www.youtube.com/watch?v=-Cp3ccYTswo&t=911s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "driver airbag",
+   "position": "steering wheel",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:59",
+   "evidence_url": "https://www.youtube.com/watch?v=-Cp3ccYTswo&t=236s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "curtain airbags",
+   "position": "both sides",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:41",
+   "evidence_url": "https://www.youtube.com/watch?v=-Cp3ccYTswo&t=278s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "front",
+   "damage": "fault, airbag light",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 7,
+   "timestamp": "2:04",
+   "evidence_url": "https://www.youtube.com/watch?v=glvrlTYs_EQ&t=121s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "oil pan",
+   "position": "engine",
+   "damage": "cracked, two holes",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "19:57",
+   "evidence_url": "https://www.youtube.com/watch?v=-Cp3ccYTswo&t=1194s"
+  },
+  {
+   "where": "hidden",
+   "part": "steering rack",
+   "position": "front",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "9:06",
+   "evidence_url": "https://www.youtube.com/watch?v=--jKuSWVWac&t=543s"
+  },
+  {
+   "where": "hidden",
+   "part": "engine mounts",
+   "position": "engine",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "9:10",
+   "evidence_url": "https://www.youtube.com/watch?v=--jKuSWVWac&t=547s"
+  },
+  {
+   "where": "hidden",
+   "part": "coolant tank",
+   "position": "engine bay",
+   "damage": "hole",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "9:28",
+   "evidence_url": "https://www.youtube.com/watch?v=--jKuSWVWac&t=565s"
+  },
+  {
+   "where": "hidden",
+   "part": "control arm and tie rod",
+   "position": "front, one side",
+   "damage": "torn off",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "17:43",
+   "evidence_url": "https://www.youtube.com/watch?v=-Cp3ccYTswo&t=1060s"
+  },
+  {
+   "where": "hidden",
+   "part": "a/c part",
+   "position": "front",
+   "damage": "hit by the engine",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 2,
+   "timestamp": "8:46",
+   "evidence_url": "https://www.youtube.com/watch?v=--jKuSWVWac&t=523s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator frame",
+   "position": "front",
+   "damage": "broken, lower bar bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "13:17",
+   "evidence_url": "https://www.youtube.com/watch?v=-Cp3ccYTswo&t=794s"
+  },
+  {
+   "where": "hidden",
+   "part": "door hinges",
+   "position": "front, one side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 6,
+   "timestamp": "23:41",
+   "evidence_url": "https://www.youtube.com/watch?v=2gKDZSS6niY&t=1418s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Engine block",
+  "headliner not ripped",
+  "rear bumper sensors"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The oil pan holes were found only after oil was added and leaked out.",
+ "channel": "BackYardBoyz",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I BOUGHT A WRECKED 2023 BMW M240i And It Has A Hole In The Engine..!",
+   "url": "https://www.youtube.com/watch?v=-Cp3ccYTswo",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "REBUILDING A WRECKED 2023 BMW M240I | PART 2 It Has WAY MORE DAMAGE Than I Thought!",
+   "url": "https://www.youtube.com/watch?v=--jKuSWVWac",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "REBUILDING A WRECKED 2023 BMW M240I | PART 3 Can I Save The Engine?",
+   "url": "https://www.youtube.com/watch?v=OlyUgvJKu7k",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "REBUILDING A WRECKED 2023 BMW M240I | PART 4 The Engine is DEAD!!",
+   "url": "https://www.youtube.com/watch?v=2toWNmF1KHs",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "REBUILDING MY WRECKED 2023 BMW M240I | PART 5 I Am SOOO LOST!",
+   "url": "https://www.youtube.com/watch?v=WODB00Enf0o",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "REBUILDING MY WRECKED 2023 BMW M240I | PART 6",
+   "url": "https://www.youtube.com/watch?v=2gKDZSS6niY",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "I BLEW MY TRANSMISSION REBUILDING MY WRECKED 2023 BMW M240I | PART 7",
+   "url": "https://www.youtube.com/watch?v=glvrlTYs_EQ",
+   "captions": true
+  },
+  {
+   "part": 8,
+   "title": "I FIXED MY $3000 TRANSMISSION FOR CHEAP IN MY WRECKED 2023 BMW M240I | PART 8",
+   "url": "https://www.youtube.com/watch?v=PIzz5Z5g7cE",
+   "captions": true
+  },
+  {
+   "part": 9,
+   "title": "REBUILDING MY WRECKED 2023 BMW M240i ON A BUDGET | PART 9",
+   "url": "https://www.youtube.com/watch?v=IRxuK5fmJk0",
+   "captions": true
+  },
+  {
+   "part": 10,
+   "title": "REBUILDING MY WRECKED 2023 BMW M240i ON A BUDGET | PART 10",
+   "url": "https://www.youtube.com/watch?v=OMNPBcrkZJc",
+   "captions": true
+  },
+  {
+   "part": 11,
+   "title": "REBUILDING MY WRECKED 2023 BMW M240i ON A BUDGET | PART 11",
+   "url": "https://www.youtube.com/watch?v=YDkPGvbRoHk",
+   "captions": true
+  }
+ ]
+}

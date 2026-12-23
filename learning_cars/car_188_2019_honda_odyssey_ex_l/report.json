@@ -1,0 +1,211 @@
+{
+ "car_id": "car_188",
+ "set": "test",
+ "car_type": "SUV/van",
+ "severity": "heavy",
+ "severity_basis": "8 parts replaced, structural, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2019 Honda Odyssey EX-L",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "5FNRL6H70KB082318",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "38137752",
+  "sale_date": "2022-04-13",
+  "location": null,
+  "title_type": "South Carolina salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=5FNRL6H70KB082318",
+  "why": "Silver EX-L in South Carolina, where the builders are; mileage range fits; sold the day before the first video. Checked by the owner: the bid.cars listing they found is this same VIN and Copart lot 38137752. The lookup site lists the 2023 resale after the rebuild (lot 55200383) first, which can look like a different car.",
+  "other_listings": "Sold again after the rebuild: Copart lot 55200383, 2023-06-28",
+  "copart_lot_url": "https://www.copart.com/lot/38137752",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "rear side corner"
+ ],
+ "airbags": "curtain and seat side airbags deployed on the hit side; front airbags not deployed",
+ "runs_and_drives_on_arrival": "yes, with a flat tire",
+ "mileage": "42,000",
+ "coverage": "full",
+ "read": "full transcript",
+ "summary": "Hit in the rear corner. From outside it needed a quarter panel and bumper. Underneath, the rear control arm was bent, and once the quarter skin was cut off a crumpled inner structure piece was found.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "quarter panel",
+   "position": "rear, one side",
+   "damage": "crushed in the lower half",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "18:31",
+   "evidence_url": "https://www.youtube.com/watch?v=f4FUdq1iu_4&t=1108s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear bumper cover",
+   "position": "rear",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "8:29",
+   "evidence_url": "https://www.youtube.com/watch?v=Mk4v2SzXzpQ&t=506s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "curtain airbag",
+   "position": "one side",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "14:25",
+   "evidence_url": "https://www.youtube.com/watch?v=f4FUdq1iu_4&t=862s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat side airbag",
+   "position": "one side",
+   "damage": "deployed through the seat seam",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "15:19",
+   "evidence_url": "https://www.youtube.com/watch?v=f4FUdq1iu_4&t=916s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belt",
+   "position": "one side",
+   "damage": "locked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "12:21",
+   "evidence_url": "https://www.youtube.com/watch?v=Mk4v2SzXzpQ&t=738s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "control arm",
+   "position": "rear, one side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:32",
+   "evidence_url": "https://www.youtube.com/watch?v=f4FUdq1iu_4&t=329s"
+  },
+  {
+   "where": "hidden",
+   "part": "suspension bolts",
+   "position": "rear, one side",
+   "damage": "bent, straightened and reused",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:57",
+   "evidence_url": "https://www.youtube.com/watch?v=f4FUdq1iu_4&t=594s"
+  },
+  {
+   "where": "hidden",
+   "part": "inner quarter structure",
+   "position": "rear, one side",
+   "damage": "crumpled piece behind the quarter skin",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "11:36",
+   "evidence_url": "https://www.youtube.com/watch?v=_IS_04LDugA&t=693s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear bumper mount",
+   "position": "rear",
+   "damage": "bent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "14:42",
+   "evidence_url": "https://www.youtube.com/watch?v=f4FUdq1iu_4&t=879s"
+  },
+  {
+   "where": "hidden",
+   "part": "airbag control module",
+   "position": "center",
+   "damage": "replaced after the airbags deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "12:23",
+   "evidence_url": "https://www.youtube.com/watch?v=Mk4v2SzXzpQ&t=740s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Rear subframe and lower arms (alignment was in range after one control arm)",
+  "front grille shutter and radar sensor",
+  "tail light",
+  "liftgate",
+  "sliding door",
+  "quarter glass (reused)",
+  "engine",
+  "upper quarter section"
+ ],
+ "costs": {
+  "winning_bid": 10500.0
+ },
+ "costs_currency": "USD",
+ "notes": "Two days of footage were lost. The side is not clearly stated. The auction bid of 10,200 USD was negotiated to 10,500; fees brought it to about 11,000. The dealer price for the seat airbag alone was 911 USD; a used curtain airbag cost 600 to 700 USD.",
+ "channel": "Niko Brothers",
+ "videos": [
+  {
+   "part": 1,
+   "title": "WE BOUGHT A 2019 HONDA ODYSSEY EXL WHY WAS IT SALVAGED?",
+   "url": "https://www.youtube.com/watch?v=f4FUdq1iu_4",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "TAKING APART THE 2019 HONDA ODYSSEY MORE HIDDEN DAMAGE? Part 2",
+   "url": "https://www.youtube.com/watch?v=WbtG6-wzr1Y",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "2019 HONDA ODYSSEY EXL QUARTER PANEL REMOVAL/INSTALL Part 3",
+   "url": "https://www.youtube.com/watch?v=_IS_04LDugA",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "I SUPRISE MY WIFE WITH THE FINISHED 2019 HONDA ODYSSEY EXL FINALE",
+   "url": "https://www.youtube.com/watch?v=Mk4v2SzXzpQ",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "FIXING A WRECKED 2019 HONDA ODYSSEY IN 18 MINS",
+   "url": "https://www.youtube.com/watch?v=qf9rlwT0EIY",
+   "captions": true
+  }
+ ]
+}

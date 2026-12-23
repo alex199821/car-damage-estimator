@@ -1,0 +1,83 @@
+{
+ "car_id": "car_230",
+ "set": "training",
+ "car_type": "SUV/van",
+ "severity": "moderate",
+ "severity_basis": "1 parts replaced, structural",
+ "loss_group": "collision/other",
+ "vehicle": "2026 Toyota Sequoia (Capstone per the video, SR5 per the listing)",
+ "model_year": 2026,
+ "market": "US",
+ "vin": "7SVAAABA5TX077249",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "73810225",
+  "sale_date": "2026-02-18",
+  "location": "NC - GASTONIA",
+  "title_type": "SC ST",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=7SVAAABA5TX077249",
+  "why": "white Sequoia, 1,380 mi (title: 1,380 miles), Copart Gastonia as in the video, photo matches. Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/73810225",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart (Gastonia, North Carolina)",
+ "listed_damage": "rear end",
+ "loss_type": "collision",
+ "impact_zones": [
+  "rear",
+  "quarter panel"
+ ],
+ "airbags": "unknown",
+ "runs_and_drives_on_arrival": "yes (starts)",
+ "mileage": "1,380",
+ "coverage": "first_look",
+ "read": "damage passages",
+ "summary": "Yard walk-around of a nearly new hybrid Sequoia with rear end damage. The quarter panel is listed for replacement and the rear is buckled. The front and interior looked new and it started on its own.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "rear quarter panel",
+   "position": "rear, one side",
+   "damage": "damaged, replace per listing",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "15:53",
+   "evidence_url": "https://www.youtube.com/watch?v=8VAFZPVTcr8&t=950s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear end",
+   "position": "rear",
+   "damage": "buckled",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "16:03",
+   "evidence_url": "https://www.youtube.com/watch?v=8VAFZPVTcr8&t=960s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [],
+ "confirmed_undamaged": [
+  "Front end",
+  "interior"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": null,
+ "channel": "Niko Brothers",
+ "videos": [
+  {
+   "part": 1,
+   "title": "ONLY 1,380 Miles?! Rear Wrecked 2026 Toyota Sequoia",
+   "url": "https://www.youtube.com/watch?v=8VAFZPVTcr8",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

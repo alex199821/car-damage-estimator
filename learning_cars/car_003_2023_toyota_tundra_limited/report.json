@@ -1,0 +1,258 @@
+{
+ "car_id": "car_003",
+ "set": "test",
+ "car_type": "pickup",
+ "severity": "moderate",
+ "severity_basis": "9 parts replaced, airbags, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2023 Toyota Tundra Limited",
+ "model_year": 2023,
+ "market": "US",
+ "vin": "5TFJA5DA2PX082929",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "50958153",
+  "sale_date": "2023-06-08",
+  "location": "not shown",
+  "title_type": "MN salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=5TFJA5DA2PX082929",
+  "why": "only 2023 Tundra found with 50-100 miles (video 75); red Double Cab with the left doors hit, as in the videos; Copart; sold 5 days before the video",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/50958153",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "left side"
+ ],
+ "airbags": "left curtain and seat side airbags deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "75",
+ "coverage": "full",
+ "read": "full transcript",
+ "summary": "Nearly new Tundra hit in the left side. It looked like two doors, but it also needed curtain and seat airbags, a seat belt, a complete rear axle housing and a lower control arm.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front door",
+   "position": "left",
+   "damage": "main point of impact",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:44",
+   "evidence_url": "https://www.youtube.com/watch?v=Jm-2KqasS9I&t=41s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear door",
+   "position": "left",
+   "damage": "torn",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:25",
+   "evidence_url": "https://www.youtube.com/watch?v=Jm-2KqasS9I&t=142s"
+  },
+  {
+   "where": "external_visible",
+   "part": "cab corner",
+   "position": "rear left",
+   "damage": "slightly pushed in",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:51",
+   "evidence_url": "https://www.youtube.com/watch?v=Jm-2KqasS9I&t=48s"
+  },
+  {
+   "where": "external_visible",
+   "part": "side sill or running board",
+   "position": "side not stated",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 4,
+   "timestamp": "0:17",
+   "evidence_url": "https://www.youtube.com/watch?v=4arlZO_Fao4&t=14s",
+   "note": "the Russian word can mean either part"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "side not stated",
+   "damage": "needs repainting, reason not given",
+   "action": "repaint",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "5:42",
+   "evidence_url": "https://www.youtube.com/watch?v=4arlZO_Fao4&t=339s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "probably needs repainting",
+   "action": "repaint",
+   "cause": "unknown",
+   "certainty": "suspected",
+   "video_part": 4,
+   "timestamp": "5:35",
+   "evidence_url": "https://www.youtube.com/watch?v=4arlZO_Fao4&t=332s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "curtain airbag",
+   "position": "left",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:13",
+   "evidence_url": "https://www.youtube.com/watch?v=Jm-2KqasS9I&t=70s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat side airbag",
+   "position": "front left",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:17",
+   "evidence_url": "https://www.youtube.com/watch?v=Jm-2KqasS9I&t=74s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belt",
+   "position": "front left",
+   "damage": "pretensioner fired",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:47",
+   "evidence_url": "https://www.youtube.com/watch?v=Jm-2KqasS9I&t=404s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "sun visor",
+   "position": "front",
+   "damage": "broken off",
+   "action": "unknown",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:37",
+   "evidence_url": "https://www.youtube.com/watch?v=Jm-2KqasS9I&t=394s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "rear axle housing and axle shaft",
+   "position": "rear",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 3,
+   "timestamp": "2:37",
+   "evidence_url": "https://www.youtube.com/watch?v=EllaMEkIVm8&t=154s"
+  },
+  {
+   "where": "hidden",
+   "part": "lower control arm",
+   "position": "side not stated",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 4,
+   "timestamp": "0:15",
+   "evidence_url": "https://www.youtube.com/watch?v=4arlZO_Fao4&t=12s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear differential",
+   "position": "rear",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 4,
+   "timestamp": "0:25",
+   "evidence_url": "https://www.youtube.com/watch?v=4arlZO_Fao4&t=22s"
+  },
+  {
+   "where": "hidden",
+   "part": "lower beam part",
+   "position": "underneath, side not stated",
+   "damage": "slightly crushed",
+   "action": "unknown",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 4,
+   "timestamp": "2:47",
+   "evidence_url": "https://www.youtube.com/watch?v=4arlZO_Fao4&t=164s",
+   "note": "the new part had not arrived, so the truck was assembled without it"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Mirror",
+  "glass",
+  "rear bumper",
+  "tailgate",
+  "dashboard",
+  "cameras"
+ ],
+ "costs": {
+  "winning_bid": 35750.0,
+  "front_door": 1455.0,
+  "rear_door": 722.0,
+  "curtain_airbag": 1017.0,
+  "seat_airbag": 524.0,
+  "parts_total": 3718.0
+ },
+ "costs_currency": "USD",
+ "notes": "Russian-language videos with garbled captions. The first video clearly says left side; the second one mixes up left and right. The parts total is from before the axle was found to need replacing. The last video also fits a new exhaust and a protective bed panel; those are upgrades, not damage.",
+ "channel": "7motors USA",
+ "videos": [
+  {
+   "part": 1,
+   "title": "2023 Toyota Tundra Limited - $35,750 , с пробегом в 75 миль.",
+   "url": "https://www.youtube.com/watch?v=Jm-2KqasS9I",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "2023 TOYOTA TUNDRA with 75 miles. Price of new car with repair and spare parts (new) - $40,000.",
+   "url": "https://www.youtube.com/watch?v=e8WJnidym0g",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "Toyota Tundra - купили новый мост , поехала...",
+   "url": "https://www.youtube.com/watch?v=EllaMEkIVm8",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "подготовили Тойота Тундру для дрифта , жгем резину...",
+   "url": "https://www.youtube.com/watch?v=4arlZO_Fao4",
+   "captions": true
+  }
+ ]
+}

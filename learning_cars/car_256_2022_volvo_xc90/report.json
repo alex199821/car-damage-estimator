@@ -1,0 +1,160 @@
+{
+ "car_id": "car_256",
+ "set": "test",
+ "car_type": "SUV/van",
+ "severity": "moderate",
+ "severity_basis": "5 parts replaced, structural",
+ "loss_group": "flood",
+ "vehicle": "2022 Volvo XC90",
+ "model_year": 2022,
+ "market": "US",
+ "vin": "YV4A221L8N1786017",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "46301893",
+  "sale_date": "2026-11-05",
+  "location": "Miami-North",
+  "title_type": "Non-Repairable",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=YV4A221L8N1786017",
+  "why": "VIN read aloud in the video; gray, water car from Florida",
+  "other_listings": "same lot also offered 2026-11-04",
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI",
+ "listed_damage": "run and drive; water damage",
+ "loss_type": "flood (listed), light body damage",
+ "impact_zones": [
+  "rear quarter"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "battery dead",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Listed as a water car from Florida, but the carpet, foam and wiring were dry and all fluids were clean. The real work was batteries and a battery control module, tires, and a dent in the rear quarter panel.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "quarter panel",
+   "position": "rear, one side",
+   "damage": "dent through two body lines",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:27",
+   "evidence_url": "https://www.youtube.com/watch?v=9VrgCQ11zzw&t=684s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel opening trim",
+   "position": "rear, one side",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "11:24",
+   "evidence_url": "https://www.youtube.com/watch?v=9VrgCQ11zzw&t=681s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tires",
+   "position": "all",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "9:03",
+   "evidence_url": "https://www.youtube.com/watch?v=9VrgCQ11zzw&t=540s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front trim clips",
+   "position": "front",
+   "damage": "not refitted correctly",
+   "action": "refit",
+   "cause": "prior_repair",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:22",
+   "evidence_url": "https://www.youtube.com/watch?v=9VrgCQ11zzw&t=79s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "door sill trims",
+   "position": "both sides",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:34",
+   "evidence_url": "https://www.youtube.com/watch?v=9VrgCQ11zzw&t=91s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "inside handle",
+   "position": "rear",
+   "damage": "spring came off",
+   "action": "repair",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:23",
+   "evidence_url": "https://www.youtube.com/watch?v=9VrgCQ11zzw&t=500s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "support battery and main battery",
+   "position": "cabin and rear quarter",
+   "damage": "dead or weak",
+   "action": "replace",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:25",
+   "evidence_url": "https://www.youtube.com/watch?v=9VrgCQ11zzw&t=262s"
+  },
+  {
+   "where": "hidden",
+   "part": "battery control module",
+   "position": "cabin",
+   "damage": "fault code",
+   "action": "replace",
+   "cause": "mechanical_failure",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:17",
+   "evidence_url": "https://www.youtube.com/watch?v=9VrgCQ11zzw&t=254s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Carpet and foam dry",
+  "engine oil",
+  "differentials",
+  "transfer case",
+  "cluster"
+ ],
+ "costs": {
+  "purchase": 18000.0
+ },
+ "costs_currency": "USD",
+ "notes": "Flood in the listing, no flood damage found.",
+ "channel": "NKYAuto",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2022 VOLVO XC90 From IAAI For Just $18,000",
+   "url": "https://www.youtube.com/watch?v=9VrgCQ11zzw",
+   "captions": true
+  }
+ ]
+}

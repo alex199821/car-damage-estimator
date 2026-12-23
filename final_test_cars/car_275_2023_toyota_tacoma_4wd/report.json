@@ -1,0 +1,219 @@
+{
+ "car_id": "car_275",
+ "set": "training",
+ "car_type": "pickup",
+ "severity": "moderate",
+ "severity_basis": "7 parts replaced, structural, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2023 Toyota Tacoma 4WD",
+ "model_year": 2023,
+ "market": "US",
+ "vin": "3TYCZ5AN2PT110747",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "69290803",
+  "sale_date": "2023-10-31",
+  "location": null,
+  "title_type": "GA ST",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=3TYCZ5AN2PT110747",
+  "why": "blue Tacoma with the bed already taken off in the listing photo, as in the first thumbnail; 13,097 miles (video: 13,000); Georgia title, bought at Copart Augusta per the video; sold a month before the first video",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/69290803",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart (Augusta, Georgia, USA)",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "rear side"
+ ],
+ "airbags": "no deployment mentioned",
+ "runs_and_drives_on_arrival": "no (drive shaft missing)",
+ "mileage": "13,000",
+ "coverage": "full",
+ "read": "full transcript",
+ "summary": "Hit at the rear side. The bed, tailgate and tail lights were replaced and the cab corner was pulled out. Underneath, the spring hanger was bent, and the leaf spring, axle, brake cable and drive shaft were replaced.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "truck bed",
+   "position": "rear",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:32",
+   "evidence_url": "https://www.youtube.com/watch?v=oGiksQwejew&t=269s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tailgate",
+   "position": "rear",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "2:47",
+   "evidence_url": "https://www.youtube.com/watch?v=eTcTDG4bA1o&t=164s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tail lights",
+   "position": "rear",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "4:17",
+   "evidence_url": "https://www.youtube.com/watch?v=eTcTDG4bA1o&t=254s"
+  },
+  {
+   "where": "external_visible",
+   "part": "cab corner",
+   "position": "rear, one side",
+   "damage": "creased",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:14",
+   "evidence_url": "https://www.youtube.com/watch?v=oGiksQwejew&t=191s"
+  },
+  {
+   "where": "external_visible",
+   "part": "door",
+   "position": "same side",
+   "damage": "dented",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "2:59",
+   "evidence_url": "https://www.youtube.com/watch?v=eTcTDG4bA1o&t=176s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "spring hanger on the frame",
+   "position": "rear, one side",
+   "damage": "bent, pulled on the frame machine",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "0:36",
+   "evidence_url": "https://www.youtube.com/watch?v=4R9FFAHeEhk&t=33s"
+  },
+  {
+   "where": "hidden",
+   "part": "leaf spring",
+   "position": "rear, one side",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "0:59",
+   "evidence_url": "https://www.youtube.com/watch?v=4R9FFAHeEhk&t=56s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear axle",
+   "position": "rear",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "4:31",
+   "evidence_url": "https://www.youtube.com/watch?v=eTcTDG4bA1o&t=268s"
+  },
+  {
+   "where": "hidden",
+   "part": "parking brake cable",
+   "position": "rear",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "7:25",
+   "evidence_url": "https://www.youtube.com/watch?v=4R9FFAHeEhk&t=442s"
+  },
+  {
+   "where": "hidden",
+   "part": "exhaust tailpipe",
+   "position": "rear",
+   "damage": "bent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:22",
+   "evidence_url": "https://www.youtube.com/watch?v=oGiksQwejew&t=199s"
+  },
+  {
+   "where": "hidden",
+   "part": "drive shaft",
+   "position": "rear",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "unknown",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:33",
+   "evidence_url": "https://www.youtube.com/watch?v=oGiksQwejew&t=210s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Interior",
+  "no warning lights at the end",
+  "frame straight after two small pulls"
+ ],
+ "costs": {
+  "winning_bid": 20700.0,
+  "auction_fees": 1815.0,
+  "transport": 500.0,
+  "used_bed_tailgate_spring_driveshaft": 3980.0,
+  "brake_cable": 75.0,
+  "tail_lights": 53.0,
+  "driveshaft_bolts": 25.0,
+  "axle": 400.0
+ },
+ "costs_currency": "USD",
+ "notes": "The side is not stated. The captions give two different grand totals (29,980 and 29,285), which include a lift kit, wheels and tires that are upgrades, not damage.",
+ "channel": "Orange Wires Garage",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Rebuilding a WRECKED 2023 Toyota Tacoma from Copart PART 1",
+   "url": "https://www.youtube.com/watch?v=oGiksQwejew",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Rebuilding a 2023 Salvage Auction Toyota Tacoma Frame Work Required - PART 2",
+   "url": "https://www.youtube.com/watch?v=4R9FFAHeEhk",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "New Wheels and Ceramic Spray for a Wrecked 2023 Toyota Tacoma From COPART Part 3",
+   "url": "https://www.youtube.com/watch?v=7Dbyfguom1k",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "We saved THOUSANDS of dollars rebuilding this WRECKED 2023 Toyota Tacoma",
+   "url": "https://www.youtube.com/watch?v=eTcTDG4bA1o",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

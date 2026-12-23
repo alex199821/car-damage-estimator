@@ -1,0 +1,133 @@
+{
+ "car_id": "car_726",
+ "set": "test",
+ "car_type": "SUV/van",
+ "severity": "light",
+ "severity_basis": "2 parts replaced",
+ "loss_group": "theft",
+ "vehicle": "2019 Mercedes-AMG GLE 43 coupe (white)",
+ "model_year": null,
+ "market": "US",
+ "vin": "4JGED6EB3KA153519",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "37774638",
+  "sale_date": "2024-03-04",
+  "location": "Dream Rides",
+  "title_type": "CLEAR-OK",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=4JGED6EB3KA153519",
+  "why": "white 2019 AMG GLE 43 coupe, 38,796 mi (video: \"38,000 miles\"), IAA Oklahoma City walkaround with an Oklahoma title, listing photo matches the thumbnail, the only GLE 43 near that mileage sold Mar-May 2024",
+  "other_listings": null,
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "IAAI (Oklahoma City)",
+ "listed_damage": "unknown",
+ "loss_type": "theft",
+ "impact_zones": [
+  "all four wheels and tires"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes, starts with the key inserted; no brakes",
+ "mileage": "38,000",
+ "coverage": "first_look",
+ "read": "damage passages",
+ "summary": "He thinks this GLE 43 coupe was stolen and stopped with spike strips. All four Pirelli tires are shredded and mushroomed. On one rear wheel the outer face has split away from the rest of the rim. The pedal has no brakes at all, and the dash shows brake fluid, traction control and stability control warnings. The air suspension raises the front but not the rear, and air can be heard leaking. It came with one old-style key, which has to be inserted. No airbags deployed and the interior is clean. The engine runs and the exhaust sounds healthy.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "tires",
+   "position": "all four",
+   "damage": "shredded and mushroomed",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:35",
+   "evidence_url": "https://www.youtube.com/watch?v=kL1mPgAcEM0&t=32s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel",
+   "position": "rear",
+   "damage": "outer face separated from the rim",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:52",
+   "evidence_url": "https://www.youtube.com/watch?v=kL1mPgAcEM0&t=49s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "key",
+   "position": "interior",
+   "damage": "key not detected, old spare-style key only",
+   "action": "unknown",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:30",
+   "evidence_url": "https://www.youtube.com/watch?v=kL1mPgAcEM0&t=147s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "brakes",
+   "position": "brake system",
+   "damage": "no brakes, low brake fluid warning",
+   "action": "unknown",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:11",
+   "evidence_url": "https://www.youtube.com/watch?v=kL1mPgAcEM0&t=188s"
+  },
+  {
+   "where": "hidden",
+   "part": "air suspension",
+   "position": "rear",
+   "damage": "will not rise, air leaking",
+   "action": "unknown",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:45",
+   "evidence_url": "https://www.youtube.com/watch?v=kL1mPgAcEM0&t=402s"
+  },
+  {
+   "where": "hidden",
+   "part": "traction and stability control",
+   "position": "electronics",
+   "damage": "inoperative warnings",
+   "action": "unknown",
+   "cause": "theft",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "3:48",
+   "evidence_url": "https://www.youtube.com/watch?v=kL1mPgAcEM0&t=225s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Airbags",
+  "interior",
+  "engine runs",
+  "front air suspension rises"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": null,
+ "channel": "Auto Auction Rebuilds",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Found a Very Bizarre Wrecked Mercedes GLE 43 AMG at IAA!",
+   "url": "https://www.youtube.com/watch?v=kL1mPgAcEM0",
+   "captions": true
+  }
+ ]
+}

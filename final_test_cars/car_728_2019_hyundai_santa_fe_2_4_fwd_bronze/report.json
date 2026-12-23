@@ -1,0 +1,183 @@
+{
+ "car_id": "car_728",
+ "set": "training",
+ "car_type": "SUV/van",
+ "severity": "moderate",
+ "severity_basis": "5 parts replaced, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2019 Hyundai Santa Fe 2.4 FWD (bronze)",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "5NMS53AD9KH003110",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "43994600",
+  "sale_date": "2021-02-17",
+  "location": null,
+  "title_type": "FL CD",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=5NMS53AD9KH003110",
+  "why": "bronze 2019 Santa Fe 2.4, 37,669 mi (video: \"about 36,000\"), Florida certificate of destruction title as he says, front-left and rear damage match the photo, the only CD-title 2019 Santa Fe near that mileage",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/43994600",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart (Florida)",
+ "listed_damage": "front end; secondary rear",
+ "loss_type": "collision",
+ "impact_zones": [
+  "left front corner; rear"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes, run and drive",
+ "mileage": "36,000",
+ "coverage": "partial",
+ "read": "damage passages",
+ "summary": "A left front corner hit on a 36,000-mile ex-rental Santa Fe with a Florida certificate of destruction title, bought to export. The front bumper is shattered on the left. The left fender is damaged. The hood is badly dented but was repaired, not replaced. The upper and lower left headlights are broken. The radiator support piece that joins bumper and fender is broken. The left chrome grille strip is lost. The radiator cover and radiator assembly were damaged and replaced. The engine cover is broken. At the rear the tailgate has a slight dent along the trunk line. No airbags deployed. The interior is intact but very dirty.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "front bumper",
+   "position": "front left",
+   "damage": "shattered",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:10",
+   "evidence_url": "https://www.youtube.com/watch?v=PVq63nDco7E&t=127s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front left",
+   "damage": "damaged",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:15",
+   "evidence_url": "https://www.youtube.com/watch?v=PVq63nDco7E&t=132s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "badly damaged",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:18",
+   "evidence_url": "https://www.youtube.com/watch?v=PVq63nDco7E&t=135s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlight",
+   "position": "front left",
+   "damage": "upper and lower lamps broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:20",
+   "evidence_url": "https://www.youtube.com/watch?v=PVq63nDco7E&t=137s"
+  },
+  {
+   "where": "external_visible",
+   "part": "grille chrome strip",
+   "position": "front left",
+   "damage": "lost",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:02",
+   "evidence_url": "https://www.youtube.com/watch?v=PVq63nDco7E&t=179s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tailgate",
+   "position": "rear",
+   "damage": "slight dent on the trunk line",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:19",
+   "evidence_url": "https://www.youtube.com/watch?v=PVq63nDco7E&t=196s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "interior",
+   "position": "cabin",
+   "damage": "very dirty",
+   "action": "clean",
+   "cause": "wear",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:59",
+   "evidence_url": "https://www.youtube.com/watch?v=PVq63nDco7E&t=236s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "radiator support",
+   "position": "front left",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:34",
+   "evidence_url": "https://www.youtube.com/watch?v=PVq63nDco7E&t=151s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:41",
+   "evidence_url": "https://www.youtube.com/watch?v=PVq63nDco7E&t=218s"
+  },
+  {
+   "where": "hidden",
+   "part": "engine cover",
+   "position": "engine bay",
+   "damage": "broken",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "7:48",
+   "evidence_url": "https://www.youtube.com/watch?v=PVq63nDco7E&t=465s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Airbags",
+  "interior",
+  "roof",
+  "sides",
+  "right grille trim"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": null,
+ "channel": "AUTOSTOP",
+ "videos": [
+  {
+   "part": 1,
+   "title": "2019 Hyundai Santa fe Salvage: import & full restoration video!",
+   "url": "https://www.youtube.com/watch?v=PVq63nDco7E",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

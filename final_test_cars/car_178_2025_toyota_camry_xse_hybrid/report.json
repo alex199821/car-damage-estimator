@@ -1,0 +1,202 @@
+{
+ "car_id": "car_178",
+ "set": "training",
+ "car_type": "sedan/hatch",
+ "severity": "moderate",
+ "severity_basis": "5 parts replaced, structural",
+ "loss_group": "collision/other",
+ "vehicle": "2025 Toyota Camry XSE Hybrid",
+ "model_year": 2025,
+ "market": "US",
+ "vin": "4T1DAACK7SU020836",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "56587815",
+  "sale_date": "2025-06-23",
+  "location": "CA - Sun Valley",
+  "title_type": "CA salvage",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=4T1DAACK7SU020836",
+  "why": "video says it was towed from Sun Valley; white with black roof and the same front left damage; mileage range 3,800-4,300 (video 4,000)",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/56587815",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": "headlight and tail light missing",
+ "loss_type": "light collision, sold partly taken apart",
+ "impact_zones": [
+  "one side",
+  "front and rear corners"
+ ],
+ "airbags": "not deployed",
+ "runs_and_drives_on_arrival": "yes",
+ "mileage": "4,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Light dents along one side: doors, quarter panel lower edge and rear bumper. The surprises were stolen or missing parts (headlight, radar sensor) and new damage from transport: a punctured tire and cracked windshield.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "headlight",
+   "position": "front, one side",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:18",
+   "evidence_url": "https://www.youtube.com/watch?v=YnyYSESci1s&t=375s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tail light",
+   "position": "rear, one side",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "6:18",
+   "evidence_url": "https://www.youtube.com/watch?v=YnyYSESci1s&t=375s"
+  },
+  {
+   "where": "external_visible",
+   "part": "doors",
+   "position": "one side, front and rear",
+   "damage": "shallow dents",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "11:39",
+   "evidence_url": "https://www.youtube.com/watch?v=T76phzTofGs&t=696s"
+  },
+  {
+   "where": "external_visible",
+   "part": "quarter panel lower edge",
+   "position": "rear, one side",
+   "damage": "pushed in",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "11:22",
+   "evidence_url": "https://www.youtube.com/watch?v=T76phzTofGs&t=679s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear bumper cover",
+   "position": "rear",
+   "damage": "crease",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "12:45",
+   "evidence_url": "https://www.youtube.com/watch?v=T76phzTofGs&t=762s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "scraped",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "1:24",
+   "evidence_url": "https://www.youtube.com/watch?v=JIcGA-sGhS0&t=81s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "cracked",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "1:07",
+   "evidence_url": "https://www.youtube.com/watch?v=JIcGA-sGhS0&t=64s"
+  },
+  {
+   "where": "external_visible",
+   "part": "tire",
+   "position": "one",
+   "damage": "sidewall puncture",
+   "action": "replace",
+   "cause": "transport_or_yard",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "1:45",
+   "evidence_url": "https://www.youtube.com/watch?v=JIcGA-sGhS0&t=102s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "radar sensor",
+   "position": "front",
+   "damage": "missing",
+   "action": "replace",
+   "cause": "theft",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "9:45",
+   "evidence_url": "https://www.youtube.com/watch?v=JIcGA-sGhS0&t=582s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Other side",
+  "frame",
+  "airbags (light was caused by missing parts)"
+ ],
+ "costs": {
+  "purchase": 18100.0,
+  "transport": 800.0
+ },
+ "costs_currency": "USD",
+ "notes": "The headlight cost 400 USD used against 2,000 USD new; the radar 100 against 500.",
+ "channel": "Mark Ageyev",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought a 2025 XSE Camry For Just $18,100! | Did I Over Pay?",
+   "url": "https://www.youtube.com/watch?v=YnyYSESci1s",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "My 2025 Camry is WORSE Than I Thought... | 2025 Toyota Camry From Copart!",
+   "url": "https://www.youtube.com/watch?v=JIcGA-sGhS0",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "I Rebuilt My Camry & Saved THOUSANDS | Toyota Camry Rebuild Part 2",
+   "url": "https://www.youtube.com/watch?v=GKL6b6puAeU",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "Making My REBUILT 2025 Camry Look Better! | 2025 Toyota Camry Rebuild Part 3",
+   "url": "https://www.youtube.com/watch?v=jNUDVO9MFW0",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "I Spray Painted My NEW Camry & Surprised My Family! | 2025 Toyota Camry Rebuild Part 4",
+   "url": "https://www.youtube.com/watch?v=T76phzTofGs",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "I Finished REBUILDING My 2025 Toyota Camry XSE! | Camry Rebuild Part 5",
+   "url": "https://www.youtube.com/watch?v=I8gKcAJWwk4",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

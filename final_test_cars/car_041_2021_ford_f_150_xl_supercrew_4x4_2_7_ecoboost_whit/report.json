@@ -1,0 +1,146 @@
+{
+ "car_id": "car_041",
+ "set": "training",
+ "car_type": "pickup",
+ "severity": "moderate",
+ "severity_basis": "4 parts replaced, airbags",
+ "loss_group": "collision/other",
+ "vehicle": "2021 Ford F-150 XL SuperCrew 4x4 2.7 EcoBoost (white, Motive off-road wheels, Terra Grappler tires)",
+ "model_year": 2021,
+ "market": "US",
+ "vin": "1FTEW1EP5MKE82278",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "44504734",
+  "sale_date": "2024-05-21",
+  "location": "OK - OKLAHOMA CITY",
+  "title_type": "OK ST",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1FTEW1EP5MKE82278",
+  "why": "white 2021 F-150 XL 4x4 2.7 (VIN EP = 2.7 EcoBoost, as said), 56,649 mi (video: 56,600), aftermarket black wheels and big tires match the photo, Copart Oklahoma City walkaround 7 weeks before the sale. Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/44504734",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart (Oklahoma City)",
+ "listed_damage": "undercarriage",
+ "loss_type": "collision (undercarriage)",
+ "impact_zones": [
+  "underside of the front end"
+ ],
+ "airbags": "steering wheel and knee airbags deployed",
+ "runs_and_drives_on_arrival": "yes, it drives (listed as start, no drive)",
+ "mileage": "56,600",
+ "coverage": "first_look",
+ "read": "damage passages",
+ "summary": "Hard hit under the front end with no damage visible from the outside. It was listed as starting but not driving, yet it runs well, goes into gear, moves, and 4x4 works. There is substantial damage under the front with a steering assist fault, and the electric steering gear is shot. He expects suspension damage and possibly frame damage. The steering wheel and knee airbags deployed and there is a brake service warning. The engine is fine and the AC works.",
+ "external_damage": [],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "steering wheel airbag",
+   "position": "interior",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:41",
+   "evidence_url": "https://www.youtube.com/watch?v=j3l2t33m8JI&t=98s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "knee airbag",
+   "position": "interior",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:46",
+   "evidence_url": "https://www.youtube.com/watch?v=j3l2t33m8JI&t=163s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "steering gear",
+   "position": "underside, front",
+   "damage": "electric steering gear shot, steering assist fault",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:04",
+   "evidence_url": "https://www.youtube.com/watch?v=j3l2t33m8JI&t=361s"
+  },
+  {
+   "where": "hidden",
+   "part": "front suspension",
+   "position": "underside, front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "5:14",
+   "evidence_url": "https://www.youtube.com/watch?v=j3l2t33m8JI&t=311s"
+  },
+  {
+   "where": "hidden",
+   "part": "frame",
+   "position": "underside, front",
+   "damage": "possible damage",
+   "action": "unknown",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "5:52",
+   "evidence_url": "https://www.youtube.com/watch?v=j3l2t33m8JI&t=349s"
+  },
+  {
+   "where": "hidden",
+   "part": "underside, front",
+   "position": "underside",
+   "damage": "substantial damage",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "3:42",
+   "evidence_url": "https://www.youtube.com/watch?v=j3l2t33m8JI&t=219s"
+  },
+  {
+   "where": "hidden",
+   "part": "brakes",
+   "position": "underside",
+   "damage": "brake service warning",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 1,
+   "timestamp": "2:50",
+   "evidence_url": "https://www.youtube.com/watch?v=j3l2t33m8JI&t=167s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Body panels",
+  "engine",
+  "transmission",
+  "4x4 system",
+  "air conditioning"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": null,
+ "channel": "Auto Auction Rebuilds",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Copart Said this 2021 F150 Doesn't Drive - SURPRISE - It DOES!",
+   "url": "https://www.youtube.com/watch?v=j3l2t33m8JI",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

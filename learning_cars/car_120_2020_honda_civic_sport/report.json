@@ -1,0 +1,176 @@
+{
+ "car_id": "car_120",
+ "set": "test",
+ "car_type": "sedan/hatch",
+ "severity": "heavy",
+ "severity_basis": "8 parts replaced, structural, airbags, rollover",
+ "loss_group": "rollover",
+ "vehicle": "2020 Honda Civic Sport",
+ "model_year": 2020,
+ "market": "US",
+ "vin": "2HGFC2F81LH509414",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "61000950",
+  "sale_date": null,
+  "location": null,
+  "title_type": null,
+  "listing_url": "https://autoauctionhistory.com/search/?vin=2HGFC2F81LH509414",
+  "why": "Found and checked by the owner: correct. Owner's listing link: https://bid.cars/en/lot/1-61000950/2020-Honda-Civic-2HGFC2F81LH509414. The lookup site has no record of this lot, so the date, yard and title are not filled in.",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/61000950",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "rollover",
+ "impact_zones": [
+  "roof",
+  "both windshield pillars",
+  "front end",
+  "trunk lid"
+ ],
+ "airbags": "seat airbags and module sent for repair",
+ "runs_and_drives_on_arrival": "unknown",
+ "mileage": null,
+ "coverage": "partial",
+ "read": "damage passages",
+ "summary": "Rolled over. The roof, the structure under it and the windshield pillars were too crushed to straighten and were cut out for replacement. The front end, trunk lid and front crash bar were damaged too, and a lower control arm was bent.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "roof panel",
+   "position": "roof",
+   "damage": "crushed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:48",
+   "evidence_url": "https://www.youtube.com/watch?v=zx5Hntce5cU&t=45s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield pillars",
+   "position": "front, both sides",
+   "damage": "crushed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "4:06",
+   "evidence_url": "https://www.youtube.com/watch?v=zx5Hntce5cU&t=243s"
+  },
+  {
+   "where": "external_visible",
+   "part": "windshield",
+   "position": "front",
+   "damage": "shattered",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "0:47",
+   "evidence_url": "https://www.youtube.com/watch?v=EzDTFPTA0sM&t=44s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood, bumper, headlights and fenders",
+   "position": "front",
+   "damage": "damaged",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:17",
+   "evidence_url": "https://www.youtube.com/watch?v=zx5Hntce5cU&t=74s"
+  },
+  {
+   "where": "external_visible",
+   "part": "trunk lid",
+   "position": "rear",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:48",
+   "evidence_url": "https://www.youtube.com/watch?v=zx5Hntce5cU&t=105s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "airbags and airbag module",
+   "position": "seats",
+   "damage": "deployed",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:31",
+   "evidence_url": "https://www.youtube.com/watch?v=zx5Hntce5cU&t=28s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "roof inner structure",
+   "position": "roof",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "0:52",
+   "evidence_url": "https://www.youtube.com/watch?v=zx5Hntce5cU&t=49s"
+  },
+  {
+   "where": "hidden",
+   "part": "front crash bar",
+   "position": "front",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "1:34",
+   "evidence_url": "https://www.youtube.com/watch?v=EzDTFPTA0sM&t=91s"
+  },
+  {
+   "where": "hidden",
+   "part": "lower control arm",
+   "position": "front, one side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "2:02",
+   "evidence_url": "https://www.youtube.com/watch?v=EzDTFPTA0sM&t=119s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Rear window",
+  "wheel hub"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The series stops before the car is finished.",
+ "channel": "FullSendRebuilds",
+ "videos": [
+  {
+   "part": 1,
+   "title": "Rebuilding a 2020 Honda Civic Sport Rollover ( copart super buy)~episode 1",
+   "url": "https://www.youtube.com/watch?v=zx5Hntce5cU",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "Rebuilding 2020 Honda Civic Sport~ Episode 2",
+   "url": "https://www.youtube.com/watch?v=EzDTFPTA0sM",
+   "captions": true
+  }
+ ]
+}

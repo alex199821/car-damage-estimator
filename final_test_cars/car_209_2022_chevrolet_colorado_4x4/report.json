@@ -1,0 +1,152 @@
+{
+ "car_id": "car_209",
+ "set": "training",
+ "car_type": "pickup",
+ "severity": "light",
+ "severity_basis": "4 parts replaced",
+ "loss_group": "collision/other",
+ "vehicle": "2022 Chevrolet Colorado 4x4",
+ "model_year": 2022,
+ "market": "US",
+ "vin": "1GCHSBEAXN1320373",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "Copart",
+  "lot": "70441873",
+  "sale_date": "2023-12-11",
+  "location": null,
+  "title_type": "SC ST",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=1GCHSBEAXN1320373",
+  "why": "VIN given by the owner from the Copart listing they checked (lot 70441873, gray 2022 Colorado, sold 2023-12-11, 8 days before the first video). The listing says 12,918 miles and rear-wheel drive, while the report says 25,000 miles and 4x4; neither number nor drive is spoken in the transcript. Replaces the earlier strong guess 1GCHSCEA6N1178576 (Copart lot 72999933)",
+  "other_listings": null,
+  "copart_lot_url": "https://www.copart.com/lot/70441873",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "front corner",
+  "one side"
+ ],
+ "airbags": "unknown",
+ "runs_and_drives_on_arrival": "unknown",
+ "mileage": "25,000",
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Light front corner hit with dents along the side. The fender and door were repaired. Behind the wheel, the steering knuckle and inner tie rod were replaced, and one wheel was bent.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front, one side",
+   "damage": "dented",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "1:41",
+   "evidence_url": "https://www.youtube.com/watch?v=dUzVtygHuOc&t=98s"
+  },
+  {
+   "where": "external_visible",
+   "part": "door",
+   "position": "one side",
+   "damage": "small dents",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "2:44",
+   "evidence_url": "https://www.youtube.com/watch?v=dUzVtygHuOc&t=161s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper",
+   "position": "front",
+   "damage": "damaged",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "suspected",
+   "video_part": 2,
+   "timestamp": "0:39",
+   "evidence_url": "https://www.youtube.com/watch?v=DvaCd5X7qyY&t=36s"
+  },
+  {
+   "where": "external_visible",
+   "part": "wheel",
+   "position": "front, one side",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "0:48",
+   "evidence_url": "https://www.youtube.com/watch?v=DvaCd5X7qyY&t=45s"
+  }
+ ],
+ "cabin_damage": [],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "steering knuckle",
+   "position": "front, one side",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "0:46",
+   "evidence_url": "https://www.youtube.com/watch?v=DvaCd5X7qyY&t=43s"
+  },
+  {
+   "where": "hidden",
+   "part": "inner tie rod",
+   "position": "front, one side",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "4:34",
+   "evidence_url": "https://www.youtube.com/watch?v=DvaCd5X7qyY&t=271s"
+  },
+  {
+   "where": "hidden",
+   "part": "fender brackets",
+   "position": "front, one side",
+   "damage": "replaced, damage not described",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "14:16",
+   "evidence_url": "https://www.youtube.com/watch?v=DvaCd5X7qyY&t=853s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Headlights work",
+  "engine"
+ ],
+ "costs": {
+  "total": 13000.0
+ },
+ "costs_currency": "USD",
+ "notes": null,
+ "channel": "Niko Brothers",
+ "videos": [
+  {
+   "part": 1,
+   "title": "QUICK REBUILD ON A 2022 CHEVY COLORADO WE WON UNDER 10K",
+   "url": "https://www.youtube.com/watch?v=dUzVtygHuOc",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "WE WON A WRECKED 2022 CHEVY COLORADO WE REBUILD IT QUICKLY",
+   "url": "https://www.youtube.com/watch?v=DvaCd5X7qyY",
+   "captions": true
+  }
+ ],
+ "transcript": "transcript.txt"
+}

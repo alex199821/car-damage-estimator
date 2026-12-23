@@ -1,0 +1,459 @@
+{
+ "car_id": "car_083",
+ "set": "test",
+ "car_type": "sports/performance",
+ "severity": "heavy",
+ "severity_basis": "19 parts replaced, structural, airbags, powertrain",
+ "loss_group": "collision/other",
+ "vehicle": "2019 Audi RS5",
+ "model_year": 2019,
+ "market": "US",
+ "vin": "WUAPWAF58KA907939",
+ "auction_listing": {
+  "match": "confirmed",
+  "auction": "IAAI",
+  "lot": "28512376",
+  "sale_date": "2020-10-21",
+  "location": "Seattle",
+  "title_type": "Bill of sale (WA)",
+  "listing_url": "https://autoauctionhistory.com/search/?vin=WUAPWAF58KA907939",
+  "why": "the video says the car was bought in Seattle; this is the only black 2019 RS5 Sportback sold in Seattle in the months before the first video, with the heavy damage shown in the thumbnail; 8,224 miles, and the captions say \"824 miles\" when the odometer is shown, which looks like a dropped digit. Later video titles say Copart, but the site has no 2019 RS5 at Copart in that window. Checked by the owner: correct.",
+  "other_listings": null,
+  "copart_lot_url": "",
+  "listing_photos": "not collected: needs a source that allows AI training use"
+ },
+ "auction": "Copart",
+ "listed_damage": null,
+ "loss_type": "collision",
+ "impact_zones": [
+  "both sides",
+  "rear",
+  "front corner"
+ ],
+ "airbags": "both curtain and both front seat airbags deployed",
+ "runs_and_drives_on_arrival": "starts, smoke from the engine bay",
+ "mileage": null,
+ "coverage": "full",
+ "read": "damage passages",
+ "summary": "Very heavy damage on both sides and the rear. Both quarter panels were cut off, and underneath the rear subframe was twisted with bent arms, knuckle, shock and axle shafts. A front corner hit looked small but broke the radiator support, hoses and air box.",
+ "external_damage": [
+  {
+   "where": "external_visible",
+   "part": "quarter panels",
+   "position": "rear, both sides",
+   "damage": "smashed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:08",
+   "evidence_url": "https://www.youtube.com/watch?v=8KEuC7AtlBc&t=485s"
+  },
+  {
+   "where": "external_visible",
+   "part": "door",
+   "position": "one side",
+   "damage": "mangled",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:02",
+   "evidence_url": "https://www.youtube.com/watch?v=8KEuC7AtlBc&t=299s"
+  },
+  {
+   "where": "external_visible",
+   "part": "door",
+   "position": "other side",
+   "damage": "small dent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "10:08",
+   "evidence_url": "https://www.youtube.com/watch?v=8KEuC7AtlBc&t=605s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rocker panel",
+   "position": "one side",
+   "damage": "destroyed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "6:27",
+   "evidence_url": "https://www.youtube.com/watch?v=8KEuC7AtlBc&t=384s"
+  },
+  {
+   "where": "external_visible",
+   "part": "fender",
+   "position": "front, one side",
+   "damage": "destroyed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "5:00",
+   "evidence_url": "https://www.youtube.com/watch?v=8KEuC7AtlBc&t=297s"
+  },
+  {
+   "where": "external_visible",
+   "part": "headlight",
+   "position": "front, one side",
+   "damage": "destroyed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:10",
+   "evidence_url": "https://www.youtube.com/watch?v=8KEuC7AtlBc&t=727s"
+  },
+  {
+   "where": "external_visible",
+   "part": "front bumper cover",
+   "position": "front",
+   "damage": "piece missing",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "8:43",
+   "evidence_url": "https://www.youtube.com/watch?v=-7YG9yCKIBU&t=520s"
+  },
+  {
+   "where": "external_visible",
+   "part": "rear bumper cover",
+   "position": "rear",
+   "damage": "wrecked",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "1:11",
+   "evidence_url": "https://www.youtube.com/watch?v=-7YG9yCKIBU&t=68s"
+  },
+  {
+   "where": "external_visible",
+   "part": "hood",
+   "position": "front",
+   "damage": "dent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "14:19",
+   "evidence_url": "https://www.youtube.com/watch?v=8KEuC7AtlBc&t=856s"
+  },
+  {
+   "where": "external_visible",
+   "part": "exhaust",
+   "position": "rear",
+   "damage": "destroyed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "8:01",
+   "evidence_url": "https://www.youtube.com/watch?v=8KEuC7AtlBc&t=478s"
+  }
+ ],
+ "cabin_damage": [
+  {
+   "where": "cabin_visible",
+   "part": "curtain airbags",
+   "position": "both sides",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "16:55",
+   "evidence_url": "https://www.youtube.com/watch?v=8KEuC7AtlBc&t=1012s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat side airbags",
+   "position": "front, both sides",
+   "damage": "deployed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "16:51",
+   "evidence_url": "https://www.youtube.com/watch?v=8KEuC7AtlBc&t=1008s"
+  },
+  {
+   "where": "cabin_visible",
+   "part": "seat belts",
+   "position": "all",
+   "damage": "locked",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 8,
+   "timestamp": "9:37",
+   "evidence_url": "https://www.youtube.com/watch?v=Ip5CqBbA4vY&t=574s"
+  }
+ ],
+ "hidden_damage": [
+  {
+   "where": "hidden",
+   "part": "rear subframe",
+   "position": "rear",
+   "damage": "twisted, mount torn",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 2,
+   "timestamp": "19:15",
+   "evidence_url": "https://www.youtube.com/watch?v=-7YG9yCKIBU&t=1152s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear lower control arm",
+   "position": "rear, one side",
+   "damage": "torn from its mount",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 5,
+   "timestamp": "18:13",
+   "evidence_url": "https://www.youtube.com/watch?v=cCBaDENoD4U&t=1090s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear knuckle",
+   "position": "rear, one side",
+   "damage": "bent",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "31:57",
+   "evidence_url": "https://www.youtube.com/watch?v=8KEuC7AtlBc&t=1914s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear shock",
+   "position": "rear, one side",
+   "damage": "destroyed",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "31:41",
+   "evidence_url": "https://www.youtube.com/watch?v=8KEuC7AtlBc&t=1898s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear axle shafts",
+   "position": "rear",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "28:48",
+   "evidence_url": "https://www.youtube.com/watch?v=8KEuC7AtlBc&t=1725s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear inner body panel",
+   "position": "rear, one side",
+   "damage": "buckled",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "32:26",
+   "evidence_url": "https://www.youtube.com/watch?v=8KEuC7AtlBc&t=1943s"
+  },
+  {
+   "where": "hidden",
+   "part": "rear frame rail",
+   "position": "rear, one side",
+   "damage": "bent",
+   "action": "repair",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "32:15",
+   "evidence_url": "https://www.youtube.com/watch?v=8KEuC7AtlBc&t=1932s"
+  },
+  {
+   "where": "hidden",
+   "part": "fuel vapor canister",
+   "position": "rear",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 4,
+   "timestamp": "12:30",
+   "evidence_url": "https://www.youtube.com/watch?v=oEQDJEj1LP0&t=747s"
+  },
+  {
+   "where": "hidden",
+   "part": "radiator support",
+   "position": "front",
+   "damage": "broken",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:38",
+   "evidence_url": "https://www.youtube.com/watch?v=8KEuC7AtlBc&t=755s"
+  },
+  {
+   "where": "hidden",
+   "part": "air filter box",
+   "position": "engine bay",
+   "damage": "pushed off its mounts",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:40",
+   "evidence_url": "https://www.youtube.com/watch?v=8KEuC7AtlBc&t=757s"
+  },
+  {
+   "where": "hidden",
+   "part": "coolant hoses",
+   "position": "front",
+   "damage": "ripped",
+   "action": "replace",
+   "cause": "collision",
+   "certainty": "confirmed",
+   "video_part": 1,
+   "timestamp": "12:45",
+   "evidence_url": "https://www.youtube.com/watch?v=8KEuC7AtlBc&t=762s"
+  }
+ ],
+ "confirmed_undamaged": [
+  "Roof",
+  "trunk lid",
+  "steering wheel, knee and dashboard airbags",
+  "front suspension"
+ ],
+ "costs": null,
+ "costs_currency": null,
+ "notes": "The builder said the front damage was much worse once the headlight was off.",
+ "channel": "BackYardBoyz",
+ "videos": [
+  {
+   "part": 1,
+   "title": "I Bought A COMPLETELY DESTROYED 2019 Audi Rs5 From AUCTION And I Am Going To Rebuild It....I Hope..!",
+   "url": "https://www.youtube.com/watch?v=8KEuC7AtlBc",
+   "captions": true
+  },
+  {
+   "part": 2,
+   "title": "My Wrecked $100,000 Audi Rs5 Was Hiding Some MAJOR DAMAGE! (Over 10k In Parts!) [Part 2]",
+   "url": "https://www.youtube.com/watch?v=-7YG9yCKIBU",
+   "captions": true
+  },
+  {
+   "part": 3,
+   "title": "My 2019 Audi Rs5 Looks Like The Aftermath of A WhistlinDiesel Car, But WE WILL FIX IT!! [Part 3]",
+   "url": "https://www.youtube.com/watch?v=cWN9y8Ayd7I",
+   "captions": true
+  },
+  {
+   "part": 4,
+   "title": "My 2019 Audi Rs5 From COPART Looks like a DISASTER...BUT ITS REALLY NOT! SUPER LUCKY!! [Part 4]",
+   "url": "https://www.youtube.com/watch?v=oEQDJEj1LP0",
+   "captions": true
+  },
+  {
+   "part": 5,
+   "title": "The Audi Rs5 Looks Like A HOVERCRAFT! Extreme Copart Rebuild! [Part 5]",
+   "url": "https://www.youtube.com/watch?v=cCBaDENoD4U",
+   "captions": true
+  },
+  {
+   "part": 6,
+   "title": "Rebuilding A 2019 Audi RS5 That Was Hit By A POLICE CAR!! Extreme Copart Rebuild! [Part 6]",
+   "url": "https://www.youtube.com/watch?v=hPW_2MWoCkA",
+   "captions": true
+  },
+  {
+   "part": 7,
+   "title": "My COMPLETELY DESTROYED Audi Rs5 is Finally Taking Shape! EXTREME Copart Repair! [Part 7]",
+   "url": "https://www.youtube.com/watch?v=kygWWZw7nn4",
+   "captions": true
+  },
+  {
+   "part": 8,
+   "title": "My AUDI RS5 Is SO DESTROYED That We Are No Longer Rebuilding it, We Are Literally BUILDING It!",
+   "url": "https://www.youtube.com/watch?v=Ip5CqBbA4vY",
+   "captions": true
+  },
+  {
+   "part": 9,
+   "title": "My Destroyed Audi RS5 Is Finally Showing Some Life! (EXTREME COPART REBUILD) [Part 9]",
+   "url": "https://www.youtube.com/watch?v=U2aWW0EezB4",
+   "captions": true
+  },
+  {
+   "part": 10,
+   "title": "My Audi Rs5 From Copart Just Gets Crazier And CRAZIER!! (ADULT LEGOS!) [Part 10]",
+   "url": "https://www.youtube.com/watch?v=4yJK1g7jx-w",
+   "captions": true
+  },
+  {
+   "part": 11,
+   "title": "Rebuilding A Badly Damaged 2019 Audi Rs5 From Copart! ITS GETTING A NEW LIFE! [Part 11]",
+   "url": "https://www.youtube.com/watch?v=WA8Mit_0_Yo",
+   "captions": true
+  },
+  {
+   "part": 12,
+   "title": "I CANNOT Believe That My 2019 Audi RS5 Is FINALLY On 4 Wheels!! [Part 12]",
+   "url": "https://www.youtube.com/watch?v=nA6wXHdaFow",
+   "captions": true
+  },
+  {
+   "part": 13,
+   "title": "Rebuilding A Extremely Damaged 2019 Audi RS5 From Copart! [Pt.13] Test Fit Before Weld!",
+   "url": "https://www.youtube.com/watch?v=zR8E4cSRVi8",
+   "captions": true
+  },
+  {
+   "part": 14,
+   "title": "My Audi Rs5 Gets BOTH QUARTER PANELS Welded On And DRIVES OFF The Frame Machine!!",
+   "url": "https://www.youtube.com/watch?v=s0QrkzPIJyQ",
+   "captions": true
+  },
+  {
+   "part": 15,
+   "title": "Rebuilding A Extremely Damaged 2019 Audi RS5 From Copart! [Pt.15] ALL THE WELDING IS DONE!!",
+   "url": "https://www.youtube.com/watch?v=XtUvCDOZV9M",
+   "captions": true
+  },
+  {
+   "part": 16,
+   "title": "Rebuilding A Extremely Damaged 2019 Audi RS5 From Copart! [Pt.16] GRIND TIME!",
+   "url": "https://www.youtube.com/watch?v=woyf_GlP7ig",
+   "captions": true
+  },
+  {
+   "part": 17,
+   "title": "We Got Half The Rs5 PAINTED And It Looks AMAZING!!! Copart Rebuild!",
+   "url": "https://www.youtube.com/watch?v=mII57f7n3nA",
+   "captions": true
+  },
+  {
+   "part": 18,
+   "title": "I Almost GAVE UP On My Audi Rs5 REBUILD But I’m Happy I DIDNT!!",
+   "url": "https://www.youtube.com/watch?v=ZXolpARg3vI",
+   "captions": true
+  },
+  {
+   "part": 19,
+   "title": "MY DESTROYED AUDI RS5 IS FINALLY READY FOR PAINT!!!",
+   "url": "https://www.youtube.com/watch?v=WrWEQZxkGuM",
+   "captions": true
+  }
+ ]
+}
