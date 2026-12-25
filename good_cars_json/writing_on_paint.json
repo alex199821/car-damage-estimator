@@ -1,0 +1,4 @@
+{
+  "about": "Cars with handwriting or painted marks on the paint (seen by Claude's eye, 24 Dec 2026). A model could learn the writing instead of the damage, so skeleton_model.py leaves these cars out until the writing is covered. Take a lot number out of the list once its photos are covered.",
+  "lots": ["81689676", "77338556", "74805366", "77331616", "69401696", "59429726", "74162656", "79027906", "79339016", "59431136", "78935726", "79709196", "79136296", "71565566", "77155666", "79720136"]
+}

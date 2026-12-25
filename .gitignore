@@ -27,7 +27,47 @@ transcript.txt
 *.png
 *.webp
 *.heic
+*.heif
+*.avif
+*.gif
+*.bmp
+*.tif
+*.tiff
+/cars_with_structural_damage/
+/cars_without_structural_damage/
+# Videos
+*.mp4
+*.mov
+*.webm
+*.mkv
+# Copart UK car lists: lot details and photo links
+/structural_damages.json
+/nonstructural_damages.json
+/copart_parse/copart_manifest*
+/s_cars_without_photos/
+/good_cars_json/*
+# Our own notes about those cars: skeleton_model.py reads them
+!/good_cars_json/left_out.json
+!/good_cars_json/writing_on_paint.json
 # engine/data has its own rules in engine/.gitignore
+
+# --- Trained models and numbers made from the photos: big, can be made again ---
+*.npy
+*.npz
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# --- Packed files ---
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
 
 # --- Python ---
 .venv/

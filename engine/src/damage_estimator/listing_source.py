@@ -33,6 +33,18 @@ def _by_number(path):
     return [int(t) if t.isdigit() else t for t in re.split(r"(\d+)", path.name.lower())]
 
 
+def photos_only(folder):
+    """{"key", "photos"} of a car that has photos and no listing, for the checks that use nothing but the photos.
+    A blind-test car is refused by the VIN in the photo names (auction sites put it there)."""
+    folder = Path(folder).resolve()
+    found = sorted((p for p in (folder / "photos").glob("*") if p.suffix.lower() in IMAGE_TYPES), key=_by_number)
+    if not found:
+        raise NotAssessable(f"No photos in {folder / 'photos'}.")
+    if any(vin in p.name.upper() for vin in test_vins() for p in found):
+        raise NotAssessable(f"{folder.name} is a blind-test car. Keep it for the final test.")
+    return {"key": folder.name, "photos": found}
+
+
 def from_folder(folder, blind_test=False):
     """{"key", "vin", "listing", "photos", "drawings"}. blind_test: allow a test car (the final test only).
     drawings: pictures of the undamaged model from drawings/, for the question about damage inside. Usually empty."""
